@@ -1,102 +1,49 @@
----
-license: mit
-viewer: false
-language:
-- en
-- zh
-pretty_name: Low-Budget Startup Marketing Skill
-tags:
-- agent-skills
-- gingiris
-- startup
-- marketing
-- playbook
----
+# Low-Budget Startup Marketing
 
-# Low-Budget Startup Marketing / 低预算创业营销
+[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
 
-Build an organic marketing plan constrained by founder time, useful assets and audience access. `startup-marketing-playbook` is an agent instruction package maintained by Gingiris. It guides planning and analysis in a compatible assistant; it is not a hosted service or a trained model.
+Build an organic marketing plan constrained by founder time, useful assets and audience access.
 
-用于**低预算创业营销**。提供真实材料和当前约束，让助手按工作流形成可审阅的交付物；需要外部数据或账号操作时，仍取决于工具与权限。
+## Get started
 
-## Quick start / 快速开始
-
-For the CLI route, use Node.js/npm and an agent host with Skills support. Select your agent and install scope in the installer.
+Requires an agent with Skills support and Node.js/npm for this installer. Choose your target agent when prompted.
 
 ```bash
 npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill startup-marketing-playbook
 ```
 
-Start with a concrete task:
+Ask your agent:
 
 ```text
 Use startup-marketing-playbook. We have no ad budget and four founder hours per week. Choose one useful asset and one relevant distribution channel.
 ```
 
-```text
-请使用 startup-marketing-playbook。没有广告预算，每周只有四小时，选择一份有用素材与一个相关分发渠道。
-```
+**Bring:** Available hours; audience; assets; existing reach. You can start with the context already available; the agent should ask for material gaps.
 
-If the assistant cannot find the Skill, check the selected host and installation location, then open a new session. Installation does not grant analytics access or schedule work.
+## What you get
 
-## Inputs and expected deliverables / 输入与交付
+- Organic channel plan.
+- Reusable assets.
+- Weekly scope.
+- Measurement.
 
-| Provide / 输入 | Ask for / 期望交付 |
-|---|---|
-| Available hours / 可用工时; audience / 受众; assets / 素材; existing reach / 已有触达 | Organic channel plan / 自然渠道方案; reusable assets / 复用素材; weekly scope / 周范围; measurement / 衡量 |
+## Example
 
-Use the supplied context first. Missing inputs should be called out rather than invented; an initial draft can state assumptions when the decision permits it. 先用已有上下文，不重复索取信息；关键缺口保留待确认。
+*Illustrative output; replace the sample context with your own.*
 
-## Example request and review / 如何判断结果可用
+Four-hour weekly cap → one source asset → one relevant community → time for replies → review of qualified actions.
 
-> **Illustrative output / 结构示意：** Four-hour weekly cap → one source asset → one relevant community → time for replies → review of qualified actions.
+## Inside the package
 
-The starter task above should lead to **Organic channel plan / 自然渠道方案; reusable assets / 复用素材; weekly scope / 周范围; measurement / 衡量**. Review whether each proposed action has an owner or next step, evidence where needed and a clear limit. These are requested output formats, not pre-generated artifacts or proof of a customer outcome.
-
-Example review question: **“Which supplied observation supports this recommendation, and what would change it?”**
-
-示例验收问题：**“这条建议由哪项材料支持？什么新证据会让我们改变决定？”** 不以文档长度或完成模板证明业务成效。
-
-## Scope: choosing this workflow / 选择与边界
+- [SKILL.md](SKILL.md): workflow and task instructions.
 
 Zero ad spend is not zero cost: account for research, creation, replies and maintenance time.
 
-| Next task | Where to go |
-|---|---|
-| Read the related scope before adding another workflow | [gr-ai-content-ops](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) |
-| Read the related scope before adding another workflow | [community-building-playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/community-building-playbook) |
+Live research, private data and account actions depend on the tools and authorization available in your agent.
 
-## Method and included references / 方法与参考
+## Related workflows
 
-[Read the maintained SKILL.md](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-marketing-playbook/SKILL.md). It contains the operating sequence and any package-specific prerequisites. References are supporting material, not separate required purchases.
+- [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops)
+- [Developer and User Community Playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/community-building-playbook)
 
-
-
-[English](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-marketing-playbook/references/en/README.md) · [日本語](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-marketing-playbook/references/ja/README.md) · [한국어](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/startup-marketing-playbook/references/ko/README.md)
-
-## Common questions / 常见问题
-
-**Does this require a paid tool?** Planning from supplied material may not. Current web research, private reports and live execution depend on available tools. Verify external vendors and current pricing before using them.
-
-**Is this automatic publishing or outreach?** No. A draft, calendar or research plan is not an external action. Any requested account operation needs the appropriate authorization, connection and result verification.
-
-**What does the example prove?** It shows a possible task and review standard. Historical metrics, case narratives and model assumptions must be checked for date, source and applicability; they do not guarantee your result.
-
-**支持中文吗？** 可以用上面的中文提示调用；已有英语、日语或韩语参考链接按本包实际文件列出，不代表所有语言内容完全等价。
-
-**如何开始？** 安装后提交输入表中的材料，说明希望交付的范围。检查来源、假设与下一步，再决定是否执行。
-
-## Maintenance and support / 维护与支持
-
-Documentation reviewed **2026-11-17**. Workflow version, where available, remains in SKILL.md. Maintained by **Iris Wei / Gingiris**.
-
-[Source and issues](https://github.com/Gingiris-1031/gingiris-skills) · [Skills directory](https://tools.gingiris.com/skills/) · [MIT License](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE).
-
-Report the package, agent host, minimal non-private input and expected versus actual behavior. Never attach account credentials or private customer material.
-
-<!-- gingiris-community-cta:start -->
-### Optional community / 可选社群
-
-微信添加 **staywildgrow**，留言「**加入社群**」；也可咨询 **599 元资料包**。
-Add **staywildgrow** on WeChat and send **“加入社群”**. The separate resource pack is **CNY 599**. Neither is required to install or use the open-source Skill.
-<!-- gingiris-community-cta:end -->
+[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
