@@ -10,7 +10,7 @@
 | Colours | 3 total | background + text + one accent. A simple palette reduces visual clutter |
 | Body size | ≥30px at 1080 wide | Below that readers must zoom, and they scroll instead |
 | Type scale | 4 levels | cover 88–120 / page title 52–60 / body 34–40 / page number 24 |
-| Characters per card | ≤130 Chinese characters | Split the card, never shrink the type |
+| Characters per card | ≤130 Chinese characters | Default for ordinary cards; see the explicit dense-mode exception below |
 | Page number | `03/11` numeric | Signals position within the deck; measure any completion effect |
 
 ## Palettes
@@ -52,7 +52,7 @@ One palette per deck. No gradients, no drop shadows, no stacks of rounded cards 
 ## Build order
 
 1. Split the draft by section — one section, one card.
-2. Check characters per section; split anything above 130.
+2. Check characters per section; split ordinary cards above 130, or explicitly select and inspect dense mode for a long-form brief.
 3. Give each section a 8–14 character title.
 4. Find the strongest number in the whole note; that becomes the cover.
 5. Write the ending line last, and do not restate the body.
@@ -68,3 +68,9 @@ One palette per deck. No gradients, no drop shadows, no stacks of rounded cards 
 - [ ] 3–5 hashtags, brand tag last
 - [ ] Schedule time and timezone accepted by the current visible editor
 - [ ] After one submission: record actual note ID/time/state; unknown result stops the batch
+
+## Long-form dense mode — explicit, not automatic
+
+For a requested long article, use a planning cap of 18 pages including cover and ending **only after checking the actual uploader's current limit**. The historic 18-page workflow is not proof of a platform-wide maximum. Try content restructuring first. If the user wants a dense text-card format, evaluate 380 → 440 → 500 → 560 → 620 Chinese characters per content card as candidate tiers, not guaranteed capacities. Keep actual body type at least 30px and inspect a 390px preview for readability and overflow. This mode relaxes the ordinary ≤130-character/35%-whitespace target; label the selected mode and density in the delivery.
+
+Never remove a substantive section to meet a page budget. Remove only an empty/redundant continuation marker when content remains complete. If any content is omitted, write `TRUNCATED.txt` listing it and mark the output incomplete; that file does not authorize truncation or publication. If the deck cannot fit legibly, deliver the full draft/specification and propose a split for approval. Read [pipeline failure checks](07-pipeline-failures.md).

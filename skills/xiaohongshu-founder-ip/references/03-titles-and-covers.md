@@ -1,5 +1,13 @@
 # Titles and covers
 
+## Step 0 — research before choosing a pattern
+
+Default: a recent seven-day, comparable-category sample; a batch of 34 is a collection starting size, not a mandatory private API parameter. Use authorized platform exports or visible research tools. Record query/category, source URL/ID, capture date, publication age, format and sorting. Exposure-sorted samples overrepresent high-reach posts; disclose that bias.
+
+Label each title by a defined pattern. For each note with known positive views calculate likes/views, then compute the **median of those rates** by pattern. Report n and excluded missing/zero-view rows. If n<5, say “insufficient sample”; even n≥5 does not prove a winning formula. Fit the candidate to your own supported content, then check the current editor's character counter.
+
+The supplied category summary reports 136 personal-growth/emotion notes, with pattern medians 3.5% (instruction/list), 3.2% (correction), 3.2% (second person), 2.9% (question), 2.4% (duration); it also reports an anxiety-related view median 607,284 and 1.6% like/view rate. Raw rows and per-group n were not supplied: retain as report-derived hypotheses, not a verified ranking. The proposed 34-note marketing sample has unexplained missing labels (6+25=31); 4.4%/2.3% and the 24.1% example remain unresolved and must not be presented as verified benchmark findings. “4,000–8,000 likes” is not an established category ceiling.
+
 ## The 20-character rule
 
 Use 20 characters as a conservative writing budget, then verify the current editor limit and counter. Counting may differ for emoji or mixed scripts. A disabled or unresponsive submit control has multiple possible causes; inspect its current validation state rather than assuming title length.

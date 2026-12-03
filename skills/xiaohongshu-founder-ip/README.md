@@ -34,7 +34,7 @@ This prints a prompt and may download supporting files into a temporary director
 **Install this skill for ongoing use:**
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip
+npx -y skills add Gingiris-1031/gingiris-skills -s xiaohongshu-founder-ip
 ```
 
 Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
@@ -116,3 +116,9 @@ Live research, private data and account actions depend on the tools and authoriz
 Start with firsthand material, the reader and the number of notes. Existing context is reused. The default is a draft, three titles and card specifications, without publishing. **No image renderer is bundled: card JSON is not rendered artwork.** Image generation and visual QA need a separate tool.
 
 [Complete data-review example in Chinese: draft, titles, six-card JSON and corrections](examples/data-review.zh-CN.md) · [Publishing failures and verification](references/05-publishing-and-verification.md)
+
+## 1.3.0: execution checks and bilingual visuals
+
+Adds G1–G4 preflight, runnable offline checks, failure recovery and source-scoped defaults. `-s xiaohongshu-founder-ip` selects this skill; omitting the selector opens repository selection rather than necessarily installing everything. English and Chinese visuals translate explanatory labels and footer text independently.
+
+[Workflow visual](assets/workflow.en.svg) · [Pre-publish checks](references/pre-publish-gates.md) · [Changelog](CHANGELOG.md)

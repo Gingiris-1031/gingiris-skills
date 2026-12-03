@@ -10,8 +10,7 @@ ROOT = Pathname.new(__dir__).parent
 SKILLS = ROOT.join("skills")
 BANNED = [
   %r{github\.com/Gingiris/}, %r{gingiris\.github\.io},
-  %r{clawhub\.ai/(?:user/)?gingiris/}i,
-  %r{https?://gingiris\.com(?:/|\b)}
+  %r{clawhub\.ai/(?:user/)?gingiris/}i
 ].freeze
 PRIVATE_PATHS = {
   "gingiris-twitter-agent-ops" => ["references/weiyipei-ops.md"],

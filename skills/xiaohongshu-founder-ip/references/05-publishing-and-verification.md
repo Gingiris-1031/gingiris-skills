@@ -36,3 +36,26 @@ These incidents were reported in a 2026-12-03 trial, not independently reproduce
 | A dashboard value is abbreviated, e.g. 1.4万 | Preserve raw display, metric name and capture date | Normalize to approximately 14,000 with `approximate=true`; seek exact export/detail for precision-sensitive claims; missing stays unavailable |
 
 Compact-display normalization: 万 means ×10,000, 千 means ×1,000; explicit K/M suffixes mean ×1,000/×1,000,000 only when the current interface uses that convention. A rounded display is not an exact count. Do not infer English units or decimal conventions from another dashboard.
+
+## Default → one check → failure action
+
+| Field | Working default | One concrete check | Failure action |
+|---|---|---|---|
+| Title | ≤20 characters for drafting | Read current editor counter and validation | Revise the title; do not infer every disabled button is a title error |
+| Schedule | Plan ≥1 hour ahead and within 13 days 16 hours, a conservative buffer inside the reported 14-day workflow | Use the visible date/time picker and verify selectable date, persisted mode, time and timezone | If not accepted or not verifiable, keep draft and halt; do not force a field or substitute immediate posting |
+| Images | Plan ≤18 pages when using the long-card workflow | Verify current account/uploader page limit and actual exported count | Reflow or propose a split; no silent truncation |
+
+## Ordered batch protocol
+
+1. Run [G1–G4](pre-publish-gates.md), then the window/title/media checks above. The current account UI can override a historical planning assumption; record the observed limit. Never write a rejected date by directly setting an input's value, dispatching hidden events or bypassing picker/server validation.
+2. Submit once. Read the note manager and record note ID, title/content identity, exact target timestamp/timezone and observed state. Verify “scheduled” separately from review state; “under review” can coexist with a schedule but is not required on every account. Neither an acceptance toast nor a title alone proves the intended state.
+3. Call `python3 scripts/verify_receipt.py receipt.json --halt-file HALT.json`. A mismatch, missing ID/time, stale/unknown readback or observed immediate publication creates a persistent halt flag with reasons and exit code 1. The runner checks that flag before each item. Do not clear it automatically after a later passing check.
+4. Reconcile the platform before any retry or corrective write; clearing the halt requires recorded reconciliation and operator approval. A recovery cannot withdraw, delete or change the intended date without authorization.
+
+The supplied report describes a batch of 14 notes in which five out-of-window submissions appeared immediately within three minutes. Treat this as a reported failure scenario, not a freshly reproduced experiment. Never test that failure on a live account.
+
+### Receipt input contract
+
+`receipt.json` contains two objects. `expected` records the authorized `account`, exact `title`, SHA-256 of the final UTF-8 text (`text_sha256`), and timezone-aware `target_at`. `actual` contains those same four fields read back from the platform, plus `note_id`, `state: "scheduled"`, `review_state` (`pending`, `approved` or `not_required`), and timezone-aware `checked_at` captured within five minutes. Missing or mismatched values reject. Record an unavailable content digest as unavailable and reconcile manually; never copy expected values into actual simply to pass.
+
+This helper validates supplied evidence only. It cannot authenticate an account, fetch a note or prove that a scheduled note will eventually publish. Keep the source screenshot/export or platform receipt alongside the JSON, outside the public skill package.

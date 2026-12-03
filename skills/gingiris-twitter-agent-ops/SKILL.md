@@ -1,10 +1,10 @@
 ---
 name: gingiris-twitter-agent-ops
 description: 'Operate evidence-led X/Twitter and related social workflows: original-source intake, voice calibration,
-  single-post or thread selection, reviewed drafts, authorized publishing, delivery readback and measured follow-up.
+  single-post or thread selection, reviewed drafts, authorized publishing, delivery readback, G1–G4 preflight, fallback verification and reply operations.
   Use for social operations, content planning, publishing checks, analytics and cross-platform adaptation. 适用于社媒运营、文风校准、内容规划、发布回读与数据复盘；区分草稿、发布授权和真实结果，按账号与任务选择格式，不把历史经验当通用平台规则。'
 metadata:
-  version: 2.3.1
+  version: 2.4.0
   when_to_use: '当用户需要系统性运营 Twitter/X 账号时使用。适用于：
 
     - 用 AI Agent 代写/代发推文
@@ -15,7 +15,7 @@ metadata:
 
     - 需要数据追踪（粉丝变化/互动分析/内容复盘）
 
-    - 防止 AI 代运营中的常见事故（数据不准、断更、风格漂移）
+    - 防止 AI 代运营中的常见事故（数据不准、断更、风格漂移）；含发布前四道闸、班次兜底与评论运营
 
     '
   tags:
@@ -57,8 +57,8 @@ For recurring operations also record the account handle/ID, timezone, approved c
 ## Draft workflow / 起草
 
 1. Make a compact evidence card: source/excerpt, author, date, claim, verification status and allowed use. Private transcripts can calibrate voice but do not authorize public disclosure of their contents. Keep quoted authors separate from the poster.
-2. Select one reader problem and one useful takeaway. Preserve meaning before style. Numbers need a traceable source and scope; one authoritative primary source can suffice. Do not combine estimates with incompatible definitions.
-3. Choose format according to the user's request. Single post for one compact point; thread when the argument needs sequential parts. For a requested thread, deliver a thread draft even if publishing capability is unknown, marking delivery checks pending. No universal post length, thread count, daily frequency, opening formula or prohibited topic.
+2. Select one reader problem and one useful takeaway using [four topic patterns](references/topic-selection.md). Preserve meaning before style. Numbers need a traceable source and scope; one authoritative primary source can suffice. Do not combine estimates with incompatible definitions.
+3. Choose format according to the user's request. Single post for one compact point; thread when the argument needs sequential parts. For a requested thread, deliver a thread draft even if publishing capability is unknown, marking delivery checks pending. For an immediately usable starting point, select the optional Iris profile in [voice and format](references/voice-and-format.md) and [Chinese layout](references/layout-rules-zh.md), or calibrate the current author. Long-draft defaults are not standard-post limits.
 4. Adapt to the channel without inventing first-person experience. Choose a CTA only when it serves the reader. If a promised link/comment is not yet deliverable, put the essential information in the draft itself.
 5. Deliver the draft plus source notes, uncertain claims, and any media outline. Do not mistake an outline for a rendered asset. State whether author review is still pending.
 
@@ -68,7 +68,7 @@ Read [three-platform workflow](references/three-platform-visual-publishing.md) o
 
 Within authorized scope, check current platform documentation and the configured connector rather than copying historical API endpoints, credential fields or asset syntax. Maintain a capability table for root post, reply/thread, long text and media: verified / unsupported / unknown. Account subscription capabilities may differ from the publisher's capabilities.
 
-Before a write: verify account identity, final text, attachment accessibility, source permission, timezone/schedule and duplicate state. A local file or successful upload is not proof of a published attachment. Public hosting is a separate disclosure and must be within the authorized scope.
+Run [G1–G4 preflight](references/pre-publish-gates.md) first. Before a write: verify account identity, final text, attachment accessibility, source permission, timezone/schedule and duplicate state. A local file or successful upload is not proof of a published attachment. Public hosting is a separate disclosure and must be within the authorized scope.
 
 After a write: record the returned ID, read its state, and verify the final public link, text and intended media. Distinguish draft, scheduled, sending, sent, failed and unknown. A log is a record, not the sole authority: reconcile it with platform readback. Never retry an ambiguous write blindly.
 
@@ -86,6 +86,16 @@ Record per-post date, format, topic, language, role, views/impressions if visibl
 
 Compare like-for-like posts where possible. Keep alternative explanations such as topic, timing, audience and paid distribution explicit. Report small-sample uncertainty; propose the next bounded experiment instead of enforcing a successful-looking historical recipe.
 
+## Execution references
+
+- [Scheduling and silent failure](references/scheduling-and-failures.md): authorized recurring work, startup checks and no-duplicate recovery.
+- [Reply operations](references/reply-ops.md): reconstruct a provisional backlog and draft relevant replies; sending needs authorization.
+- [Evidence register](references/evidence-register.md): dates, population ownership and limits of the source reports.
+
+## What this package does not supply
+
+It supplies instructions and offline checks, not an image renderer, an authenticated publisher or credentials. Do not guess account identity, treat a cron log as publication, place sales pitches in the reply workflow, or automatically decide a borderline recipient should be contacted. Existing explicit publishing authorization remains valid; verify delivery through the available supported tool.
+
 ## Useful handoffs
 
 For source-to-multiple-channel adaptation use `gr-social-distill`; for deeper author evidence use `gr-brand-voice-calibration`; for a paid creator campaign use `gingiris-kol-outreach` or `gingiris-ugc-matrix`. These are optional specialists: if absent, finish the bounded requested draft/plan here and identify any additional work separately.
@@ -93,7 +103,7 @@ For source-to-multiple-channel adaptation use `gr-social-distill`; for deeper au
 ## Install
 
 ```bash
-npx skills add Gingiris-1031/gingiris-skills --skill gingiris-twitter-agent-ops
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-twitter-agent-ops
 ```
 
 Completion means the requested draft/plan is usable, or the authorized delivery is verified. Do not report publication or business impact from a draft, API acceptance or self-rating.

@@ -34,7 +34,7 @@ npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
 **长期使用（只安装本技能）：**
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip
+npx -y skills add Gingiris-1031/gingiris-skills -s xiaohongshu-founder-ip
 ```
 
 按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
@@ -113,3 +113,9 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip
 只需提供一手素材、目标读者和需要几条；已有信息不重复询问。默认交付正文、三个标题和卡片规格，不发布。**本包没有图片 renderer；卡片 JSON 不是成品图片。** 出图需要另配工具并验图。
 
 [数据复盘完整示例：正文、标题、六卡 JSON 与纠错记录](examples/data-review.zh-CN.md) · [发布故障与验证](references/05-publishing-and-verification.md)
+
+## 1.3.0：执行检查与图片语言
+
+新增 G1–G4 发布前检查、可跑的离线脚本、失败恢复与有来源的默认配置。`-s xiaohongshu-founder-ip` 只选择这一项技能；省略选择器会进入仓库技能选择流程，不代表必然全装。图片分别提供中英文版本，图内说明与页脚也随语言切换。
+
+[执行流程图](assets/workflow.zh-CN.svg) · [发布前检查](references/pre-publish-gates.md) · [版本记录](CHANGELOG.md)

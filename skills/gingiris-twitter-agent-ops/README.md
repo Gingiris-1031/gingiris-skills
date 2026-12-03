@@ -34,7 +34,7 @@ This prints a prompt and may download supporting files into a temporary director
 **Install this skill for ongoing use:**
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-twitter-agent-ops
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-twitter-agent-ops
 ```
 
 Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
@@ -100,3 +100,9 @@ Live research, private data and account actions depend on the tools and authoriz
 | [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | Build a reusable voice guide from original writing, speech and the author’s own corrections. |
 
 [All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+
+## 2.4.0: execution checks and bilingual visuals
+
+Adds G1–G4 preflight, runnable offline checks, failure recovery and source-scoped defaults. `-s gingiris-twitter-agent-ops` selects this skill; omitting the selector opens repository selection rather than necessarily installing everything. English and Chinese visuals translate explanatory labels and footer text independently.
+
+[Workflow visual](assets/workflow.en.svg) · [Pre-publish checks](references/pre-publish-gates.md) · [Changelog](CHANGELOG.md)

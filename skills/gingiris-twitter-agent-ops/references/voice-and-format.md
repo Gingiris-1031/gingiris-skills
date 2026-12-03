@@ -1,14 +1,39 @@
-# Voice versus performance / 文风与分发效果
+# Voice and format: optional Iris editorial profile
 
-When using best/worst posts, record the metric and whether “best” means the author's preference or audience response. Compare topic, language, format, timeliness, audience size, post age and promotion before attributing performance to style. Few contrasting samples start hypotheses, not permanent bans.
+Select the author's own samples first. The following is an **Iris-specific profile** for requests to write in her voice, not a rule for every user. It provides review prompts rather than automatic claims of authentic voice or performance. Do not insert hedges or stretch a sentence merely to satisfy a counter.
 
-Rule card: observed pattern → original examples and counterexample → author preference or performance hypothesis → scope → confidence → future sample/review condition.
+## Chinese fingerprint
 
-Constructed example: recent Chinese product experiments outperform older English aphorisms. This does not isolate language: specificity, topic, timing and audience also differ. Retain “test concrete original experience” as a candidate; do not ban English unless the author chooses that preference. No fixed word count, first-person opening or mandatory number follows from engagement alone.
+Source: supplied `voice-guide-v5.md`, checked 2026-12-03; 292,054 Chinese characters / 12,406 sentences from author speech. The comparator is **40 published posts**, not a representative population of AI writing. These are the report's statistics, not a fresh raw-corpus recomputation.
 
-Hold out samples or compare future drafts for meaning and voice. Keep distribution tests separate from author approval. Another person's experience remains attributed, even when adapting their format; never write it as the user's first-person achievement.
+| Measure | Speech sample | 40-post comparator | Unit / denominator |
+|---|---:|---:|---|
+| Median sentence length | 15 | 18 | Characters per sentence under the report's segmentation |
+| Short sentences | 32.2% | 20.0% | Share of sentences ≤10 characters |
+| Long sentences | 11.9% | 1.4% | Share of sentences ≥50 characters |
+| 然后 | 97.3 | 8.6 | Occurrences per 10,000 characters |
+| 可能 | 35.3 | 6.8 | Occurrences per 10,000 characters |
+| 我觉得 | 39.0 | 0.0 | Occurrences per 10,000 characters |
+| Symmetric constructions | 5% | 52% | Report-coded share of passages; coding not independently reproduced |
 
+For an Iris long draft above 300 Chinese characters, review whether it has a short sentence ≤10 and a longer sentence ≥45, at least three natural thinking connectors across 可能/我觉得/但是/其实/反正/就是/然后, and no more than one polished parallel construction. Treat departures as review prompts. Never sacrifice meaning, grammar or factual boundaries to pass a style lint. [Chinese layout](layout-rules-zh.md) explains the long-sentence exception.
 
-## Format decision / 格式选择
+## English fingerprint
 
-Use the user's requested format first. Otherwise select a single post or a thread from the source's structure, audience, account evidence and verified publisher capabilities. Do not default to 10–15 posts or reject a requested thread because a different account historically performed poorly. Record format choice as a testable decision. A draft request does not schedule or publish it.
+Source: supplied `09-en-voice-guide-v1-20261203.md`; **one ASR-transcribed talk**, 8,637 words / 627 sentences under that report's counting method. This sample can inform structure and rhythm, **not grammar or word forms**. Do not reproduce ASR/non-native errors.
+
+| Measure | Report value | Unit / denominator |
+|---|---|---|
+| Sentence length | median 13; P25 8; P75 19; P90 27 | Words per sentence, 627 sentences |
+| Short sentences | 25.4% | Sentences ≤8 words / all sentences |
+| So opening | 28.5% | Sentences beginning with So / all sentences |
+| And opening | 17.5% | Sentences beginning with And / all sentences |
+| you need to : you should | 67 : 1 | Phrase occurrences in 8,637-word sample |
+| maybe / just | 68 / 68 | Occurrences in the same sample |
+| actually / basically / leverage / delve | 0 / 0 / 0 / 0 | Observed occurrences, not universally prohibited vocabulary |
+
+For an Iris LinkedIn draft, try a concrete first sentence, a short sentence ≤8 words and a developed sentence ≥28 words where useful. At most one So opening per paragraph is a review default. Prefer clear imperative advice over repeated “you should”. These defaults were proposed from the profile; they are not independently validated engagement optimizers.
+
+## Format choice
+
+Honor the requested format. A 250–400-character Chinese narrative is a **long-form draft**, not a standard 280-weight X post. Use it only with verified long-post support, or obtain a concise post/thread/image adaptation. Do not silently truncate or publish a thread instead. Hold out author samples and ask for feedback on a test draft; evaluate distribution separately from voice approval.

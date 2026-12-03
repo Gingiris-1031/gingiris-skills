@@ -34,7 +34,7 @@ npx -y skills use Gingiris-1031/gingiris-skills@gingiris-twitter-agent-ops
 **长期使用（只安装本技能）：**
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-twitter-agent-ops
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-twitter-agent-ops
 ```
 
 按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
@@ -92,3 +92,9 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-twitter-agent-o
 | [个人与品牌文风校准](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | 以本人原文、原话和亲手修改为依据，提炼能复用、可试写验证的文风指南。 |
 
 [支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+
+## 2.4.0：执行检查与图片语言
+
+新增 G1–G4 发布前检查、可跑的离线脚本、失败恢复与有来源的默认配置。`-s gingiris-twitter-agent-ops` 只选择这一项技能；省略选择器会进入仓库技能选择流程，不代表必然全装。图片分别提供中英文版本，图内说明与页脚也随语言切换。
+
+[执行流程图](assets/workflow.zh-CN.svg) · [发布前检查](references/pre-publish-gates.md) · [版本记录](CHANGELOG.md)

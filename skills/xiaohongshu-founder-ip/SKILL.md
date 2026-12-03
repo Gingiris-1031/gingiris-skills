@@ -4,7 +4,7 @@ description: >-
   Plan and produce source-backed Xiaohongshu (RED / RedNote) founder-brand image-text content: topic selection, Chinese drafts, card specifications, title options and weekly review. Use this skill for founder or consultant personal-brand accounts, including a single note within an ongoing workflow. Publishing requires explicit authorization and an available authenticated browser. 小红书创始人 IP 图文运营、选题、卡片与复盘。
 metadata:
   author: Iris / Gingiris
-  version: 1.2.0
+  version: 1.3.0
   tags: [xiaohongshu, rednote, founder-content, personal-brand, content-ops]
 ---
 
@@ -22,7 +22,7 @@ If source material is missing, offer a topic plan with marked evidence gaps or a
 
 ## Evidence and privacy
 
-For each factual claim keep a source pointer, date/context, and status (verified from supplied material, self-report, public source, illustrative, or unresolved). Access to private chats, recordings or client data is not permission to publish them. Redact identifying details unless disclosure is authorized; paid promotion still requires permission and the platform's current disclosure process. Do not place contact details or external diversion calls in cards by default; check the current platform rules before adding any CTA, including pinned-post redirects.
+For each factual claim keep a source pointer, date/context, and status (verified from supplied material, self-report, public source, illustrative, or unresolved). Access to private chats, recordings or client data is not permission to publish them. Redact identifying details unless disclosure is authorized; paid promotion still requires permission and the platform's current disclosure process. For this publishing workflow, exclude contact handles, QR codes and external sales links from both body and images. This is a conservative content policy, not an unverified claim about ranking penalties. A pinned-post redirect is not automatically compliant: use it only when separately authorized and verified against current platform/account rules. Paid brand mentions still need permission and current commercial disclosure.
 
 Date time-sensitive statements and preserve original event dates. Use the founder's normal register; reader benefit and a supported argument matter more than length or keyword density.
 
@@ -32,9 +32,13 @@ Date time-sensitive statements and preserve original event dates. Use the founde
 2. **Draft from evidence.** For a substantial Chinese note, start around 600–900 Chinese characters and 4–7 sections if appropriate; adapt to the argument and current editor limits. Keep each section useful on its own. Missing evidence stays an explicit check, not polished invented copy.
 3. **Write titles and search context.** Read [titles and covers](references/03-titles-and-covers.md). Offer three accurate titles with local character counts. Use 20 characters as a conservative drafting budget; verify the actual editor counter before posting. Match one reader query naturally in title/opening/body; do not promise rankings or AI citations.
 4. **Prepare cards.** Read [card specs](references/02-card-specs.md). A 1080×1440, 8–12-card deck is a starting format, not a platform requirement. Shorter decks are valid. Deliver ordered card JSON and readable copy. If a renderer is available and requested, produce images and inspect them on mobile; otherwise label the deliverable “card specification, not rendered images”.
-5. **Review evidence and the actual output.** Verify numbers, derived calculations, denominators, cohort comparability, permissions, dates, title/body consistency, card order and text fit. A source-backed number does not validate its causal interpretation. See the numerical and attribution checks in [metrics](references/04-metrics-and-review.md). Do not claim image QA without inspecting rendered images.
+5. **Review evidence and the actual output.** Run [G1–G4](references/pre-publish-gates.md) and [pipeline checks](references/07-pipeline-failures.md). Verify numbers, derived calculations, denominators, cohort comparability, permissions, dates, title/body consistency, card order and text fit. A source-backed number does not validate its causal interpretation. See the numerical and attribution checks in [metrics](references/04-metrics-and-review.md). Do not claim image QA without inspecting rendered images.
 6. **Publish only within authorization.** Read [publishing and verification](references/05-publishing-and-verification.md) before any external write. Verify the account, content, timezone and intended state; use current visible editor constraints, submit once and read back from the note manager. Unclear results stop the batch, not trigger resubmission.
-7. **Review comparable results.** Read [metrics](references/04-metrics-and-review.md). Preserve observation windows, denominators, missing data and attribution limits; propose one small experiment, not a causal verdict from a small sample.
+7. **Review comparable results.** Use the [recomputed one-account baseline](references/06-baseline.md) as a dated reference, not an industry standard. Read [metrics](references/04-metrics-and-review.md). Preserve observation windows, denominators, missing data and attribution limits; propose one small experiment, not a causal verdict from a small sample.
+
+## Defaults with verification
+
+Use 20-character draft titles, source-led card layouts and a conservative ≥1-hour/≤13-day-16-hour scheduling plan when relevant. For each, record the current editor/uploader check and the failure action in [publishing and verification](references/05-publishing-and-verification.md). Unknown capability stops the write, not the drafting work. A bilingual visual request needs independently inspected English and Chinese assets, including labels and footer text.
 
 ## Deliverables
 
