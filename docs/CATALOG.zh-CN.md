@@ -70,7 +70,7 @@
 | [GitHub 持续增长](../skills/gingiris-github-star-growth/README.zh-CN.md) | 在首次发布之后，建立可持续的开发者内容与社区运营节奏。 |
 | [GitHub 增长冲刺](../skills/github-stars-playbook/README.zh-CN.md) | 安排两周开源增长实验，从首次使用体验到内容分发逐项验证。 |
 
-## Founder/Growth
+## 创业与增长
 
 | 技能 | 用途 |
 |---|---|
