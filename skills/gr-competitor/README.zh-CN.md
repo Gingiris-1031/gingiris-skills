@@ -4,15 +4,40 @@
 
 执行聚焦的竞品扫描，把发现交接为用户假设和下一步决策。
 
-## 开始使用
+## 浏览、试用和安装
 
-此安装方式需要 Node.js/npm，以及支持 Skills 的 Agent。安装时选择你实际使用的助手。
+需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+
+**先看有哪些技能（不安装）：**
 
 ```bash
-npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-competitor
+npx -y skills add Gingiris-1031/gingiris-skills -l
 ```
 
-然后向助手提出任务：
+2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
+
+**先试一次（无需正式安装）：**
+
+```bash
+npx -y skills use Gingiris-1031/gingiris-skills@gr-competitor
+```
+
+命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+
+**长期使用（只安装本技能）：**
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-competitor
+```
+
+按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+
+安装后在助手中明确说“请使用 gr-competitor”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+
+
+## 调用示例
+
+向助手提出任务：
 
 ```text
 请使用 gr-competitor。研究这个竞品的客户证据，区分案例客户、免费用户与有付款证据的买方，再建议我们该访谈谁。
@@ -27,6 +52,22 @@ npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-competitor
 - 未知与反证。
 - 实验交接卡。
 
+## 这个工作流怎样推进任务
+
+### 1. 明确决策
+
+先确定用户任务、比较阶段和研究要支持的决定，把宽泛题目收敛为有边界的问题。
+
+### 2. 整理证据
+
+分开记录观察、来源日期与解释，用替代解释判断下一步真正需要补哪条证据。
+
+### 3. 交接行动
+
+把发现转为实验、需求或跟进任务，写出可观察的检查方法，并保留未解决的问题。
+
+**这次需要拿到：** 范围与选取理由；带日期来源；未知与反证；实验交接卡。结合上面的调用示例，检查交付是否回答了你的具体问题。
+
 ## 包内材料
 
 - [SKILL.md](SKILL.md)：工作流与执行说明。
@@ -35,10 +76,12 @@ npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-competitor
 
 联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
 
-## 相关技能
+## 什么时候换用相关技能
 
-- [竞品研究与决策](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook/README.zh-CN.md)
-- [用户访谈与需求验收](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-user-interview/README.zh-CN.md)
-- [OPC 服务与试单验证](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-opc-service-validation/README.zh-CN.md)
+| 工作流 | 更适合的下一步 |
+|---|---|
+| **竞品分析执行入口** | 执行聚焦的竞品扫描，把发现交接为用户假设和下一步决策。 |
+| [竞品研究与决策](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook) | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 |
+| [用户访谈与需求验收](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-user-interview) | 将访谈中的原始观察转为可验证需求、优先级与回访验收。 |
 
 [支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

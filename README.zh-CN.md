@@ -1,31 +1,63 @@
+<p align="center"><img src="docs/assets/gingiris-logo.png" alt="Gingiris" width="100"></p>
+
 # Gingiris Skills
 
-**给创始人与增长团队使用的 AI Agent 工作流。**
+### 把产品问题，变成有依据的研究、内容与增长决策。
 
-覆盖买家研究、产品发布、内容写作与搜索表现复盘。每个 skill 提供聚焦的方法、所需参考材料和明确交付物。
+给创始人与增长团队使用的开源 AI Agent 工作流。带上产品背景和原始素材，选择一个聚焦的技能，完成竞品简报、完整文稿、发布计划或可审阅的实验方案。
 
-[English](README.md) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gingiris-skills)
+[English](README.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
+
+![研究、内容与执行三类交付结构](docs/assets/workflow-preview-zh.svg)
+
+## 先看交付结果
+
+下面使用虚构任务展示交付颗粒度，方便你直接检查内容，不包含私人客户材料，也不把示例当作已测量的客户业绩。
+
+### 用户访谈 → 一篇小红书图文
+
+**输入：** 访谈了五位用户，其中三位找不到导出入口；已经改了名称，尚无效果数据。
+
+**交付：** 三个中文标题、完整正文、五页卡片结构与下一轮观察方案。内容讲清楚发现与改动，不编造转化提升。
+
+> 给每条发现分三栏：观察到了什么、做了什么、接下来怎么判断。
+
+[查看完整正文与卡片方案](skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md) · [使用说明](skills/xiaohongshu-founder-ip/README.zh-CN.md)
+
+### 买家问题 → 博客与 LinkedIn 草稿
+
+**输入：** 评估语音 Agent 的买家问：“电话需要人工接管时怎么办？”
+
+**交付：** 搜索意图假设、文章定位、实质正文、适合 LinkedIn 的草稿和配图简报。把“电话被接听”和“后续动作有人负责”分别讲清楚。
+
+[查看选题依据与两份草稿](skills/gr-ai-content-ops/examples/worked-example.zh-CN.md) · [使用说明](skills/gr-ai-content-ops/README.zh-CN.md)
+
+### 竞品内容 → 一个可执行实验
+
+**输入：** 团队看到竞品的教程和客户 Logo，希望知道下一笔内容投入该做什么。
+
+**交付：** 区分事实与推断的证据表，再给出一个可运行指南实验、验证条件和后续决定。
+
+[查看证据到行动的完整过程](skills/competitor-research-playbook/examples/worked-example.zh-CN.md) · [使用说明](skills/competitor-research-playbook/README.zh-CN.md)
 
 ## 快速开始
 
-需要 Node.js/npm 和支持 Skills 的助手。先安装一个工作流，在安装器中选择实际使用的 Agent。
+需要 Node.js/npm 和支持 Skills 的助手。先安装与你当前任务相关的工作流，安装时选择实际使用的 Agent。
 
 ```bash
-npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 ```
 
-然后提出一个具体任务：
+然后给助手一个具体任务：
 
 ```text
-请使用 gr-ai-content-ops。我们做 B2B 语音 Agent，每周有六小时做内容。
-买家经常问：电话需要人工接管时怎么办？
-用产品演示与支持记录规划一篇有用的博客和一篇 LinkedIn 草稿，
-标出仍需测试的产品说法。
+请使用 gr-ai-content-ops，先读产品简报、演示记录和支持问题。
+买家正在评估 AI 接待试点，经常问回拨由谁负责。
+本周有六小时做内容，请写一篇有用的博客草稿和一篇 LinkedIn 改写，
+说明页面意图、仍待核验的产品说法，以及发布前需要准备的配图。
 ```
 
-输出应明确读者要做的决定、文章角度、来源证据、完整草稿与渠道改写。可以先看[输出示例](skills/gr-ai-content-ops/README.zh-CN.md#输出示例)。
-
-还不知道用哪个技能？先安装 `gr`，描述现在遇到的增长卡点。
+其他任务替换技能名即可。还不清楚卡点时，先安装 `gr` 描述现状。素材散落各处时，可以使用[项目简报模板](templates/growth-project-brief.zh-CN.md)。
 
 ## 按任务选择
 
@@ -48,30 +80,78 @@ npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 
 其中包含兼容名称和专门版本，包的数量不代表独立方法的数量。
 
-## 怎样组合使用
+## 为什么把方法做成工作流？
 
-买家或竞品研究 → 定位与决策 → 有用的原始内容 → 渠道改写 → 证据与效果复盘。
+增长任务经常难在：先调查什么，证据够不够，最后该交付什么。技能把这些判断写成可复用的方法，使每次新对话不必从零重建流程。
 
-例如，先用 `competitor-research-playbook` 调研竞品早期内容，再用 `gr-ai-content-ops` 面向自己的读者写作，最后用 `gr-social-distill` 改写已审定的文章。按任务选步骤，不必一次安装全部技能。
+| 工作 | 技能提供 | 项目提供 |
+|---|---|---|
+| 研究 | 问题边界、来源检查、证据到行动的结构 | 产品阶段、相关对手、可访问来源 |
+| 内容 | 读者收益、定位、写作与渠道改写 | 原始素材、产品事实、文风样例 |
+| 发布 | 就绪检查、责任分工、后续跟进 | 可用演示、目标用户、团队资源 |
+| 测量 | 指标口径、比较窗口、决策条件 | 已授权数据、基线和业务背景 |
 
-## 包内结构
+复用的是方法，答案仍应来自项目。缺少客户证据、实际集成或发布连接时，安装技能不会自动补齐它们。
+
+## 怎样把技能组合起来
+
+**研究竞品早期内容：** `competitor-research-playbook` 先选相关阶段并查原始来源；`gr-ai-content-ops` 将发现转成我方选题；有了值得传播的原文，再用 `gr-social-distill` 做渠道改写。
+
+**把反馈转成产品任务：** `gr-user-interview` 区分观察与用户提出的方案，`gr-product-dev-ops` 再明确责任和验收，把证据随任务一起交接。
+
+**准备开源发布：** `gingiris-opensource` 检查项目就绪度，`gr-readme` 讲清首次使用，`gr-oss-marketing` 把已演示的场景组织成渠道内容。
+
+[查看更多任务路径与交接物](docs/USAGE.zh-CN.md)
+
+## 提供什么背景，答案才不会泛泛而谈？
+
+先说清要做的决定、目标读者、产品当前能做什么、有哪些可用素材。时间或预算会影响方案时，也一起提供。已有项目文档就直接交给助手，不必再填一遍表。
+
+[项目简报模板](templates/growth-project-brief.zh-CN.md) 是可选整理工具。使用时明确告诉助手读取哪个文件，不假设每个宿主都会自动发现。缺失事实应成为问题或标记出来的假设，不能变成虚构成果。
+
+## 安装后包含什么
+
+源库有 **66 个包**，其中包含兼容名称和专门版本。每个都有中英文使用说明，执行指令可能为中文、英文或双语。
 
 ```text
 skills/<name>/
-├── SKILL.md           助手执行的工作流
-├── README.md          English usage guide
-├── README.zh-CN.md    中文使用说明
-└── references/        部分技能附带的参考材料
+├── SKILL.md              执行流程与说明
+├── README.md             English guide
+├── README.zh-CN.md       中文指南
+├── references/           部分包附带的方法与材料
+├── examples/             部分包附带的完整交付演示
+└── scripts/              需要可执行工具的包所带的辅助脚本
 ```
 
-有些包另有模板或辅助脚本。安装器将选定技能复制到助手的技能目录，不会因此连接账号或启动活动。无法发现技能时，检查安装目标和作用范围，再开启新会话。
+CLI 安装的是选定技能包。根目录模板和完整文档需要另行克隆仓库或下载文件。不是所有技能都包含脚本或已渲染素材，具体看包内说明。
 
-执行说明使用中文、英文或双语。部分历史包带日语、韩语参考，以实际文件为准；全部 66 个包都有中英文 README。
+如果助手找不到技能，先检查安装目标和作用范围，再开启新会话。可以手动将 Markdown 提供给接受文本的助手，但自动发现和工具调用取决于宿主环境。
 
-## 反馈与维护
+## 深入使用与贡献
 
-提交 [Issue](https://github.com/Gingiris-1031/gingiris-skills/issues) 时，写明技能名、你的任务、实际输出和预期结果，去掉私人客户信息。修改文档时，请保持命令、链接与实际文件一致。
+| 入口 | 用途 |
+|---|---|
+| [完整目录](docs/CATALOG.zh-CN.md) | 按任务比较全部技能包 |
+| [使用路径](docs/USAGE.zh-CN.md) | 确定先调用什么、交接什么 |
+| [项目简报](templates/growth-project-brief.zh-CN.md) | 整理真实任务需要的背景 |
+| [技能源码](skills/) | 查看流程、参考材料和辅助工具 |
+| [Hugging Face 镜像](https://huggingface.co/datasets/Gingiris/gingiris-skills) | 浏览同步包 |
 
-由 **Iris Wei / Gingiris** 维护。社群与独立付费资料包可联系微信 **staywildgrow**；它们是可选服务，不影响开源技能使用。
+欢迎提交 [Issue](https://github.com/Gingiris-1031/gingiris-skills/issues)，写明技能名、任务、实际输出和需要改进的部分。更清楚的示例、翻译和小修正都很有价值；分享前移除私人客户信息。
 
-[增长工具与咨询](https://tools.gingiris.com/) · [MIT 许可](LICENSE)
+## 支持与交流
+
+由 **Iris Wei / Gingiris** 维护。可浏览[增长工具与咨询](https://tools.gingiris.com/)，或联系微信 **staywildgrow** 了解社群和独立付费资料包。它们是可选服务，不影响开源技能使用。
+
+如果某个工作流对你有帮助，可以 Star 仓库，或把对应示例分享给需要的人。
+
+[MIT 许可](LICENSE)
+
+## 浏览与临时试用
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
+```
+
+第一条列出技能与描述（2026-12-03 实测 66 项）；第二条输出 prompt，并可能下载参考文件到临时目录，不是正式安装。把 prompt 与任务素材交给助手继续。 [完整教程 / Usage guide](docs/USAGE.zh-CN.md)。

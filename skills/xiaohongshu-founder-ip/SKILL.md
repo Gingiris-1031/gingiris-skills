@@ -4,7 +4,7 @@ description: >-
   Plan and produce source-backed Xiaohongshu (RED / RedNote) founder-brand image-text content: topic selection, Chinese drafts, card specifications, title options and weekly review. Use this skill for founder or consultant personal-brand accounts, including a single note within an ongoing workflow. Publishing requires explicit authorization and an available authenticated browser. 小红书创始人 IP 图文运营、选题、卡片与复盘。
 metadata:
   author: Iris / Gingiris
-  version: 1.1.1
+  version: 1.2.0
   tags: [xiaohongshu, rednote, founder-content, personal-brand, content-ops]
 ---
 
@@ -14,7 +14,9 @@ Turn first-hand experience into useful image-text notes for a defined reader. De
 
 ## Intake: ask only what is missing
 
-Reuse supplied context. Ask a short grouped question for the details that change the work: account/profile URL (optional), target reader and their problem, business goal, permitted source material, voice examples, publishing capacity and desired deliverable. Competitor URLs are optional references for public format analysis, not permission to copy.
+Reuse supplied context; never ask the user to repeat it. For an ordinary draft, ask only missing essentials in one short question: **Where is the firsthand material? Who is it for? How many notes are needed?** If the request already implies one note, use one. If the reader is unclear, propose a reader assumption and proceed with an editable draft. Missing firsthand material must remain an evidence gap, never an invented experience.
+
+Account URL, business goal, voice examples and capacity are optional enrichments, not an intake form. Ask about capacity only for a schedule; confirm account and timing only for authorized publication. Default to one Chinese draft, three titles and card specifications, no external publication; use supplied wording as the initial voice. List assumptions briefly in the delivery. Competitor URLs are optional public format references, not permission to copy.
 
 If source material is missing, offer a topic plan with marked evidence gaps or ask for one relevant fragment. One substantive firsthand source may be enough; 3–5 fragments are a useful target, not a minimum gate. Never invent personal scenes, customers, quotes, outcomes or metrics. Public reference material may support a sourced explainer, but must not become the founder's claimed experience.
 
@@ -30,7 +32,7 @@ Date time-sensitive statements and preserve original event dates. Use the founde
 2. **Draft from evidence.** For a substantial Chinese note, start around 600–900 Chinese characters and 4–7 sections if appropriate; adapt to the argument and current editor limits. Keep each section useful on its own. Missing evidence stays an explicit check, not polished invented copy.
 3. **Write titles and search context.** Read [titles and covers](references/03-titles-and-covers.md). Offer three accurate titles with local character counts. Use 20 characters as a conservative drafting budget; verify the actual editor counter before posting. Match one reader query naturally in title/opening/body; do not promise rankings or AI citations.
 4. **Prepare cards.** Read [card specs](references/02-card-specs.md). A 1080×1440, 8–12-card deck is a starting format, not a platform requirement. Shorter decks are valid. Deliver ordered card JSON and readable copy. If a renderer is available and requested, produce images and inspect them on mobile; otherwise label the deliverable “card specification, not rendered images”.
-5. **Review evidence and the actual output.** Verify numbers, permissions, dates, title/body consistency, card order and text fit. Do not claim image QA without inspecting rendered images.
+5. **Review evidence and the actual output.** Verify numbers, derived calculations, denominators, cohort comparability, permissions, dates, title/body consistency, card order and text fit. A source-backed number does not validate its causal interpretation. See the numerical and attribution checks in [metrics](references/04-metrics-and-review.md). Do not claim image QA without inspecting rendered images.
 6. **Publish only within authorization.** Read [publishing and verification](references/05-publishing-and-verification.md) before any external write. Verify the account, content, timezone and intended state; use current visible editor constraints, submit once and read back from the note manager. Unclear results stop the batch, not trigger resubmission.
 7. **Review comparable results.** Read [metrics](references/04-metrics-and-review.md). Preserve observation windows, denominators, missing data and attribution limits; propose one small experiment, not a causal verdict from a small sample.
 
@@ -55,3 +57,7 @@ Date time-sensitive statements and preserve original event dates. Use the founde
 ```
 
 No account credentials, scraping service, image renderer or publishing API is bundled. Use available authorized tools; their absence does not prevent planning or drafting.
+
+## Worked examples
+
+For input-to-delivery structure, see [the complete draft example](examples/worked-example.zh-CN.md). For a data-led note with corrected calculations, three titles and six-card JSON, see [the review regression example](examples/data-review.zh-CN.md). These examples demonstrate output quality, not independently audited customer outcomes.

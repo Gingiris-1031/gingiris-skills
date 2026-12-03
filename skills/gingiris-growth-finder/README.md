@@ -4,13 +4,38 @@
 
 Identify the product’s growth model and current constraint, then select the narrowest relevant workflow.
 
-## Get started
+## Browse, try, then install
 
-Requires an agent with Skills support and Node.js/npm for this installer. Choose your target agent when prompted.
+You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+
+**Browse without installing:**
 
 ```bash
-npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
+npx -y skills add Gingiris-1031/gingiris-skills -l
 ```
+
+Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
+
+**Try without a permanent installation:**
+
+```bash
+npx -y skills use Gingiris-1031/gingiris-skills@gingiris-growth-finder
+```
+
+This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+
+**Install this skill for ongoing use:**
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
+```
+
+Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
+
+Then explicitly ask your assistant to use `gingiris-growth-finder` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+
+
+## Example request
 
 Ask your agent:
 
@@ -32,15 +57,34 @@ Use gingiris-growth-finder. We sell software with an onboarding service. Diagnos
 
 Service-dependent signup: check onboarding capacity before recommending more acquisition.
 
+## How this workflow approaches the task
+
+### 1. State the constraint
+
+Name the product stage, user behavior and decision currently blocking progress. Check what the existing evidence can and cannot explain.
+
+### 2. Choose the narrow next move
+
+Compare the plausible workflows or experiments against buyer fit, capacity and reversibility. Choose the task that resolves the most important uncertainty.
+
+### 3. Set the review decision
+
+Specify the artifact or observation that will support continuing, changing or stopping. A list of channels is not enough to make that decision.
+
+**A useful checkpoint:** Service-dependent signup: check onboarding capacity before recommending more acquisition.
+
 ## Inside the package
 
 - [SKILL.md](SKILL.md): workflow and task instructions.
 
 Live research, private data and account actions depend on the tools and authorization available in your agent.
 
-## Related workflows
+## Choose this or a related workflow
 
-- [Growth Workflow Router](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr)
-- [B2B Growth and First-Sale Diagnosis](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth)
+| Workflow | Best next task |
+|---|---|
+| **Growth Diagnosis & Routing** | Identify the product’s growth model and current constraint, then select the narrowest relevant workflow. |
+| [Growth Workflow Router](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr) | Choose one specialist for a concrete growth problem instead of loading an entire playbook collection. |
+| [B2B Growth and First-Sale Diagnosis](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth) | Diagnose buyer, pricing, delivery and activation constraints before choosing a product-led or sales-led motion. |
 
 [All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

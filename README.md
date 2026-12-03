@@ -1,31 +1,68 @@
+<p align="center"><img src="docs/assets/gingiris-logo.png" alt="Gingiris" width="100"></p>
+
 # Gingiris Skills
 
-**Growth workflows for founders and marketing teams using AI agents.**
+### Turn product questions into research, content and growth decisions.
 
-Research buyers, plan launches, write useful content and review search performance. Each skill gives your agent a focused method, relevant references and a defined deliverable.
+An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.
 
-[中文](README.zh-CN.md) · [Browse the catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gingiris-skills)
+[中文](README.zh-CN.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
+
+[![MIT license](https://img.shields.io/badge/license-MIT-4e7550)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
+
+![Three kinds of reviewable output: research, content and operations](docs/assets/workflow-preview-en.svg)
+
+## See the work
+
+The examples below use fictional briefs so you can inspect the output without exposing client material. They show the intended deliverable and editorial reasoning, not measured customer outcomes.
+
+### From interviews to a Xiaohongshu note
+
+**Input:** Five user interviews, three people unable to find export, a label change and no post-change data.
+
+**Output:** Three Chinese titles, a complete note, a five-card plan and a clearly defined next observation. The story explains what changed without inventing a conversion improvement.
+
+> 给每条发现分三栏：观察到了什么、做了什么、接下来怎么判断。
+
+[Read the complete Chinese draft and card plan](skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md) · [Install the workflow](skills/xiaohongshu-founder-ip/README.md)
+
+### From a buyer question to a blog and LinkedIn post
+
+**Input:** A voice-agent buyer asks what happens when a call needs a human.
+
+**Output:** A search-intent hypothesis, an article angle, a substantial blog excerpt, a native LinkedIn draft and a visual brief. The plan separates answering a call from owning the next action.
+
+> Start with one common call type. Write down what the caller needs, what information the system must collect and who is responsible if it cannot finish.
+
+[Inspect the brief and both drafts](skills/gr-ai-content-ops/examples/worked-example.md) · [Install the workflow](skills/gr-ai-content-ops/README.md)
+
+### From competitor content to one test
+
+**Input:** A team sees a competitor's tutorials and customer logos and needs to choose its next content investment.
+
+**Output:** An evidence table that separates dated observations from unsupported conclusions, followed by a runnable-guide experiment with a defined success signal.
+
+[Inspect the evidence-to-action example](skills/competitor-research-playbook/examples/worked-example.md) · [Install the workflow](skills/competitor-research-playbook/README.md)
 
 ## Quick start
 
-Requires Node.js/npm and an agent that supports Skills. Install one workflow; the installer lets you choose the agent.
+Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your actual agent in the installer.
 
 ```bash
-npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 ```
 
-Then give it a specific task:
+Give it a specific brief:
 
 ```text
-Use gr-ai-content-ops. We sell a B2B voice-agent product and have six hours
-per week for content. Our buyer asks what happens when a call needs a human.
-Use our demo and support notes to plan one useful blog and a LinkedIn draft.
-Mark any product claims that still need testing.
+Use gr-ai-content-ops. Read our product brief, demo notes and support questions.
+Our buyer is evaluating an AI reception pilot and asks who owns a callback.
+We have six content hours this week. Write one useful blog draft and a native
+LinkedIn version. Show the page intent, product claims needing verification,
+and the visual we would need before publication.
 ```
 
-A useful result identifies the reader's decision, a supported article angle, the source evidence, a complete draft and the channel adaptation. See the [worked example](skills/gr-ai-content-ops/README.md#example).
-
-Not sure which workflow fits? Install `gr` instead and describe your current bottleneck.
+For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).
 
 ## Choose a workflow
 
@@ -48,38 +85,86 @@ Not sure which workflow fits? Install `gr` instead and describe your current bot
 
 The catalog includes compatibility names and specialized variants. Package count is not a count of independent methods.
 
-## Build a working sequence
+## Why use a workflow instead of starting from scratch?
+
+The hard part of a growth assignment is often choosing what to investigate, what evidence is sufficient and what to deliver. A reusable skill keeps those choices explicit, so a new conversation does not have to reconstruct the method.
+
+| Part of the work | What the library provides | What your project supplies |
+|---|---|---|
+| Research | A bounded question, source checks and an evidence-to-action structure | Product stage, relevant competitors and access to sources |
+| Content | Reader payoff, positioning, drafting and channel adaptation | Original material, product facts and voice examples |
+| Launch | Readiness checks, task ownership and follow-up | A working demo, target user and available team |
+| Measurement | Metric definitions, comparison windows and decision criteria | Authorized data, a baseline and business context |
+
+The method is reusable; the answer should depend on the project. Skills do not supply missing customer evidence, a working integration or an automatic publishing connection.
+
+## Workflows that fit together
 
 ```mermaid
 flowchart LR
-  A[Buyer or competitor research] --> B[Positioning and decision]
-  B --> C[Useful source content]
-  C --> D[Channel adaptation]
-  D --> E[Review evidence and outcomes]
+    A[Buyer and competitor research] --> B[Positioning and decision]
+    B --> C[Source content and examples]
+    C --> D[Channel adaptation]
+    D --> E[Delivery and outcome review]
 ```
 
-Use the steps your task needs. For example, start with `competitor-research-playbook` to investigate a competitor's early content, use `gr-ai-content-ops` to write for your own audience, then use `gr-social-distill` to adapt the approved article. A skill's README tells you what to provide and what it returns.
+**Research a competitor's early content:** use `competitor-research-playbook` to choose a relevant stage and investigate original sources. Carry the useful finding into `gr-ai-content-ops`; use `gr-social-distill` only once there is a source article worth adapting.
 
-## How the repository works
+**Turn user feedback into a product task:** use `gr-user-interview` to separate observations from requests, then `gr-product-dev-ops` to define ownership and acceptance. Keep the evidence with the task.
+
+**Prepare an open-source launch:** use `gingiris-opensource` to check readiness, `gr-readme` to explain first use and `gr-oss-marketing` to organize a demonstrated scenario for distribution.
+
+[More usage paths and expected handoffs](docs/USAGE.md)
+
+## Bring enough context to get a useful answer
+
+Start with the decision, the audience, the product's current capabilities and the material you can share. Add a time or budget constraint if it changes the plan. If you have an existing brief, pass that file instead of filling another form.
+
+The [project brief template](templates/growth-project-brief.md) helps when context is scattered. It is optional: tell the agent which file to read; do not assume every host discovers it automatically. Missing facts should become questions or marked assumptions, not invented results.
+
+## What is installed?
+
+The repository contains **66 packages**, including compatibility names and specialized variants. Each has English and Chinese usage guides; task instructions may be Chinese, English or both.
 
 ```text
 skills/<name>/
-├── SKILL.md           Agent instructions
-├── README.md          English usage guide
-├── README.zh-CN.md    中文使用说明
-└── references/        Supporting material, where included
+├── SKILL.md              Agent instructions and workflow
+├── README.md             English guide
+├── README.zh-CN.md       中文指南
+├── references/           Methods and supporting material, when included
+├── examples/             Worked outputs, when included
+└── scripts/              Helpers in packages that need executable tooling
 ```
 
-Some packages also contain templates or scripts. The installer copies the selected package into your agent's skill location; it does not connect accounts or start campaigns. If the agent cannot find a skill, check the selected host and installation scope, then start a fresh session.
+The CLI installs selected skill packages. To use root-level templates and documentation locally, clone the repository or download the specific file. Not every package contains scripts or rendered assets. See the package guide for prerequisites and limits.
 
-Task instructions may use Chinese, English or both. Some older packages include Japanese and Korean references; follow the files present in that package. Both README languages are available for all 66 packages.
+If discovery fails, check your target agent and install scope, then start a fresh session. Manual Markdown use is possible in a text-capable assistant, but automatic skill selection and tool access depend on the host.
 
-## Contributing
+## Explore and contribute
 
-Open an [issue](https://github.com/Gingiris-1031/gingiris-skills/issues) with the skill name, your task, the observed output and what you expected. Remove private customer material from examples. For a documentation correction, keep commands and links consistent with the package's actual files.
+| Resource | Use it for |
+|---|---|
+| [Complete catalog](docs/CATALOG.md) | Compare all packages by task |
+| [Usage paths](docs/USAGE.md) | See which workflow to use first and what to hand off |
+| [Project brief](templates/growth-project-brief.md) | Assemble the context needed for a real assignment |
+| [Skill source](skills/) | Inspect instructions, references and available helpers |
+| [Hugging Face mirror](https://huggingface.co/datasets/Gingiris/gingiris-skills) | Browse the mirrored packages |
+
+Open an [issue](https://github.com/Gingiris-1031/gingiris-skills/issues) with the skill, your brief, the observed output and the part that needs improvement. Small corrections, better examples and clearer translations are useful contributions. Remove private client material before sharing.
 
 ## Support
 
-Maintained by **Iris Wei / Gingiris**. For the growth community and the separate paid resource pack, contact **staywildgrow** on WeChat. These are optional; the skills are open source.
+Maintained by **Iris Wei / Gingiris**. Explore [growth tools and consulting](https://tools.gingiris.com/), or contact **staywildgrow** on WeChat for the community and separate paid resource pack. These services are optional; the skills are open source.
 
-[Growth tools and consulting](https://tools.gingiris.com/) · [Report an issue](https://github.com/Gingiris-1031/gingiris-skills/issues) · [MIT license](LICENSE)
+If a workflow is useful, star the repository or share the relevant example so another team can find it.
+
+[MIT license](LICENSE)
+
+## Browse and try without installing
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
+```
+
+The first command lists skills and descriptions (66 on 2026-12-03). The second prints a prompt and may download supporting files to a temporary directory without a permanent installation. Give the prompt and your task materials to your assistant. [完整教程 / Usage guide](docs/USAGE.md)。

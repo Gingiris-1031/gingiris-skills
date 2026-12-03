@@ -4,15 +4,40 @@
 
 把审定文章整理为 Jekyll 发布文件，检查元信息、语言与部署结果。
 
-## 开始使用
+## 浏览、试用和安装
 
-此安装方式需要 Node.js/npm，以及支持 Skills 的 Agent。安装时选择你实际使用的助手。
+需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+
+**先看有哪些技能（不安装）：**
 
 ```bash
-npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-blog-post
+npx -y skills add Gingiris-1031/gingiris-skills -l
 ```
 
-然后向助手提出任务：
+2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
+
+**先试一次（无需正式安装）：**
+
+```bash
+npx -y skills use Gingiris-1031/gingiris-skills@gr-blog-post
+```
+
+命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+
+**长期使用（只安装本技能）：**
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-blog-post
+```
+
+按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+
+安装后在助手中明确说“请使用 gr-blog-post”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+
+
+## 调用示例
+
+向助手提出任务：
 
 ```text
 请使用 gr-blog-post。用这些材料准备 Jekyll 文章，使用认可文风，确定 canonical，并列出多语与链接发布检查。
@@ -27,6 +52,22 @@ npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-blog-post
 - 多语检查。
 - 发布审核。
 
+## 这个工作流怎样推进任务
+
+### 1. 确定读者收益
+
+明确内容要帮助读者回答的问题、作出的决定或采取的动作，再根据素材选择形式。
+
+### 2. 完成具体交付
+
+把草稿或规格写到可以继续使用的颗粒度，用来源细节和稳定文风支撑表达；选题列表不等于完整正文。
+
+### 3. 审阅实际结果
+
+核对标题与正文、事实与来源、格式与渠道是否一致，分别记录内容交付、发布与测量。
+
+**这次需要拿到：** 正文元数据；内链；多语检查；发布审核。结合上面的调用示例，检查交付是否回答了你的具体问题。
+
 ## 包内材料
 
 - [SKILL.md](SKILL.md)：工作流与执行说明。
@@ -34,9 +75,12 @@ npx skills@1.7.4 add Gingiris-1031/gingiris-skills --skill gr-blog-post
 
 联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
 
-## 相关技能
+## 什么时候换用相关技能
 
-- [AI 内容运营](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops/README.zh-CN.md)
-- [文章转社媒草稿](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill/README.zh-CN.md)
+| 工作流 | 更适合的下一步 |
+|---|---|
+| **Jekyll 博客发布工作流** | 把审定文章整理为 Jekyll 发布文件，检查元信息、语言与部署结果。 |
+| [AI 内容运营](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 |
+| [文章转社媒草稿](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 |
 
 [支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

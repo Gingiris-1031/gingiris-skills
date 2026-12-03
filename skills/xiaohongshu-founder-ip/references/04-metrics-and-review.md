@@ -28,3 +28,9 @@ Review one strong and one weak comparable note. Write expected reader payoff, ob
 ## Example: incomplete data (illustrative)
 
 A note with 20 saves / 1,000 views has a 2% save rate. A second note has zero views: its rate is undefined, not 0%. A third note has missing views: unavailable. Median among eligible notes is 2%, n=1; two excluded. This is insufficient to generalize about the account.
+
+## Numerical and attribution gate
+
+Recompute derived claims across the body, titles and every card, not only source numbers. A fall from 278 to 197 is (278−197)/278 ≈ 29.1%, not “half”. A rate moving from 4.45% to 2.38% falls by 2.07 percentage points, or about 46.5% relatively; specify which. 705/41 ≈ 17.2 is an account-level proxy, not attributed followers per note. Round only after calculation and retain the formula in the evidence map.
+
+“Five out of 41 exceed 1,000” does not prove the other 36 each have hundreds of views. Net follower growth cannot establish “without the other posts we would not have grown”. Replace such counterfactuals with hypotheses and a next comparable observation. Historical cohorts with different post ages, formats or windows are descriptive comparisons until aligned; do not infer that cadence caused growth. Never relabel a report's assertion that it checked sources as your own independent verification.
