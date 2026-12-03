@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/gingiris-logo.png" alt="Gingiris" width="100"></p>
+![Gingiris Skills — 把正在做的事，往前推一步。](docs/assets/gingiris-skills-zh.png)
 
 # Gingiris Skills
 
@@ -8,7 +8,11 @@
 
 [English](README.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
 
-![研究、内容与执行三类交付结构](docs/assets/workflow-preview-zh.svg)
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 先看交付结果
 

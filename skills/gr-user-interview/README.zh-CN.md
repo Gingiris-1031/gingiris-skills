@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # 用户访谈与需求验收
 
 [English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
 
 将访谈中的原始观察转为可验证需求、优先级与回访验收。
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 浏览、试用和安装
 

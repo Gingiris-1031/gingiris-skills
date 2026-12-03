@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/gingiris-logo.png" alt="Gingiris" width="100"></p>
+![Gingiris Skills — Make your next move.](docs/assets/gingiris-skills-en.png)
 
 # Gingiris Skills
 
@@ -10,7 +10,11 @@ An open-source library for founders and growth teams working with AI agents. Bri
 
 [![MIT license](https://img.shields.io/badge/license-MIT-4e7550)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
-![Three kinds of reviewable output: research, content and operations](docs/assets/workflow-preview-en.svg)
+
+If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+
+[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+
 
 ## See the work
 

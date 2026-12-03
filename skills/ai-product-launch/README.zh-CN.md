@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # 首个 AI 产品发布路线
 
 [English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
 
 把第一次 AI 产品发布拆成用户验证、准备和交付里程碑。
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 浏览、试用和安装
 

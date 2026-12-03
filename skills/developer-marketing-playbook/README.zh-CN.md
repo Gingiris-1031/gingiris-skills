@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # 开发者营销
 
 [English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
 
 围绕开发者要完成的任务，规划文档、演示、教程与获客路径。
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 浏览、试用和安装
 

@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # AI 内容运营
 
 [English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
 
 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 浏览、试用和安装
 

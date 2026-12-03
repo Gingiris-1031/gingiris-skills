@@ -1,3 +1,5 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # SEO/GEO Agent Migration Guide
 
 [中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
@@ -11,6 +13,11 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo-agent
 Read the maintained package's README for setup, examples and supporting resources. Existing users can inspect this package's [SKILL.md](SKILL.md) before migrating.
 
 [All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+
+If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+
+[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+
 
 ## Browse, try, then install
 

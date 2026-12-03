@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # 开源增长策略
 
 [English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
 
 根据仓库就绪度、用户任务和团队产能，选择开源发布与使用增长策略。
+
+喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+
+[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+
 
 ## 浏览、试用和安装
 

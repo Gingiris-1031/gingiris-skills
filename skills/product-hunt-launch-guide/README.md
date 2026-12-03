@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # Product Hunt First-Time Guide
 
 [中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
 
 Help first-time makers understand the preparation choices, assets and follow-up involved in a Product Hunt launch.
+
+If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+
+[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+
 
 ## Browse, try, then install
 

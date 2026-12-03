@@ -1,8 +1,15 @@
+<p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
+
 # Xiaohongshu Founder Content
 
 [中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
 
 Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan.
+
+If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+
+[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+
 
 ## Browse, try, then install
 
