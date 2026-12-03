@@ -1,0 +1,30 @@
+# Metrics and weekly review
+
+Compare the account with itself before using external benchmarks. This package provides no validated universal pass/good/strong thresholds or causal ranking rules.
+
+## Define the window
+
+Record timezone, collection date, metric source, note publication time and age at measurement. Compare notes at the same age where possible (for example seven days after publication), with similar format and audience. Separate organic and paid distribution. Do not mix impressions and views in one denominator.
+
+## Five weekly measures
+
+1. Notes published in the window.
+2. Net follower change = end count minus start count; it may be negative.
+3. Net follower change divided by published notes, only when notes > 0. Label this an account-level proxy, not attributed follows per post; other channels and older notes may contribute.
+4. Notes above a chosen reach threshold, with the threshold stated. 1,000 views may be a convenient internal goal, not a universal success standard.
+5. Median save rate across eligible notes: saves / views for each note, then median. Zero-view or missing-view notes have undefined rates; exclude and report their count. Distinguish missing from zero. Also report sample size and raw counts.
+
+Select success measures by goal: useful saves, relevant questions, profile visits or qualified inquiries when actually observable. Likes, saves and follows each describe different behavior. Saving is not proven to cause following. No one rate establishes commercial impact.
+
+## Interpretation and next test
+
+- Higher save rate with flat reach may suggest a title/cover test, but sample size, topic, distribution and measurement age are alternative explanations.
+- Higher reach with lower saves may indicate a broader audience or a title-body mismatch; inspect comments and content before deciding.
+- Flat followers despite more notes calls for checking reader fit, profile promise, exposure and goal—not an automatic topic verdict.
+- One outlier does not establish a winning format. Compare at least two comparable attempts before pausing a format; extend the window if volume is too low.
+
+Review one strong and one weak comparable note. Write expected reader payoff, observed result, uncertainty, one proposed change and the next measurement date. Keep corrections or removal available when a note is inaccurate or exposes private information; do not impose “never delete”.
+
+## Example: incomplete data (illustrative)
+
+A note with 20 saves / 1,000 views has a 2% save rate. A second note has zero views: its rate is undefined, not 0%. A third note has missing views: unavailable. Median among eligible notes is 2%, n=1; two excluded. This is insufficient to generalize about the account.
