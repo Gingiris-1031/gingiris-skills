@@ -140,3 +140,7 @@ A plan is complete when work fits capacity and every item has an owner (or an un
 This skill coordinates the operation. If installed, `gr-wechat-editorial` can handle a WeChat article/draft handoff, `gr-social-distill` can adapt a supplied article, and `gr-brand-voice-calibration` can build a detailed voice guide. None is required: the references here support a standalone workflow. Creator compensation/program design belongs in a dedicated UGC workflow when requested.
 
 See [design provenance](references/provenance.md) for what was retained and intentionally not generalized from the source guide.
+
+## Worked teaching case / 完整教学案例
+
+For an end-to-end example of inputs, output and acceptance, read [English](examples/worked-example.md) or [中文](examples/worked-example.zh-CN.md). These are labeled teaching reconstructions, not verified customer results.

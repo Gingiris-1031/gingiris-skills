@@ -2,107 +2,83 @@
 
 # X and Social Account Operations
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Complete case](examples/worked-example.md) · [All skills](https://tools.gingiris.com/skills/)
 
 Manage source-backed drafts, authorized publishing checks and measured follow-up for a social account.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## 1. When this helps
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+A fictional founder supplies a product note: in a small usability session, some participants did not find the export action. The label has been changed, but the change has not been retested. The request is one draft, not publication.
 
+Use this for an account workflow. A single draft does not require publishing credentials or create a recurring job.
 
-## Browse, try, then install
+## 2. Your inputs and first request
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+**Bring：** Target account, source material, language, format, authorization scope and analysis window.
 
-**Browse without installing:**
-
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
-npx -y skills use Gingiris-1031/gingiris-skills@gingiris-twitter-agent-ops
-```
-
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
-
-**Install this skill for ongoing use:**
+Start with the materials you have. Ask the assistant to identify missing evidence before it fills a gap with assumptions.
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-twitter-agent-ops
 ```
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gingiris-twitter-agent-ops` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
-
-
-## Example request
-
-Ask your agent:
+Run in a terminal with Node.js/npm; select your assistant. Then send this task in the assistant conversation:
 
 ```text
-Use gingiris-twitter-agent-ops. Prepare one X post from my original note and check its factual claims. If publication is authorized, verify the target account and read back the result.
+Use gingiris-twitter-agent-ops. Turn the supplied observation into one concise X draft. Check its factual claims, suggest a privacy-safe visual and prepare a reply to someone asking whether the change worked. Draft only.
+Separate evidence, assumptions and unverified items. Deliver a reviewable artifact; do not publish it.
 ```
 
-**Bring:** Target account, source material, language, format, authorization scope and analysis window. You can start with the context already available; the agent should ask for material gaps.
+<details>
+<summary>Browse, try without permanent installation, or troubleshoot</summary>
 
-## What you get
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@gingiris-twitter-agent-ops
+```
 
-- Reviewed draft.
-- Media readiness checklist.
-- Publication receipt when authorized.
-- Measurement and recovery notes.
+The first command lists repository skills. The second prints a prompt and may download supporting files to a temporary folder; it does not perform the task. A remote assistant needs access to those materials. Installation defaults to the current project; add -g for user-level scope. If discovery fails, check the selected assistant, installation scope and session reload requirements. Installing does not connect platform accounts or authorize publication.
 
-## Example
+</details>
 
-*Illustrative output; replace the sample context with your own.*
+## 3. What the finished delivery looks like
 
-Draft ready → media ready → account confirmed → submission receipt → public readback; failed or unknown delivery stays unresolved.
+**Deliverables：** Reviewed draft; media readiness checklist; publication receipt when authorized; measurement and recovery notes
 
-## How this workflow approaches the task
+> “We renamed ‘More’ to ‘Export CSV’ after three of five test participants needed help finding export. We haven’t retested it yet.” The invented teaching numbers are clearly marked; no conversion win is claimed.
 
-### 1. Match the participant and task
+This is a labeled teaching example, not a customer outcome. The linked case contains the supplied inputs, complete worked delivery and review criteria.
 
-Start with the audience, member or creator you need to reach and the useful action you can support. Avoid selecting a program only because it is popular.
+[**Read the complete worked case →**](examples/worked-example.md)
 
-### 2. Specify the collaboration
+## 4. Case and decision rationale
 
-Define the brief, support, compensation where relevant, rights and review responsibility. Make the expected contribution understandable to both sides.
+A useful observation is enough for a post. The writing stays specific without inventing a success metric or exposing participants.
 
-### 3. Close the feedback loop
+The case shows both the proposed action and the inference we should not make. Use the reasoning with your own evidence; do not copy its fictional numbers into a real claim.
 
-Record delivery and relevant participant response. Use observed questions and repeat participation to improve the next brief or activity.
+## 5. Acceptance before you use it
 
-**A useful checkpoint:** Draft ready → media ready → account confirmed → submission receipt → public readback; failed or unknown delivery stays unresolved.
+The draft stands alone; each number has a permitted source; no effect is implied before retest; current weighted length is checked before sending; the receipt is not fabricated.
 
-## Inside the package
+- The output answers the requested decision and includes the actual artifact, not only a list of tasks.
+- You can trace factual claims and see what remains unverified.
+- A proposed experiment, publication or schedule stays labeled as proposed until executed and read back.
 
-- [SKILL.md](SKILL.md): workflow and task instructions.
+[Use the practical Skill evaluation guide](https://tools.gingiris.com/guides/ai-agent-skill-evaluation/)
+
+## Workflow files and related skills
+
+- [SKILL.md](SKILL.md) — the actual workflow instructions
 - [three platform visual publishing](references/three-platform-visual-publishing.md)
 - [voice and format](references/voice-and-format.md)
 
-A draft does not require analytics credentials. A proposed schedule does not create automation; live posting needs platform access.
+- [Content Repurposing](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) — Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice.
+- [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) — Build a reusable voice guide from original writing, speech and the author’s own corrections.
+- [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) — Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar.
 
-Live research, private data and account actions depend on the tools and authorization available in your agent.
+---
 
-## Choose this or a related workflow
+If this helps you finish a real task, [give Gingiris Skills a star](https://github.com/Gingiris-1031/gingiris-skills). Share the task, the result and what was missing in an Issue; remove private material first.
 
-| Workflow | Best next task |
-|---|---|
-| **X and Social Account Operations** | Manage source-backed drafts, authorized publishing checks and measured follow-up for a social account. |
-| [Content Repurposing](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. |
-| [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | Build a reusable voice guide from original writing, speech and the author’s own corrections. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
-
-## 2.4.0: execution checks and bilingual visuals
-
-Adds G1–G4 preflight, runnable offline checks, failure recovery and source-scoped defaults. `-s gingiris-twitter-agent-ops` selects this skill; omitting the selector opens repository selection rather than necessarily installing everything. English and Chinese visuals translate explanatory labels and footer text independently.
-
-[Workflow visual](assets/workflow.en.svg) · [Pre-publish checks](references/pre-publish-gates.md) · [Changelog](CHANGELOG.md)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

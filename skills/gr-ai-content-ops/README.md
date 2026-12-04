@@ -2,114 +2,85 @@
 
 # AI Content Operations
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Complete case](examples/worked-example.md) · [All skills](https://tools.gingiris.com/skills/)
 
 Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## 1. When this helps
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+A fictional voice-assistant team has six editorial hours a week. The buyer is an operations lead planning a reception pilot. The product team can demonstrate request capture but has not verified every handoff integration. The content must help the buyer specify a pilot without inventing product behavior.
 
+Use a repurposing workflow when the source article already exists and only channel adaptation is needed.
 
-## Browse, try, then install
+## 2. Your inputs and first request
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+**Bring：** Product and competitor URLs, reader, desired action, source material and weekly capacity.
 
-**Browse without installing:**
+Start with the materials you have. Ask the assistant to identify missing evidence before it fills a gap with assumptions.
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-ai-content-ops
+```
+
+Run in a terminal with Node.js/npm; select your assistant. Then send this task in the assistant conversation:
+
+```text
+Use gr-ai-content-ops. Using the supplied buyer question and task-led demo as a format reference, create one complete blog, a native LinkedIn draft and a four-week plan within six hours per week. Mark product and search evidence still missing.
+Separate evidence, assumptions and unverified items. Deliver a reviewable artifact; do not publish it.
+```
+
+<details>
+<summary>Browse, try without permanent installation, or troubleshoot</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-ai-content-ops
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+The first command lists repository skills. The second prints a prompt and may download supporting files to a temporary folder; it does not perform the task. A remote assistant needs access to those materials. Installation defaults to the current project; add -g for user-level scope. If discovery fails, check the selected assistant, installation scope and session reload requirements. Installing does not connect platform accounts or authorize publication.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
-```
+## 3. What the finished delivery looks like
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
+**Deliverables：** Audience and angle brief; SEO/GEO page intent; full drafts; visual briefs; calendar and review ledger
 
-Then explicitly ask your assistant to use `gr-ai-content-ops` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+> One buyer question → a complete handoff guide, native LinkedIn draft, visual brief and four-week plan. The case includes the full copy, not only topic titles.
 
+This is a labeled teaching example, not a customer outcome. The linked case contains the supplied inputs, complete worked delivery and review criteria.
 
-## Example request
+[**Read the complete worked case →**](examples/worked-example.md)
 
-Ask your agent:
+## 4. Case and decision rationale
 
-```text
-Use gr-ai-content-ops. Our B2B product has two demos and six hours per week. Research an early-stage competitor, propose one useful blog and a native LinkedIn draft, and state what needs verification.
-```
+The blog gives the buyer a decision tool. The social post explains a concrete tension before linking to it. A monthly plan reuses the same question while leaving room for observed reader feedback.
 
-**Bring:** Product and competitor URLs, reader, desired action, source material and weekly capacity. You can start with the context already available; the agent should ask for material gaps.
+The case shows both the proposed action and the inference we should not make. Use the reasoning with your own evidence; do not copy its fictional numbers into a real claim.
 
-## What you get
+## 5. Acceptance before you use it
 
-- Audience and angle brief.
-- SEO/GEO page intent.
-- Full drafts.
-- Visual briefs.
-- Calendar and review ledger.
+The full draft answers the promised question; no fictional integration is claimed; keyword demand remains a hypothesis; the CTA matches the buyer task; each week fits the stated capacity and has an observable review signal.
 
-## Example
+- The output answers the requested decision and includes the actual artifact, not only a list of tasks.
+- You can trace factual claims and see what remains unverified.
+- A proposed experiment, publication or schedule stays labeled as proposed until executed and read back.
 
-*Illustrative output; replace the sample context with your own.*
+[Use the practical Skill evaluation guide](https://tools.gingiris.com/guides/ai-agent-skill-evaluation/)
 
-| Decision | Example output |
-|---|---|
-| Reader | Operations lead evaluating a voice-agent pilot |
-| Question | What happens when a call needs a human? |
-| Main asset | Blog explaining handoff conditions, with a tested call transcript |
-| Distribution | LinkedIn post explaining one failure case and linking to the guide |
-| Missing evidence | Product-specific handoff behavior must be tested before drafting claims |
+## Workflow files and related skills
 
-## How this workflow approaches the task
-
-### 1. Choose the reader payoff
-
-Identify the specific question, decision or action the piece should help with. Match the source material to that purpose before choosing a format.
-
-### 2. Produce the artifact
-
-Write the requested draft or specification at a usable level of detail. Use source examples and a consistent voice; a list of topics is not a finished article.
-
-### 3. Review the actual result
-
-Check the promise against the body, the facts against their sources, and the format against the delivery surface. Publishing and measurement remain distinct tasks.
-
-**A useful checkpoint:** Reader problem → supported angle → parent blog brief → LinkedIn explanation → visual asset task → review date.
-
-## See the complete example
-
-[Open the input brief, editorial decisions and finished output](examples/worked-example.md). This shows the level of detail to ask for—not only the names of the deliverables.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
+- [SKILL.md](SKILL.md) — the actual workflow instructions
 - [audience first](references/audience-first.md)
 - [channels](references/channels.md)
 - [competitor content](references/competitor-content.md)
 - [delivery](references/delivery.md)
 
-A calendar is a plan, not a scheduled job. Draft quality checks do not establish reader demand or business results.
+- [Competitor Research Playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook) — Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment.
+- [Content Repurposing](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) — Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice.
+- [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) — Build a reusable voice guide from original writing, speech and the author’s own corrections.
 
-Live research, private data and account actions depend on the tools and authorization available in your agent.
+---
 
-## Choose this or a related workflow
+If this helps you finish a real task, [give Gingiris Skills a star](https://github.com/Gingiris-1031/gingiris-skills). Share the task, the result and what was missing in an Issue; remove private material first.
 
-| Workflow | Best next task |
-|---|---|
-| **AI Content Operations** | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. |
-| [Competitor Research Playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook) | Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment. |
-| [Content Repurposing](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

@@ -2,109 +2,85 @@
 
 # 竞品研究与决策
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [完整案例](examples/worked-example.zh-CN.md) · [全部技能](https://tools.gingiris.com/skills/zh/)
 
 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+## 1. 适用场景
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+某虚构开发者工具想借鉴成熟竞品的发布策略。手上有一篇早期入门教程、今天的客户 Logo 页和一张没有时间口径的流量图。要决定的是先做哪份内容，不是谁的声量最大。
 
+先选定决策问题和时间窗口；公司简介不等于早期获客路径还原。
 
-## 浏览、试用和安装
+## 2. 输入与调用
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+**准备素材：** 我方产品、买方、市场、阶段、要做的决定、竞品网址和研究上限
 
-**先看有哪些技能（不安装）：**
+先带已有材料开始；让助手指出哪些证据缺失，再决定补充或明确标记假设。
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s competitor-research-playbook
+```
+
+在装有 Node.js/npm 的终端运行，按提示选择助手。然后在助手对话中发送任务：
+
+```text
+使用 competitor-research-playbook. 对照一个相关竞品最早可得的内容，研究我们发布阶段的 SaaS；区分事实与推断，提出本周能执行的测试。
+区分证据、假设与待核实项。交付可审阅成品，先不发布。
+```
+
+<details>
+<summary>浏览、临时试用与安装排查</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
-
-**先试一次（无需正式安装）：**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@competitor-research-playbook
 ```
 
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+第一条列出主库技能；第二条输出 prompt，并可能下载参考文件到临时目录，不会自动完成任务。远程助手需要能访问这些材料。安装默认作用于当前项目，加 -g 为用户级；发现不了技能时，核对选择的助手、安装范围与是否需要重载会话。安装不等于连接平台账号或授予发布权限。
 
-**长期使用（只安装本技能）：**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill competitor-research-playbook
-```
+## 3. 完整交付预览
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+**交付内容：** 对标理由；历史时间线；证据表；反证；我方行动卡
 
-安装后在助手中明确说“请使用 competitor-research-playbook”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+> 早期入门教程 → 借鉴可运行任务的表达。当前客户 Logo → 不推断早期付费。下一步实验 → 请有相同任务的开发者运行教程。
 
+这是明确标记的教学示例，不是客户成果。下方案例包含输入素材、完整交付和审阅标准。
 
-## 调用示例
+[**阅读完整案例 →**](examples/worked-example.zh-CN.md)
 
-向助手提出任务：
+## 4. 案例与判断依据
 
-```text
-请使用 competitor-research-playbook。对照一个相关竞品最早可得的内容，研究我们发布阶段的 SaaS；区分事实与推断，提出本周能执行的测试。
-```
+可以迁移的是用户任务和证明方式，不是竞品的规模。反证和缺失证据会改变最终内容选择。
 
-**准备材料：** 我方产品、买方、市场、阶段、要做的决定、竞品网址和研究上限。已有上下文可直接使用，影响交付的缺口再补充。
+案例同时展示应该采取的行动，以及不能得出的推断。可以把判断方法用于自己的证据，不能把虚构数字复制成真实主张。
 
-## 交付内容
+## 5. 验收标准
 
-- 对标理由。
-- 历史时间线。
-- 证据表。
-- 反证。
-- 我方行动卡。
+实际观察必须有原始 URL、日期和范围；区分 Logo、使用与付费；交付来源表、一条被否定的推断和一个团队能执行的实验。
 
-## 输出示例
+- 结果回答了本次决策问题，并包含实际交付，不只是待办清单。
+- 事实可以追溯，未核实事项清楚可见。
+- 实验、发布和排期在真实执行并回读前，仍标为建议。
 
-*以下是示意内容，不是客户业绩。*
+[查看 Skill 实用验收指南](https://tools.gingiris.com/zh/guides/ai-agent-skill-evaluation/)
 
-| 发现 | 证据 | 决定 |
-|---|---|---|
-| 早期内容回答买家的部署问题 | 选定发布窗口内的原始文章与日期 | 测试一篇面向我方买家的部署指南 |
-| 今天官网出现一个客户 Logo | 只有当前首页 | 不把它判定为早期付费客户 |
+## 工作流文件与相关技能
 
-## 这个工作流怎样推进任务
-
-### 1. 明确决策
-
-先确定用户任务、比较阶段和研究要支持的决定，把宽泛题目收敛为有边界的问题。
-
-### 2. 整理证据
-
-分开记录观察、来源日期与解释，用替代解释判断下一步真正需要补哪条证据。
-
-### 3. 交接行动
-
-把发现转为实验、需求或跟进任务，写出可观察的检查方法，并保留未解决的问题。
-
-**这次需要拿到：** 对标理由；历史时间线；证据表；反证；我方行动卡。结合上面的调用示例，检查交付是否回答了你的具体问题。
-
-## 查看完整交付示例
-
-[打开输入背景、选择依据和完整交付示例](examples/worked-example.zh-CN.md)。用它判断颗粒度，不必只根据交付物名称想象效果。
-
-## 包内材料
-
-- [SKILL.md](SKILL.md)：工作流与执行说明。
+- [SKILL.md](SKILL.md) — 实际执行指引
 - [decision-review.md](references/decision-review.md)
 - [early-customer-evidence.md](references/early-customer-evidence.md)
 - [history.md](references/history.md)
 - [podcast-evidence.md](references/podcast-evidence.md)
 
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
+- [竞品分析执行入口](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor) — 执行聚焦的竞品扫描，把发现交接为用户假设和下一步决策。
+- [开源增长渠道归因](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/oss-growth-attribution) — 用公开证据还原仓库增长阶段与代表内容，并明确渠道归因的限度。
+- [AI 内容运营](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) — 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。
 
-## 什么时候换用相关技能
+---
 
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **竞品研究与决策** | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 |
-| [竞品分析执行入口](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor) | 执行聚焦的竞品扫描，把发现交接为用户假设和下一步决策。 |
-| [开源增长渠道归因](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/oss-growth-attribution) | 用公开证据还原仓库增长阶段与代表内容，并明确渠道归因的限度。 |
+如果它帮你完成了实际任务， [欢迎给 Gingiris Skills 点个 Star](https://github.com/Gingiris-1031/gingiris-skills). 也欢迎在 Issue 分享任务、结果和缺失之处，请先移除私密材料。
 
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

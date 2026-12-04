@@ -37,3 +37,7 @@ Select benchmarks by buyer, job, business model, stage and market. Distinguish d
 ## Decision and evidence review / 决策验收
 
 For page-purpose branches, social metric denominators, misleading growth inferences and a one-page action review, read [decision review](research/decision-review.md). 用它检查结论是否能解释、适用并验证，而不只检查报告是否完整。
+
+## Worked teaching case / 完整教学案例
+
+For an end-to-end example of inputs, output and acceptance, read [English](../examples/worked-example.md) or [中文](../examples/worked-example.zh-CN.md). These are labeled teaching reconstructions, not verified customer results.

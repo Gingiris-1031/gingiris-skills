@@ -2,101 +2,85 @@
 
 # SEO & AI Search Strategy
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Complete case](examples/worked-example.md) · [All skills](https://tools.gingiris.com/skills/)
 
 Map buyer questions to useful pages and a measurable SEO/GEO improvement plan.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## 1. When this helps
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+A fictional reporting product gets repeated questions about exporting filtered reports. Its homepage mentions exports, its help page explains only where to click, and a proposed blog would repeat the same answer. The team can improve one page this week.
 
+Use a technical audit workflow for a specific crawling defect; this skill chooses page intent, evidence and priorities.
 
-## Browse, try, then install
+## 2. Your inputs and first request
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+**Bring：** Website; product evidence; buyer questions; target markets; search data
 
-**Browse without installing:**
+Start with the materials you have. Ask the assistant to identify missing evidence before it fills a gap with assumptions.
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-seo-geo
+```
+
+Run in a terminal with Node.js/npm; select your assistant. Then send this task in the assistant conversation:
+
+```text
+Use gingiris-seo-geo. Our export question already has a help page and we can improve only one page this week. Map the buyer questions to that owner, draft the CSV section and list unverified behavior.
+Separate evidence, assumptions and unverified items. Deliver a reviewable artifact; do not publish it.
+```
+
+<details>
+<summary>Browse, try without permanent installation, or troubleshoot</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gingiris-seo-geo
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+The first command lists repository skills. The second prints a prompt and may download supporting files to a temporary folder; it does not perform the task. A remote assistant needs access to those materials. Installation defaults to the current project; add -g for user-level scope. If discovery fails, check the selected assistant, installation scope and session reload requirements. Installing does not connect platform accounts or authorize publication.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo
-```
+## 3. What the finished delivery looks like
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
+**Deliverables：** Intent-to-page map; content briefs; technical priorities; citation evidence checks
 
-Then explicitly ask your assistant to use `gingiris-seo-geo` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+> Existing export help page → tested CSV explanation → sample-export CTA. Keep one page owner; leave untested PDF support unclaimed.
 
+This is a labeled teaching example, not a customer outcome. The linked case contains the supplied inputs, complete worked delivery and review criteria.
 
-## Example request
+[**Read the complete worked case →**](examples/worked-example.md)
 
-Ask your agent:
+## 4. Case and decision rationale
 
-```text
-Use gingiris-seo-geo. Our SaaS has product pages but no comparison content. Map buyer questions to a small set of pages and explain what evidence each needs.
-```
+The buyer needs a usable answer and a trustworthy test. Another URL would split ownership without adding a distinct question. A sample export supports a narrow behavior claim, not every file format or account tier.
 
-**Bring:** Website; product evidence; buyer questions; target markets; search data. You can start with the context already available; the agent should ask for material gaps.
+The case shows both the proposed action and the inference we should not make. Use the reasoning with your own evidence; do not copy its fictional numbers into a real claim.
 
-## What you get
+## 5. Acceptance before you use it
 
-- Intent-to-page map.
-- Content briefs.
-- Technical priorities.
-- Citation evidence checks.
+Confirm the existing owner; rerun the fixture export; remove untested capabilities; check visible links and canonical; compare like-for-like page/query data after a stated window.
 
-## Example
+- The output answers the requested decision and includes the actual artifact, not only a list of tasks.
+- You can trace factual claims and see what remains unverified.
+- A proposed experiment, publication or schedule stays labeled as proposed until executed and read back.
 
-*Illustrative output; replace the sample context with your own.*
+[Use the practical Skill evaluation guide](https://tools.gingiris.com/guides/ai-agent-skill-evaluation/)
 
-Query: can I export my data? Page: export guide. Proof: tested formats and plan limits. CTA: try one export.
+## Workflow files and related skills
 
-## How this workflow approaches the task
-
-### 1. Establish the observation window
-
-Name the site, market, query set and collection dates. Distinguish available measurements from inaccessible sources before diagnosing performance.
-
-### 2. Connect evidence to a page
-
-Explain which reader intent or technical issue affects which URL. A keyword, citation or backlink is meaningful only in its page and audience context.
-
-### 3. Prioritize and verify
-
-Select the smallest useful content or technical change, state its expected signal and recheck after delivery. Keep crawlability, indexing and ranking as separate states.
-
-**A useful checkpoint:** Query: can I export my data? Page: export guide. Proof: tested formats and plan limits. CTA: try one export.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
+- [SKILL.md](SKILL.md) — the actual workflow instructions
 - [2c adaptation](references/2c-adaptation.md)
 - [comparison pages](references/comparison-pages.md)
 - [content sop](references/content-sop.md)
 - [geo evidence standard](references/geo-evidence-standard.md)
 
-Live research, private data and account actions depend on the tools and authorization available in your agent.
+- [Technical SEO Audit and Monitoring](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-seo-patrol) — Inspect site health, search evidence and metadata issues, then separate verified findings from missing observations.
+- [AI Search Citation Tracking](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-geo-cite) — Check whether selected AI answers cite your pages and prepare evidence-grounded improvements to those pages.
+- [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) — Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar.
 
-## Choose this or a related workflow
+---
 
-| Workflow | Best next task |
-|---|---|
-| **SEO & AI Search Strategy** | Map buyer questions to useful pages and a measurable SEO/GEO improvement plan. |
-| [Technical SEO Audit and Monitoring](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-seo-patrol) | Inspect site health, search evidence and metadata issues, then separate verified findings from missing observations. |
-| [AI Search Citation Tracking](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-geo-cite) | Check whether selected AI answers cite your pages and prepare evidence-grounded improvements to those pages. |
+If this helps you finish a real task, [give Gingiris Skills a star](https://github.com/Gingiris-1031/gingiris-skills). Share the task, the result and what was missing in an Issue; remove private material first.
 
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

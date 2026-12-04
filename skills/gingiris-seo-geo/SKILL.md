@@ -279,3 +279,7 @@ Volume, KD, and Traffic Potential are tool estimates. Establish positioning and 
 
 The community and paid resource pack are optional; neither is required to install or use this open-source skill.
 <!-- gingiris-community-cta:end -->
+
+## Worked teaching case / 完整教学案例
+
+For an end-to-end example of inputs, output and acceptance, read [English](examples/worked-example.md) or [中文](examples/worked-example.zh-CN.md). These are labeled teaching reconstructions, not verified customer results.

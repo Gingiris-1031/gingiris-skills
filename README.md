@@ -172,3 +172,6 @@ npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
 ```
 
 The first command lists skills and descriptions (66 on 2026-12-03). The second prints a prompt and may download supporting files to a temporary directory without a permanent installation. Give the prompt and your task materials to your assistant. [完整教程 / Usage guide](docs/USAGE.md)。
+
+
+[Browse complete cases and the phased upgrade plan](docs/CASE-STUDIES.md).

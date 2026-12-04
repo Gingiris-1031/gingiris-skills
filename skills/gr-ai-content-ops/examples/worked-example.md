@@ -1,58 +1,118 @@
-# A buyer question becomes a blog and LinkedIn draft
+# One buyer question becomes a useful blog and a month of distribution
 
-## Brief
+> Teaching reconstruction: fictional product, invented data and proposed actions. It draws on recurring operating questions, not an identifiable client record. No client name, original quotation or actual performance result is reproduced.
 
-A fictional voice-agent product has a demo, support notes and six content hours per week. Its buyer asks who handles a call that needs a human. No tested integration details are supplied.
+## 1. Situation and decision
 
-## Positioning and search intent
+A fictional voice-assistant team has six editorial hours a week. The buyer is an operations lead planning a reception pilot. The product team can demonstrate request capture but has not verified every handoff integration. The content must help the buyer specify a pilot without inventing product behavior.
 
-| Field | Editorial choice |
+## 2. Supplied inputs
+
+| Input | Editorial use |
 |---|---|
-| Reader | Operations lead deciding whether a reception pilot is workable |
-| Decision | Define ownership of the next action before selecting a tool |
-| Candidate query | AI receptionist human handoff |
-| Page role | Evaluation guide, not a feature announcement |
-| Angle | Separate answering, callback ownership and confirmed booking |
-| Proof required | Actual configured handoff behavior and failure cases |
+| Repeated buyer question | Who owns a request the assistant cannot finish? |
+| Demonstrable behavior | Sample request can be recorded; no booking confirmation is proven |
+| Competitor material | A task-led demo, used only as a format reference |
+| Search phrase candidate | AI receptionist human handoff; demand and SERP intent not yet verified |
+| Business action | Ask a qualified buyer to bring one call type to a pilot-scoping conversation |
 
-The query is an intent hypothesis. No search volume, difficulty or ranking is implied. Check live results before finalizing the page brief.
+## 3. Copyable request
 
-## Blog draft excerpt
+```text
+Use gr-ai-content-ops. Using the supplied buyer question and task-led demo as a format reference, create one complete blog, a native LinkedIn draft and a four-week plan within six hours per week. Mark product and search evidence still missing.
+Use the teaching fixture above. Keep invented evidence labeled; return a draft without publishing.
+```
 
-### Before you pilot an AI receptionist, decide who owns the next action
+## 4. Complete worked delivery
 
-An answered call can end in several different places. The caller may have received the information they needed. They may still be waiting for a callback. Or they may believe an appointment has been booked even though nobody has confirmed it.
+### Editorial brief
 
-Those are different outcomes, and a useful pilot needs to distinguish them.
+**Page position:** an evaluation guide for deciding how a pilot should handle unfinished requests. It is not a claim that the fictional product already supports every integration. The query is a research candidate; check live search results and existing site pages before choosing a URL. Reuse an existing handoff guide if it already owns this question.
 
-Start with one common call type. Write down what the caller needs, what information the system must collect and who is responsible if it cannot finish. Then define the confirmation the caller receives. “We recorded your request” should not be evaluated as “your appointment is confirmed.”
+### Complete blog draft
 
-Use that description to design the demo. Include an ordinary call and a case the system cannot complete. Watch what happens to the request: where it lands, who sees it and what the caller hears next.
+# Before an AI reception pilot, decide who owns the next action
 
-The result is a smaller, more useful pilot brief. It lets the team evaluate a real responsibility boundary instead of comparing a list of features.
+An answered call is not always a resolved request. A caller may receive the information they needed, leave a callback request, or believe an appointment has been booked. Those are different outcomes, even if each conversation sounds smooth.
 
-*This excerpt explains a general evaluation method. Product-specific claims need observed behavior before they enter the article.*
+Before choosing a reception pilot, write down what should happen after one common call. A useful starting point is a caller asking to change an appointment. Who can authorize the change? What information must be checked? What should the caller hear if the change cannot be completed?
 
-## Native LinkedIn draft
+## Give each outcome a visible state
+
+Use three plain descriptions: information delivered, request recorded, and action confirmed. The wording matters because a recorded request is not a confirmed booking. If the system has only collected a preferred time, the caller should not leave believing the appointment has changed.
+
+For each state, record what evidence proves it. A conversation transcript may show that the request was captured. Confirmation of a booking requires evidence from the system responsible for that booking. Do not substitute the assistant's confident wording for that evidence.
+
+## Assign the unfinished request
+
+A callback request is useful when someone owns it. Define the responsible role, where the request appears, and how that person knows action is required. Then describe what happens outside staffed hours or when the first owner cannot respond.
+
+These are pilot design questions, not universal response-time promises. The appropriate timing depends on the business and the type of request. Record the actual commitment instead of borrowing an impressive number from another vendor's marketing page.
+
+## Test an ordinary call and an incomplete one
+
+Start with a routine call that the team expects to finish. Then test a call that lacks required information or needs human judgment. Observe where each request lands, what the caller hears, and what the owner sees.
+
+A useful test record contains the call type, intended result, observed state, supporting evidence and next owner. Include failures. If the handoff cannot be observed, write “not verified” rather than marking the pilot ready.
+
+## Use a small worksheet before expanding
+
+| Pilot question | Fill in before starting |
+|---|---|
+| Which call type are we testing? | One specific request |
+| What counts as complete? | The evidence required for confirmation |
+| What happens when it is incomplete? | Recorded state and caller wording |
+| Who owns the next action? | Role and destination |
+| What happens outside staffed hours? | An explicit fallback |
+
+This worksheet gives a buyer something more useful than a list of features: a way to compare the responsibility boundaries of different options. Bring one call type and its current handoff process to the pilot conversation. That is enough to identify which behavior needs to be demonstrated next.
+
+### Native LinkedIn draft
 
 An answered call and a resolved request are different things.
 
-Before running an AI reception pilot, I would ask the team to choose one common call type and write down three details:
+Before an AI reception pilot, I would write down three states: information delivered, request recorded, action confirmed.
 
-• What should the caller leave with?
-• Who owns the request if the system cannot complete it?
-• What confirmation does the caller actually receive?
+The gap appears when a caller thinks a booking is confirmed, while the team has only recorded a preferred time. The transcript can sound excellent and the job can still be unfinished.
 
-A callback request is a valid outcome when someone owns the callback. It becomes a problem when the caller thinks something is booked and the team thinks it has only collected a lead.
+A practical demo should show one ordinary call and one incomplete call. Where does each request land? What does the caller hear? Who owns the next action?
 
-That is the boundary I would test in a demo: one ordinary call, one incomplete call, and the handoff after each.
+The guide includes a short worksheet for answering those questions before choosing a pilot. [Attach the reviewed guide URL.]
 
-The guide below includes a worksheet for specifying that responsibility before choosing a pilot tool.
+### Four-week plan, within the stated capacity
 
-[Attach the reviewed guide URL before publication.]
+| Week | Main work | Distribution and observation |
+|---|---|---|
+| 1 | Verify the task model, check existing page ownership and edit the guide | Publish only after review; collect the questions readers ask |
+| 2 | Record a permitted example of an incomplete request | Share the LinkedIn draft and a three-state diagram |
+| 3 | Answer the most repeated substantive question | Update the original guide rather than opening a duplicate page |
+| 4 | Review page actions and qualified pilot questions | Decide whether to refine this guide or select a different buyer question |
 
-## Visual and delivery plan
+This is a proposed schedule, not a created automation. The visual brief is three boxes—delivered, recorded, confirmed—with the responsible role below each. Do not draw an integration that has not been tested.
 
-Use a three-column diagram: caller need → recorded state → responsible owner. Do not draw a product integration that has not been tested. Deliver the article brief, draft excerpt, LinkedIn draft and visual brief together. A six-hour budget is a planning constraint, not a claim about measured production time.
+### Capacity budget and review ledger
 
-Review qualified pilot questions separately from page visits. One post cannot establish demand or attribution.
+The supplied demo is a format reference only. No early-competitor research is claimed by this case; that would require its own dated source ledger.
+
+| Week | Verification | Writing / editing | Visual / distribution prep | Review / reserve | Total |
+|---|---:|---:|---:|---:|---:|
+| 1 | 1.5h | 3h | 0.5h | 1h | 6h |
+| 2 | 1h | 1.5h | 2h | 1.5h | 6h |
+| 3 | 1.5h | 2h | 1h | 1.5h | 6h |
+| 4 | 1h | 1h | 1h | 3h | 6h |
+
+These are planning estimates. If evidence collection exceeds its allocation, postpone the visual or distribution step; do not substitute invented evidence to stay on schedule.
+
+Review ledger example: asset = handoff guide; state = proposed; owner = content lead; evidence gap = configured fallback behavior; planned review = end of week 1; observed result = unknown; next decision = approve after verification or retain draft. No scheduled job or published result exists in this fixture.
+
+## 5. Why this decision
+
+The blog gives the buyer a decision tool. The social post explains a concrete tension before linking to it. A monthly plan reuses the same question while leaving room for observed reader feedback.
+
+## 6. Acceptance and next run
+
+The full draft answers the promised question; no fictional integration is claimed; keyword demand remains a hypothesis; the CTA matches the buyer task; each week fits the stated capacity and has an observable review signal.
+
+Replace the fixture with your own permitted materials before making real-world claims. Record missing inputs as unknown. Outcomes remain unmeasured until an authorized real run supplies evidence.
+
+[Back to the usage guide](../README.md)

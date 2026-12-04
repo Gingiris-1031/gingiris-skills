@@ -2,112 +2,85 @@
 
 # AI 内容运营
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [完整案例](examples/worked-example.zh-CN.md) · [全部技能](https://tools.gingiris.com/skills/zh/)
 
 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+## 1. 适用场景
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+某虚构语音助手团队每周可投入六小时做内容。目标读者是准备前台接待试点的运营负责人。产品团队能演示需求记录，但尚未逐一验证人工接管集成。内容需要帮助买家定义试点，不能编造产品能力。
 
+如果已有完整文章，只需转成不同平台文案，可以选择文章转社媒工作流。
 
-## 浏览、试用和安装
+## 2. 输入与调用
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+**准备素材：** 产品网址、竞品网址、目标读者、期望行动、素材和每周工时
 
-**先看有哪些技能（不安装）：**
+先带已有材料开始；让助手指出哪些证据缺失，再决定补充或明确标记假设。
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-ai-content-ops
+```
+
+在装有 Node.js/npm 的终端运行，按提示选择助手。然后在助手对话中发送任务：
+
+```text
+使用 gr-ai-content-ops. 依据给定买家问题，并将任务演示作为格式参考，写一篇完整博客、一条 LinkedIn 原生草稿，以及每周六小时以内的四周计划，标出尚缺的产品和搜索证据。
+区分证据、假设与待核实项。交付可审阅成品，先不发布。
+```
+
+<details>
+<summary>浏览、临时试用与安装排查</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
-
-**先试一次（无需正式安装）：**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-ai-content-ops
 ```
 
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+第一条列出主库技能；第二条输出 prompt，并可能下载参考文件到临时目录，不会自动完成任务。远程助手需要能访问这些材料。安装默认作用于当前项目，加 -g 为用户级；发现不了技能时，核对选择的助手、安装范围与是否需要重载会话。安装不等于连接平台账号或授予发布权限。
 
-**长期使用（只安装本技能）：**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
-```
+## 3. 完整交付预览
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+**交付内容：** 受众与角度简报；SEO/GEO 页面意图；完整草稿；配图说明；排期与复盘台账
 
-安装后在助手中明确说“请使用 gr-ai-content-ops”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+> 一个买家问题 → 完整接管指南、LinkedIn 原生草稿、配图说明与四周计划。案例包含完整正文，不只是选题标题。
 
+这是明确标记的教学示例，不是客户成果。下方案例包含输入素材、完整交付和审阅标准。
 
-## 调用示例
+[**阅读完整案例 →**](examples/worked-example.zh-CN.md)
 
-向助手提出任务：
+## 4. 案例与判断依据
 
-```text
-请使用 gr-ai-content-ops。我们有两份产品演示，每周六小时。研究一个竞品的早期内容，给出一篇有用的博客方案和完整 LinkedIn 草稿，标注待验证事实。
-```
+博客给读者一个可以使用的决策工具；社媒先讲清具体矛盾，再引导阅读。月度计划围绕同一个问题复用素材，同时为真实读者反馈留出空间。
 
-**准备材料：** 产品网址、竞品网址、目标读者、期望行动、素材和每周工时。已有上下文可直接使用，影响交付的缺口再补充。
+案例同时展示应该采取的行动，以及不能得出的推断。可以把判断方法用于自己的证据，不能把虚构数字复制成真实主张。
 
-## 交付内容
+## 5. 验收标准
 
-- 受众与角度简报。
-- SEO/GEO 页面意图。
-- 完整草稿。
-- 配图说明。
-- 排期与复盘台账。
+完整正文回答标题承诺的问题；不宣称虚构集成能力；关键词需求仍标为假设；CTA对应买家任务；每周安排符合投入约束并有可观察的复核信号。
 
-## 输出示例
+- 结果回答了本次决策问题，并包含实际交付，不只是待办清单。
+- 事实可以追溯，未核实事项清楚可见。
+- 实验、发布和排期在真实执行并回读前，仍标为建议。
 
-*以下是示意内容，不是客户业绩。*
+[查看 Skill 实用验收指南](https://tools.gingiris.com/zh/guides/ai-agent-skill-evaluation/)
 
-| 决策 | 输出示例 |
-|---|---|
-| 读者 | 评估语音 Agent 试点的运营负责人 |
-| 问题 | 电话需要人工接管时会发生什么？ |
-| 主内容 | 用已测试的通话记录解释接管条件的博客 |
-| 分发 | LinkedIn 讲清一个失败场景，再链接到指南 |
-| 证据缺口 | 产品实际接管行为需先验证，不能编造 |
+## 工作流文件与相关技能
 
-## 这个工作流怎样推进任务
-
-### 1. 确定读者收益
-
-明确内容要帮助读者回答的问题、作出的决定或采取的动作，再根据素材选择形式。
-
-### 2. 完成具体交付
-
-把草稿或规格写到可以继续使用的颗粒度，用来源细节和稳定文风支撑表达；选题列表不等于完整正文。
-
-### 3. 审阅实际结果
-
-核对标题与正文、事实与来源、格式与渠道是否一致，分别记录内容交付、发布与测量。
-
-**这次需要拿到：** 受众与角度简报；SEO/GEO 页面意图；完整草稿；配图说明；排期与复盘台账。结合上面的调用示例，检查交付是否回答了你的具体问题。
-
-## 查看完整交付示例
-
-[打开输入背景、选择依据和完整交付示例](examples/worked-example.zh-CN.md)。用它判断颗粒度，不必只根据交付物名称想象效果。
-
-## 包内材料
-
-- [SKILL.md](SKILL.md)：工作流与执行说明。
+- [SKILL.md](SKILL.md) — 实际执行指引
 - [audience-first.md](references/audience-first.md)
 - [channels.md](references/channels.md)
 - [competitor-content.md](references/competitor-content.md)
 - [delivery.md](references/delivery.md)
 
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
+- [竞品研究与决策](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook) — 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。
+- [文章转社媒草稿](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) — 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。
+- [个人与品牌文风校准](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) — 以本人原文、原话和亲手修改为依据，提炼能复用、可试写验证的文风指南。
 
-## 什么时候换用相关技能
+---
 
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **AI 内容运营** | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 |
-| [竞品研究与决策](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/competitor-research-playbook) | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 |
-| [文章转社媒草稿](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 |
+如果它帮你完成了实际任务， [欢迎给 Gingiris Skills 点个 Star](https://github.com/Gingiris-1031/gingiris-skills). 也欢迎在 Issue 分享任务、结果和缺失之处，请先移除私密材料。
 
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

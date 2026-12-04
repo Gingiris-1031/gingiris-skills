@@ -17,7 +17,10 @@ for f in src.rglob('*'):
         if str(rel) == 'SKILL.md':
             data = text.replace('name: competitor-research-playbook\n','name: gr-competitor-research\n',1).encode()
         outputs[ROOT/'skills/gr-competitor-research'/rel] = data
-outputs[ROOT/'skills/gr-competitor/references/research-workflow.md'] = text.split('---',2)[2].lstrip().replace('(references/','(research/').encode()
+outputs[ROOT/'skills/gr-competitor/references/research-workflow.md'] = text.split('---',2)[2].lstrip().replace('(references/','(research/').replace('(examples/','(../examples/').encode()
+for f in (src/'examples').rglob('*'):
+    if f.is_file():
+        outputs[ROOT/'skills/gr-competitor/examples'/f.relative_to(src/'examples')] = f.read_bytes()
 for f in (src/'references').rglob('*'):
     if f.is_file():
         data = f.read_bytes()

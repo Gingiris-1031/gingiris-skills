@@ -159,3 +159,6 @@ npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
 ```
 
 第一条列出技能与描述（2026-12-03 实测 66 项）；第二条输出 prompt，并可能下载参考文件到临时目录，不是正式安装。把 prompt 与任务素材交给助手继续。 [完整教程 / Usage guide](docs/USAGE.zh-CN.md)。
+
+
+[查看完整案例与分阶段补全清单](docs/CASE-STUDIES.md)。

@@ -2,89 +2,81 @@
 
 # 产品发布策略
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [完整案例](examples/worked-example.zh-CN.md) · [全部技能](https://tools.gingiris.com/skills/zh/)
 
 选择与买家匹配的发布路径，再安排准备、交付和激活跟进。
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+## 1. 适用场景
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+某虚构开发者工具可以生成样例报告。团队已有漂亮的宣传文案，却没做过从零安装测试，也没有明确的支持负责人。准备窗口为一周。
 
+负责发布准备与分发安排，不承诺平台排名，也不自动授权对外发帖。
 
-## 浏览、试用和安装
+## 2. 输入与调用
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+**准备素材：** 产品、受众、就绪度、发布窗口、资源
 
-**先看有哪些技能（不安装）：**
+先带已有材料开始；让助手指出哪些证据缺失，再决定补充或明确标记假设。
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-launch
+```
+
+在装有 Node.js/npm 的终端运行，按提示选择助手。然后在助手对话中发送任务：
+
+```text
+使用 gingiris-launch. 给开发者工具制定发布计划，判断是否适合 Product Hunt，定义注册后的首次有效动作。
+区分证据、假设与待核实项。交付可审阅成品，先不发布。
+```
+
+<details>
+<summary>浏览、临时试用与安装排查</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
-
-**先试一次（无需正式安装）：**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gingiris-launch
 ```
 
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+第一条列出主库技能；第二条输出 prompt，并可能下载参考文件到临时目录，不会自动完成任务。远程助手需要能访问这些材料。安装默认作用于当前项目，加 -g 为用户级；发现不了技能时，核对选择的助手、安装范围与是否需要重载会话。安装不等于连接平台账号或授予发布权限。
 
-**长期使用（只安装本技能）：**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch
-```
+## 3. 完整交付预览
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+**交付内容：** 渠道决策、准备时间线、发布素材、激活跟进
 
-安装后在助手中明确说“请使用 gingiris-launch”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+> 一周发布计划：从零运行测试 → 任务型 README 与发布稿 → 一个相关社区 → 复盘首次完成与阻塞。
 
+这是明确标记的教学示例，不是客户成果。下方案例包含输入素材、完整交付和审阅标准。
 
-## 调用示例
+[**阅读完整案例 →**](examples/worked-example.zh-CN.md)
 
-向助手提出任务：
+## 4. 案例与判断依据
 
-```text
-请使用 gingiris-launch。给开发者工具制定发布计划，判断是否适合 Product Hunt，定义注册后的首次有效动作。
-```
+发布讲的是产品当下能演示的任务。先看就绪度与受众匹配，再安排分发，不预设平台榜单结果。
 
-**准备材料：** 产品、受众、就绪度、发布窗口、资源。已有上下文可直接使用，影响交付的缺口再补充。
+案例同时展示应该采取的行动，以及不能得出的推断。可以把判断方法用于自己的证据，不能把虚构数字复制成真实主张。
 
-## 交付内容
+## 5. 验收标准
 
-- 渠道决策、准备时间线、发布素材、激活跟进。
+他人能完成样例；链接有效；承诺对应当前版本；对外发布另有授权；复盘区分触达与使用。
 
-## 这个工作流怎样推进任务
+- 结果回答了本次决策问题，并包含实际交付，不只是待办清单。
+- 事实可以追溯，未核实事项清楚可见。
+- 实验、发布和排期在真实执行并回读前，仍标为建议。
 
-### 1. 选择发布承诺
+[查看 Skill 实用验收指南](https://tools.gingiris.com/zh/guides/ai-agent-skill-evaluation/)
 
-明确目标用户和产品现在能演示的任务，先判断渠道是否能触达这类人，再安排素材。
+## 工作流文件与相关技能
 
-### 2. 准备用户路径
-
-串起发布内容、演示、注册或购买路径与支持安排，为需要一起就绪的项目分配负责人和验收条件。
-
-### 3. 执行与复盘
-
-记录实际交付、用户停留的环节和注册后的行为，据此决定下一次发布或渠道实验。
-
-**这次需要拿到：** 渠道决策、准备时间线、发布素材、激活跟进。结合上面的调用示例，检查交付是否回答了你的具体问题。
-
-## 包内材料
-
-- [SKILL.md](SKILL.md)：工作流与执行说明。
+- [SKILL.md](SKILL.md) — 实际执行指引
 - [podcast-evidence.md](references/podcast-evidence.md)
 
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
+- [Product Hunt 执行清单](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ph-launch) — 把 Product Hunt 发布准备转成有负责人和验收条件的执行清单。
+- [GTM 定位与渠道规划](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/go-to-market-playbook) — 明确买家、替代方案与产品差异，形成定位和渠道实验计划。
 
-## 什么时候换用相关技能
+---
 
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **产品发布策略** | 选择与买家匹配的发布路径，再安排准备、交付和激活跟进。 |
-| [Product Hunt 执行清单](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ph-launch) | 把 Product Hunt 发布准备转成有负责人和验收条件的执行清单。 |
-| [GTM 定位与渠道规划](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/go-to-market-playbook) | 明确买家、替代方案与产品差异，形成定位和渠道实验计划。 |
+如果它帮你完成了实际任务， [欢迎给 Gingiris Skills 点个 Star](https://github.com/Gingiris-1031/gingiris-skills). 也欢迎在 Issue 分享任务、结果和缺失之处，请先移除私密材料。
 
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

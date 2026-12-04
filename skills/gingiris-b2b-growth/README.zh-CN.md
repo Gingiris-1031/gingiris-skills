@@ -2,90 +2,82 @@
 
 # B2B 增长策略
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [完整案例](examples/worked-example.zh-CN.md) · [全部技能](https://tools.gingiris.com/skills/zh/)
 
 先诊断定价、买家紧迫性与产品采用，再选择产品驱动或销售驱动路径。
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+## 1. 适用场景
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+某虚构团队自述试用增加、付费账号数不变，准备打折。目前只有一组分群导出，无法核实这个趋势。支持记录提示首次导入数据可能是卡点。
 
+这是增长路径诊断；预测或定价建议不能证明客户愿意付费。
 
-## 浏览、试用和安装
+## 2. 输入与调用
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+**准备素材：** 买家、价格、销售周期、激活与留存证据
 
-**先看有哪些技能（不安装）：**
+先带已有材料开始；让助手指出哪些证据缺失，再决定补充或明确标记假设。
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-b2b-growth
+```
+
+在装有 Node.js/npm 的终端运行，按提示选择助手。然后在助手对话中发送任务：
+
+```text
+使用 gingiris-b2b-growth. 团队自述试用增加、付费账号数不变。请用给定分群诊断首次激活卡点，比较自助路径与可选的首次导入辅导实验；不要从单组分群推断收入或趋势。
+区分证据、假设与待核实项。交付可审阅成品，先不发布。
+```
+
+<details>
+<summary>浏览、临时试用与安装排查</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
-
-**先试一次（无需正式安装）：**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gingiris-b2b-growth
 ```
 
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+第一条列出主库技能；第二条输出 prompt，并可能下载参考文件到临时目录，不会自动完成任务。远程助手需要能访问这些材料。安装默认作用于当前项目，加 -g 为用户级；发现不了技能时，核对选择的助手、安装范围与是否需要重载会话。安装不等于连接平台账号或授予发布权限。
 
-**长期使用（只安装本技能）：**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-b2b-growth
-```
+## 3. 完整交付预览
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+**交付内容：** 瓶颈诊断、PLG/SLG 取舍、定价问题、下一步实验
 
-安装后在助手中明确说“请使用 gingiris-b2b-growth”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+> 教学分群：40 次试用 → 12 次导入 → 8 份首报 → 4 个付费账号。先诊断导入缺口，测试自选激活辅导，并记录支持成本。
 
+这是明确标记的教学示例，不是客户成果。下方案例包含输入素材、完整交付和审阅标准。
 
-## 调用示例
+[**阅读完整案例 →**](examples/worked-example.zh-CN.md)
 
-向助手提出任务：
+## 4. 案例与判断依据
 
-```text
-请使用 gingiris-b2b-growth。试用增长但付费没变化，请结合买家与使用证据比较自助转化和销售辅助路径。
-```
+还没看清激活就降价，可能掩盖产品任务未完成的问题。一次可选择的辅导能测试具体卡点，同时保持定价和用户自主选择。
 
-**准备材料：** 买家、价格、销售周期、激活与留存证据。已有上下文可直接使用，影响交付的缺口再补充。
+案例同时展示应该采取的行动，以及不能得出的推断。可以把判断方法用于自己的证据，不能把虚构数字复制成真实主张。
 
-## 交付内容
+## 5. 验收标准
 
-- 瓶颈诊断、PLG/SLG 取舍、定价问题、下一步实验。
+复算各项分母；定义试用年龄；标出渠道缺口；区分付费账号与收入；实际执行证据出现前将方案标为未运行。
 
-## 这个工作流怎样推进任务
+- 结果回答了本次决策问题，并包含实际交付，不只是待办清单。
+- 事实可以追溯，未核实事项清楚可见。
+- 实验、发布和排期在真实执行并回读前，仍标为建议。
 
-### 1. 定位商业卡点
+[查看 Skill 实用验收指南](https://tools.gingiris.com/zh/guides/ai-agent-skill-evaluation/)
 
-识别谁付费、为什么现在决定、实际体验到了什么价值，分开看购买意愿、产品使用与交付产能。
+## 工作流文件与相关技能
 
-### 2. 比较可行方案
-
-根据证据比较获客、激活、定价和辅助交付，写清下一步的成本与假设。
-
-### 3. 设计决策测试
-
-选择有边界的报价、入门或渠道测试，定义有效信号，分开记录经常性收入、一次性服务和实际回款。
-
-**这次需要拿到：** 瓶颈诊断、PLG/SLG 取舍、定价问题、下一步实验。结合上面的调用示例，检查交付是否回答了你的具体问题。
-
-## 包内材料
-
-- [SKILL.md](SKILL.md)：工作流与执行说明。
+- [SKILL.md](SKILL.md) — 实际执行指引
 - [deal-execution.md](references/deal-execution.md)
 - [podcast-evidence.md](references/podcast-evidence.md)
 
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
+- [B2B 增长与首单诊断](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth) — 找出首单受阻的买家、定价、交付或激活问题，选择下一步验证。
+- [PLG 测量与激活](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/plg-playbook) — 先验证 Web 或 CLI 使用数据，再判断自助激活与定价改动。
 
-## 什么时候换用相关技能
+---
 
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **B2B 增长策略** | 先诊断定价、买家紧迫性与产品采用，再选择产品驱动或销售驱动路径。 |
-| [B2B 增长与首单诊断](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth) | 找出首单受阻的买家、定价、交付或激活问题，选择下一步验证。 |
-| [PLG 测量与激活](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/plg-playbook) | 先验证 Web 或 CLI 使用数据，再判断自助激活与定价改动。 |
+如果它帮你完成了实际任务， [欢迎给 Gingiris Skills 点个 Star](https://github.com/Gingiris-1031/gingiris-skills). 也欢迎在 Issue 分享任务、结果和缺失之处，请先移除私密材料。
 
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
