@@ -1,8 +1,8 @@
 # Worked cases and README upgrade plan / 案例与 README 分阶段计划
 
-Phase 1 has six reviewed bilingual usage guides and complete teaching cases. These are fictional educational reconstructions, not audited customer outcomes. The other 60 packages remain queued for the same editorial review; an existing example file alone is not completion.
+Phase 1 has six reviewed bilingual usage guides and complete teaching cases. These are fictional educational reconstructions, not audited customer outcomes. Phase 2 now also includes the reviewed Xiaohongshu founder-content guide and bilingual card example. The other 59 packages remain queued for the same editorial review; an existing example file alone is not completion.
 
-第一阶段为六个已审阅的双语指南与完整教学案例。示例是教学重构，不是经审计的客户成果。其余60个按批次继续；有旧案例文件不等于已经达到本次标准。
+第一阶段为六个已审阅的双语指南与完整教学案例。示例是教学重构，不是经审计的客户成果。第二阶段另已补齐小红书创始人内容指南与双语卡片示例。其余59个按批次继续；有旧案例文件不等于已经达到本次标准。
 
 ## Phase 1 / 第1阶段 · 6 skills
 
@@ -15,7 +15,7 @@ Phase 1 has six reviewed bilingual usage guides and complete teaching cases. The
 
 ## Phase 2 / 第2阶段 · 15 skills
 
-- [Xiaohongshu Founder Content](../skills/xiaohongshu-founder-ip/README.md) / [小红书创始人 IP 图文](../skills/xiaohongshu-founder-ip/README.zh-CN.md) — queued / 待补
+- [Xiaohongshu Founder Content](../skills/xiaohongshu-founder-ip/README.md) / [小红书创始人 IP 图文](../skills/xiaohongshu-founder-ip/README.zh-CN.md) — [Case](../skills/xiaohongshu-founder-ip/examples/worked-example.md) · [案例](../skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md)
 - [Content Repurposing](../skills/gr-social-distill/README.md) / [文章转社媒草稿](../skills/gr-social-distill/README.zh-CN.md) — queued / 待补
 - [Brand Voice Calibration](../skills/gr-brand-voice-calibration/README.md) / [个人与品牌文风校准](../skills/gr-brand-voice-calibration/README.zh-CN.md) — queued / 待补
 - [WeChat Editorial Workflow](../skills/gr-wechat-editorial/README.md) / [微信公众号内容工作流](../skills/gr-wechat-editorial/README.zh-CN.md) — queued / 待补

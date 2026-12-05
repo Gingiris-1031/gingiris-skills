@@ -2,123 +2,96 @@
 
 # Xiaohongshu Founder Content
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/xiaohongshu-founder-ip)
 
-Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan.
+**Turn a founder's real decisions into useful Xiaohongshu posts.**
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+For founders, independent consultants and service professionals whose writing sounds like a service brochure. This skill finds the reader's problem, preserves the author's voice and produces a full Chinese note, three titles, card specifications and an evidence checklist.
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+![Six founder content reference cards](assets/founder-case/preview.en.png)
 
+[See the complete input, draft and decisions →](examples/worked-example.md) · [Website case →](https://tools.gingiris.com/skills/examples/xiaohongshu-founder-ip/)
 
-## Browse, try, then install
+*The preview is typeset artwork made from fictional teaching material, not a client outcome. The skill normally delivers card specifications; image production and visual QA require a separate tool.*
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## When to use it
 
-**Browse without installing:**
+| Starting point | Useful task |
+|---|---|
+| You have an experience but no clear reader payoff | Find the problem, trade-off and transferable action |
+| Your writing lists everything you can do | Turn capabilities into a specific situation and decision |
+| Your slides repeat the article | Build a cover, turning point, reasoning, reader action and limit |
+| You have historical post data | Compare format and post age; separate observation from attribution |
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills -l
-```
+Without firsthand material, provide one relevant fragment or explicitly request a sourced explainer. This workflow does not invent client stories or promise sales and follower growth.
 
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
+## Inputs and invocation
 
-**Try without a permanent installation:**
-
-```bash
-npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
-```
-
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
-
-**Install this skill for ongoing use:**
+You need Node.js/npm, network access and an AI assistant that supports Skills. Install in a terminal:
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -s xiaohongshu-founder-ip
 ```
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `xiaohongshu-founder-ip` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
-
-
-## Example request
-
-Ask your agent:
+Select your assistant when prompted. The default scope is the current project; add `-g` for user-level installation. `-y` accepts the npm download prompt, not all skill choices. Then ask your assistant:
 
 ```text
-Use xiaohongshu-founder-ip. Five users were interviewed; three could not find export. We changed the label but have no outcome data. Draft one Chinese note and card specifications; do not publish.
+Use xiaohongshu-founder-ip.
+Reader: independent service founders who struggle to write useful content.
+Material: [paste one permitted firsthand record and redaction requirements].
+Goal: show how I make decisions and give the reader one small action.
+Deliver: one full Chinese note, three titles, six card specifications
+and an evidence checklist.
+Voice reference: [a paragraph I wrote, optional].
+Draft only. Do not publish or invent outcome claims.
 ```
 
-**Bring:** Reader; permitted material; voice; weekly capacity. You can start with the context already available; the agent should ask for material gaps.
+The assistant reuses existing context and asks only about material gaps: reader, usable evidence, number of notes or available time.
 
-## What you get
+<details><summary>Browse or try before installing</summary>
 
-- Chinese draft.
-- Three titles.
-- Ordered card JSON.
-- Evidence checks.
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
+```
 
-## Example
+The first command lists repository skills; the count changes with releases. The second prints a prompt and may download references into a temporary directory. Give that prompt and your material to the assistant; it does not run the task itself. Supply references separately if a remote assistant cannot access local files. These command forms were previously checked with CLI 1.10.0. If installation fails, check Node/npm, connectivity, assistant selection and project scope.
 
-*Illustrative output; replace the sample context with your own.*
+</details>
 
-| Card | Copy direction |
-|---|---|
-| 1 · Cover | We changed the export label. We cannot claim it worked yet. |
-| 2 · Observation | Three of five interviewees could not find export. |
-| 3 · Decision | Change the label so the action is explicit. |
-| 4 · Next check | Observe whether users complete the same task. |
-| 5 · Limit | Five interviews identify a problem; they do not measure conversion lift. |
+## Preview the complete delivery
 
-## How this workflow approaches the task
+| Artifact | What this case contains | Acceptance check |
+|---|---|---|
+| Complete note | A change from listing services to asking about the immediate problem | Opening, reasoning, trade-off, reader action and uncertainty |
+| Three titles | One selected service-list angle plus two alternatives | Promise matches the body; editor length checked separately |
+| Six card specifications | Cover → problem → decision → exercise → limit → ending | One idea per page, complete sequence |
+| Evidence ledger | What inputs A–C can support | Self-report does not become a proven outcome |
+| Preflight checklist | Copy, privacy, images, authorization and readback | Draft acceptance is not publishing success |
 
-### 1. Choose the reader payoff
+[Full case](examples/worked-example.md) · [Chinese deliverable](examples/worked-example.zh-CN.md) · [Card JSON](examples/founder-cards.en.json)
 
-Identify the specific question, decision or action the piece should help with. Match the source material to that purpose before choosing a format.
+## Case and reasoning
 
-### 2. Produce the artifact
+The invented founder used to describe their capabilities, then chose to ask about the prospect's immediate problem first. The case focuses on that decision because the supplied material supports it. It does not claim the new approach won business: no outcome data exists.
 
-Write the requested draft or specification at a usable level of detail. Use source examples and a consistent voice; a list of topics is not a finished article.
+The reader gets a concrete exercise: remove the service names from a business introduction and check whether the problem, audience and reasoning remain clear. This makes the post useful while showing the author's judgment.
 
-### 3. Review the actual result
+For account analysis, see the [Chinese data-review example](examples/data-review.zh-CN.md); its sources and historical windows are not predictions for another account. The [product-feedback example](examples/product-feedback.md) remains as a secondary writing scenario.
 
-Check the promise against the body, the facts against their sources, and the format against the delivery surface. Publishing and measurement remain distinct tasks.
+## Acceptance criteria
 
-**A useful checkpoint:** Observation: 3 of 5 interviewees could not find export. Decision: rename the label. Unknown: whether completion improved. Next check: observe the same task.
+- [ ] The opening offers a clear reader payoff, delivered by the body.
+- [ ] First-person experiences, quotes and numbers have permitted sources; redaction prevents client identification.
+- [ ] Changes in approach, correlations and single-post results are not causal claims.
+- [ ] The note is a full draft; card JSON, actual images and publication status are labeled separately.
+- [ ] Every export is checked for legibility, overflow and language consistency; platform limits are checked in the current editor.
+- [ ] Publishing has separate authorization and readback of note ID, time and visible state; an unknown submission is not retried blindly.
 
-## See the complete example
+## Package and next steps
 
-[Open the input brief, editorial decisions and finished output](examples/worked-example.md). This shows the level of detail to ask for—not only the names of the deliverables.
+[Workflow](SKILL.md) · [Pillars and topics](references/01-pillars-and-topics.md) · [Card specifications](references/02-card-specs.md) · [Titles and covers](references/03-titles-and-covers.md) · [Measurement](references/04-metrics-and-review.md) · [Preflight](references/pre-publish-gates.md) · [Failure recovery](references/05-publishing-and-verification.md) · [Changelog](CHANGELOG.md)
 
-## Inside the package
+For a monthly cross-platform plan, use [AI Content Operations](../gr-ai-content-ops/README.md). For a closer match to your own writing, use [Brand Voice Calibration](../gr-brand-voice-calibration/README.md).
 
-- [SKILL.md](SKILL.md): workflow and task instructions.
-- [01 pillars and topics](references/01-pillars-and-topics.md)
-- [02 card specs](references/02-card-specs.md)
-- [03 titles and covers](references/03-titles-and-covers.md)
-- [04 metrics and review](references/04-metrics-and-review.md)
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **Xiaohongshu Founder Content** | Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan. |
-| [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. |
-| [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | Build a reusable voice guide from original writing, speech and the author’s own corrections. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
-
-## Before you try
-
-Start with firsthand material, the reader and the number of notes. Existing context is reused. The default is a draft, three titles and card specifications, without publishing. **No image renderer is bundled: card JSON is not rendered artwork.** Image generation and visual QA need a separate tool.
-
-[Complete data-review example in Chinese: draft, titles, six-card JSON and corrections](examples/data-review.zh-CN.md) · [Publishing failures and verification](references/05-publishing-and-verification.md)
-
-## 1.3.0: execution checks and bilingual visuals
-
-Adds G1–G4 preflight, runnable offline checks, failure recovery and source-scoped defaults. `-s xiaohongshu-founder-ip` selects this skill; omitting the selector opens repository selection rather than necessarily installing everything. English and Chinese visuals translate explanatory labels and footer text independently.
-
-[Workflow visual](assets/workflow.en.svg) · [Pre-publish checks](references/pre-publish-gates.md) · [Changelog](CHANGELOG.md)
+If this helps, [star the repository](https://github.com/Gingiris-1031/gingiris-skills), open a specific issue or share a permitted use case. [Gingiris](https://gingiris.com) · [MIT license](../../LICENSE)

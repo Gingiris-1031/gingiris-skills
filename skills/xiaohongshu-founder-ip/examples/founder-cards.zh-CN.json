@@ -1,0 +1,116 @@
+{
+  "status": "fictional teaching reconstruction; not a client outcome",
+  "language": "zh-CN",
+  "width": 1080,
+  "height": 1440,
+  "cards": [
+    {
+      "body": "把一次真实判断，写给同样卡住的人。",
+      "svg": "../assets/founder-case/zh-CN/01.svg",
+      "index": 1,
+      "heading": "先别急着\n列服务清单",
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "section_ids": [
+        "opening"
+      ]
+    },
+    {
+      "body": "对方问“我先做什么？”\n我却一直介绍“我会做什么”。\n先讲具体场景，再讲服务能力。",
+      "svg": "../assets/founder-case/zh-CN/02.svg",
+      "index": 2,
+      "heading": "从对方的卡点开始",
+      "source_ids": [
+        "A",
+        "B"
+      ],
+      "section_ids": [
+        "problem"
+      ]
+    },
+    {
+      "body": "我为什么先看使用过程？\n哪些内容暂时不写？\n这一周准备验证哪一个问题？",
+      "svg": "../assets/founder-case/zh-CN/03.svg",
+      "index": 3,
+      "heading": "把做选择的过程写清",
+      "source_ids": [
+        "C"
+      ],
+      "section_ids": [
+        "decision"
+      ]
+    },
+    {
+      "body": "拿出最近一篇业务介绍，删掉服务名称。\n还能看懂：帮谁、解决什么、凭什么判断吗？",
+      "svg": "../assets/founder-case/zh-CN/04.svg",
+      "index": 4,
+      "heading": "给读者一个小动作",
+      "source_ids": [
+        "E"
+      ],
+      "section_ids": [
+        "exercise"
+      ]
+    },
+    {
+      "body": "换了介绍方式，不等于带来了成交。\n没有结果数据，就写改变和下一步验证。",
+      "svg": "../assets/founder-case/zh-CN/05.svg",
+      "index": 5,
+      "heading": "把不知道的也留下",
+      "source_ids": [
+        "C"
+      ],
+      "section_ids": [
+        "limit"
+      ]
+    },
+    {
+      "body": "今天选一个真实片段，\n写清当时的困惑、取舍和未知。",
+      "svg": "../assets/founder-case/zh-CN/06.svg",
+      "index": 6,
+      "heading": "记录一次判断",
+      "source_ids": [
+        "E"
+      ],
+      "section_ids": [
+        "ending"
+      ]
+    }
+  ],
+  "rendered": false,
+  "density_mode": "ordinary",
+  "page_budget": 6,
+  "required_section_ids": [
+    "opening",
+    "problem",
+    "decision",
+    "exercise",
+    "limit",
+    "ending"
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "status": "fictional teaching input",
+      "description": "Previous capability list"
+    },
+    {
+      "id": "B",
+      "status": "fictional teaching input",
+      "description": "Invented prospect question"
+    },
+    {
+      "id": "C",
+      "status": "fictional teaching input",
+      "description": "Changed approach without outcome data"
+    },
+    {
+      "id": "E",
+      "status": "fictional teaching input",
+      "description": "Editorial exercise derived from A-C; not a customer observation"
+    }
+  ]
+}

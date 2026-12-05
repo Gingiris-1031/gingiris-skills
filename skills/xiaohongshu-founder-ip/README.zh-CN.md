@@ -2,120 +2,95 @@
 
 # 小红书创始人 IP 图文
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/xiaohongshu-founder-ip)
 
-把亲历素材写成有用的小红书正文与卡片规格，按实际产能安排内容。
+**把一次亲历的判断，写成读者愿意看、也能用的小红书图文。**
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+适合创始人、独立顾问和专业服务者：已有经历与观点，但写出来总像业务介绍。这个 Skill 帮你选读者问题、保留自己的声音，并交付完整正文、三个标题、卡片规格与核验清单。
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+![六张创始人内容卡片示例](assets/founder-case/preview.zh-CN.png)
 
+[看完整素材、正文与判断依据 →](examples/worked-example.zh-CN.md) · [看网站案例 →](https://tools.gingiris.com/zh/skills/examples/xiaohongshu-founder-ip/)
 
-## 浏览、试用和安装
+*上图是虚构教学素材制作的排版示例，不是客户成果。默认交付卡片规格；实际图片需另用渲染工具制作和验收。*
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+## 什么时候用
 
-**先看有哪些技能（不安装）：**
+| 手上的情况 | 可以让它完成什么 |
+|---|---|
+| 有一段经历，却不知道读者为什么要看 | 找到读者卡点，写出具体的取舍和可借用的方法 |
+| 写出来像“我的服务很全面” | 把能力清单改成有场景、有判断过程的正文 |
+| 正文已经有了，卡片却像重复摘要 | 拆出封面、转折、判断、自查动作与边界 |
+| 有历史笔记数据，准备复盘 | 按格式和发布时长比较，区分观察、假设与归因 |
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills -l
-```
+没有亲历素材时，先补一个相关片段，或明确改为有来源的说明文。工具不会替你编客户故事，也不承诺涨粉或成交。
 
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
+## 输入与调用
 
-**先试一次（无需正式安装）：**
-
-```bash
-npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
-```
-
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
-
-**长期使用（只安装本技能）：**
+需要 Node.js/npm、网络和支持 Skills 的 AI 助手。在终端安装：
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -s xiaohongshu-founder-ip
 ```
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
-
-安装后在助手中明确说“请使用 xiaohongshu-founder-ip”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
-
-
-## 调用示例
-
-向助手提出任务：
+按提示选择助手；默认当前项目，`-g` 为用户级范围。`-y` 接受 npm 下载提示，不会替你选择所有技能。安装后在助手对话中直接贴：
 
 ```text
-请使用 xiaohongshu-founder-ip。五位受访用户中三位找不到导出入口。已改按钮名称，尚无效果数据。写一篇正文与卡片规格，不发布。
+使用 xiaohongshu-founder-ip。
+读者：能交付服务、但不擅长写内容的独立创始人。
+素材：[贴入一段允许使用的亲历记录，说明哪些内容必须脱敏]。
+目标：让读者看懂我如何判断问题，并拿走一个可以尝试的小动作。
+交付：一篇中文正文、3个标题、6张卡片规格和证据核验清单。
+语气参考：[我自己写过的一段文字，可选]。
+只起草，不发布；没有证据的效果不要写。
 ```
 
-**准备材料：** 读者、可公开素材、文风、每周产能。已有上下文可直接使用，影响交付的缺口再补充。
+助手先复用已知信息，只追问影响方案的缺口，例如读者、可用素材、篇数与投入时间。不要为了填表重复提供上下文。
 
-## 交付内容
+<details><summary>先浏览或临时试用</summary>
 
-- 中文正文、三个标题、有序卡片 JSON、证据检查。
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
+```
 
-## 输出示例
+第一条列出仓库技能；数量随版本变化。第二条输出 prompt，可能下载参考文件到临时目录；还需把 prompt 与素材交给助手，它不会自行完成任务。远端助手无法访问本机文件时，需另行提供参考文件。命令形式曾使用 CLI 1.10.0 验证；安装失败时检查 Node/npm、网络、助手选择及项目范围。
 
-*以下是示意内容，不是客户业绩。*
+</details>
 
-| 卡片 | 内容方向 |
-|---|---|
-| 1 · 封面 | 导出按钮改了，效果还不能下结论 |
-| 2 · 观察 | 五位受访用户中，三位找不到导出入口 |
-| 3 · 决定 | 修改按钮名称，让动作更明确 |
-| 4 · 下次验证 | 再观察用户能否完成同一个任务 |
-| 5 · 边界 | 五次访谈帮助发现问题，不等于测出了转化提升 |
+## 完整交付长什么样
 
-## 这个工作流怎样推进任务
+| 交付 | 本例中的具体内容 | 怎么检查 |
+|---|---|---|
+| 完整正文 | 从“列服务清单”到“先问卡点”的转变 | 有开头、过程、取舍、读者动作和未知 |
+| 三个标题 | 采用“先别急着列服务清单”，另附两个角度 | 承诺与正文相符，编辑器长度另核 |
+| 六张卡片规格 | 封面 → 卡点 → 判断 → 自查 → 边界 → 收尾 | 顺序完整、一页一意 |
+| 证据账本 | A–C 素材分别支持哪些表达 | 不把作者自述变成已验证效果 |
+| 发布前清单 | 文案、隐私、图片、权限与回读 | 起草通过不等于发布成功 |
 
-### 1. 确定读者收益
+[完整中文交付](examples/worked-example.zh-CN.md) · [可读卡片 JSON](examples/founder-cards.zh-CN.json) · [英文独立配图](assets/founder-case/preview.en.png)
 
-明确内容要帮助读者回答的问题、作出的决定或采取的动作，再根据素材选择形式。
+## 案例与判断依据
 
-### 2. 完成具体交付
+示例作者原来习惯列出自己的服务能力，后来决定先问对方的具体卡点。我们选择写“判断过程”，因为素材能支撑这个变化；不写“新方法带来更多成交”，因为没有结果数据。
 
-把草稿或规格写到可以继续使用的颗粒度，用来源细节和稳定文风支撑表达；选题列表不等于完整正文。
+读者获得的动作是：删掉自己业务介绍里的服务名称，检查是否仍能看懂帮谁、处理什么问题、凭什么做决定。这个动作让正文具有使用价值，也让作者的专业判断自然显现。
 
-### 3. 审阅实际结果
+真实账号复盘可参考[数据复盘示例](examples/data-review.zh-CN.md)，其中数据有各自来源和时间范围，不能套用成新账号的效果预测。[产品反馈例子](examples/product-feedback.zh-CN.md)保留作为另一类素材参考。
 
-核对标题与正文、事实与来源、格式与渠道是否一致，分别记录内容交付、发布与测量。
+## 验收标准
 
-**这次需要拿到：** 中文正文、三个标题、有序卡片 JSON、证据检查。结合上面的调用示例，检查交付是否回答了你的具体问题。
+- [ ] 第一屏说清读者能获得什么，正文确实兑现。
+- [ ] 第一人称经历、引语和数字都有允许使用的来源；脱敏后仍不可识别客户。
+- [ ] 不把做法改变、相关性或单篇表现写成因果结论。
+- [ ] 正文是完整草稿；卡片 JSON、实际图片和发布状态分开标明。
+- [ ] 导出图片逐张检查可读性、溢出和中英文对应；平台限制在实际编辑器核验。
+- [ ] 需要发布时另有授权，提交后以笔记 ID、时间和可见状态回读；未知状态不重复提交。
 
-## 查看完整交付示例
+## 包内工具与下一步
 
-[打开输入背景、选择依据和完整交付示例](examples/worked-example.zh-CN.md)。用它判断颗粒度，不必只根据交付物名称想象效果。
+[工作流](SKILL.md) · [选题与内容支柱](references/01-pillars-and-topics.md) · [卡片规格](references/02-card-specs.md) · [标题与封面](references/03-titles-and-covers.md) · [复盘口径](references/04-metrics-and-review.md) · [发布前检查](references/pre-publish-gates.md) · [故障恢复](references/05-publishing-and-verification.md) · [版本记录](CHANGELOG.md)
 
-## 包内材料
+需要月度跨平台方案 → [AI 内容运营](../gr-ai-content-ops/README.zh-CN.md)；需要更像自己的语气 → [文风校准](../gr-brand-voice-calibration/README.zh-CN.md)。
 
-- [SKILL.md](SKILL.md)：工作流与执行说明。
-- [01-pillars-and-topics.md](references/01-pillars-and-topics.md)
-- [02-card-specs.md](references/02-card-specs.md)
-- [03-titles-and-covers.md](references/03-titles-and-covers.md)
-- [04-metrics-and-review.md](references/04-metrics-and-review.md)
-
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
-
-## 什么时候换用相关技能
-
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **小红书创始人 IP 图文** | 把亲历素材写成有用的小红书正文与卡片规格，按实际产能安排内容。 |
-| [AI 内容运营](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 |
-| [个人与品牌文风校准](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | 以本人原文、原话和亲手修改为依据，提炼能复用、可试写验证的文风指南。 |
-
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
-
-## 试用前先了解
-
-只需提供一手素材、目标读者和需要几条；已有信息不重复询问。默认交付正文、三个标题和卡片规格，不发布。**本包没有图片 renderer；卡片 JSON 不是成品图片。** 出图需要另配工具并验图。
-
-[数据复盘完整示例：正文、标题、六卡 JSON 与纠错记录](examples/data-review.zh-CN.md) · [发布故障与验证](references/05-publishing-and-verification.md)
-
-## 1.3.0：执行检查与图片语言
-
-新增 G1–G4 发布前检查、可跑的离线脚本、失败恢复与有来源的默认配置。`-s xiaohongshu-founder-ip` 只选择这一项技能；省略选择器会进入仓库技能选择流程，不代表必然全装。图片分别提供中英文版本，图内说明与页脚也随语言切换。
-
-[执行流程图](assets/workflow.zh-CN.svg) · [发布前检查](references/pre-publish-gates.md) · [版本记录](CHANGELOG.md)
+如果这个工作流帮到了你，欢迎 [Star](https://github.com/Gingiris-1031/gingiris-skills)、提交具体反馈，或分享经过授权的使用案例。[Gingiris](https://gingiris.com) · [MIT](../../LICENSE)

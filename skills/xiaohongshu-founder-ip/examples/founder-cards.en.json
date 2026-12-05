@@ -1,0 +1,116 @@
+{
+  "status": "fictional teaching reconstruction; not a client outcome",
+  "language": "en",
+  "width": 1080,
+  "height": 1440,
+  "cards": [
+    {
+      "body": "Turn a real decision into something a peer can use.",
+      "svg": "../assets/founder-case/en/01.svg",
+      "index": 1,
+      "heading": "Before the\nservice list",
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "section_ids": [
+        "opening"
+      ]
+    },
+    {
+      "body": "They asked: What should I do first?\nI answered: Here is what I can do.\nDescribe the situation before the service.",
+      "svg": "../assets/founder-case/en/02.svg",
+      "index": 2,
+      "heading": "Start with their problem",
+      "source_ids": [
+        "A",
+        "B"
+      ],
+      "section_ids": [
+        "problem"
+      ]
+    },
+    {
+      "body": "Why inspect the user journey first?\nWhat content can wait?\nWhich one question will you test this week?",
+      "svg": "../assets/founder-case/en/03.svg",
+      "index": 3,
+      "heading": "Show the decision",
+      "source_ids": [
+        "C"
+      ],
+      "section_ids": [
+        "decision"
+      ]
+    },
+    {
+      "body": "Remove service names from your last introduction.\nCan readers still see who you help,\nwhat you address and why?",
+      "svg": "../assets/founder-case/en/04.svg",
+      "index": 4,
+      "heading": "Offer one small action",
+      "source_ids": [
+        "E"
+      ],
+      "section_ids": [
+        "exercise"
+      ]
+    },
+    {
+      "body": "A new introduction is not a sales result.\nWithout outcome data, describe the change\nand the next test.",
+      "svg": "../assets/founder-case/en/05.svg",
+      "index": 5,
+      "heading": "Leave uncertainty visible",
+      "source_ids": [
+        "C"
+      ],
+      "section_ids": [
+        "limit"
+      ]
+    },
+    {
+      "body": "Choose one real moment.\nExplain the confusion, the choice\nand what remains unknown.",
+      "svg": "../assets/founder-case/en/06.svg",
+      "index": 6,
+      "heading": "Document a decision",
+      "source_ids": [
+        "E"
+      ],
+      "section_ids": [
+        "ending"
+      ]
+    }
+  ],
+  "rendered": false,
+  "density_mode": "ordinary",
+  "page_budget": 6,
+  "required_section_ids": [
+    "opening",
+    "problem",
+    "decision",
+    "exercise",
+    "limit",
+    "ending"
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "status": "fictional teaching input",
+      "description": "Previous capability list"
+    },
+    {
+      "id": "B",
+      "status": "fictional teaching input",
+      "description": "Invented prospect question"
+    },
+    {
+      "id": "C",
+      "status": "fictional teaching input",
+      "description": "Changed approach without outcome data"
+    },
+    {
+      "id": "E",
+      "status": "fictional teaching input",
+      "description": "Editorial exercise derived from A-C; not a customer observation"
+    }
+  ]
+}
