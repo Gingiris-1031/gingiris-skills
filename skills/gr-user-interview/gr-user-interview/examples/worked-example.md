@@ -1,35 +1,29 @@
-# An interview observation becomes an acceptance test
+# Turn interview observations into testable requirements
 
-## Brief
+> All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations.
 
-In this fictional interview, a user exports a table and compares two cohorts in a spreadsheet. The product team asks whether it should build a more prominent export button.
+## Raw observations — fictional
 
-## Follow the task
-
-Ask what comparison the user needs, how often it occurs and what happens after export. A requested interface change is one possible solution; the underlying task may be comparing the cohorts.
-
-## Synthesis
-
-| Layer | Example |
-|---|---|
-| Observation | The user leaves the product to compare two cohorts |
-| Task | Understand which cohort behaves differently |
-| Candidate explanation | The current product does not support the required comparison |
-| Alternative | The user needs a calculation available only in the spreadsheet |
-| Next probe | Ask the user to walk through the spreadsheet calculation |
+O1: a new user cannot find export; finishes after the moderator points to “More”. O2: another opens “More” independently and exports. O3: a third assumes download is unavailable and stops; no prompt is given.
 
 ## Requirement card
 
-**Candidate requirement:** Compare two selected cohorts with the relevant measure visible in one view.
+Problem: first-time users may not recognize the export entry. O1/O3 support this; O2 is a counterexample. Three observations do not establish prevalence.
 
-**Evidence:** One observed workflow. Prevalence and priority are not established.
+Blocked value: taking the finished report to a colleague. Category: core-task discoverability. Proposed priority: inspect this before adding export formats, subject to the team's resource decision.
 
-**Acceptance task:** Give a participant the same comparison question. Observe whether they can select the two cohorts, interpret the result and explain their conclusion without exporting.
+Options: A, show export directly; B, rename the menu. Neither is proven superior. Proposed owners: design for prototypes, research for retest; actual people are unassigned.
 
-**Failure signal:** The participant still exports because a required calculation or context is absent.
+## Retest
 
-**Next decision:** Improve the comparison, improve export, or defer the feature based on the task evidence and delivery cost.
+Task: “You need to give this report to a colleague who does not use this product. Complete that in your usual way.” Do not name the export control.
 
-## Handoff
+Observe one prototype with comparable new users. Record independent/assisted/incomplete attempts, paths, version and exact help. Three people is the chosen resource cap, not statistical sufficiency. If confusion recurs, revisit the entry; otherwise report only that it was not observed in this round.
 
-Keep participant statements separate from the team's interpretation. Attach the observed workflow and unresolved questions to the requirement; a quote by itself is not a validated priority. This is an illustrative acceptance design, not a completed usability test.
+## Follow-up draft
+
+“Last time, handing off the report was difficult. We have a new entry prototype and would like to invite you to try the same task again. Participation is optional, requires no purchase and can stop at any time.”
+
+Status: proposal only; no product edit, recruitment or message sent.
+
+[Back to usage guide](../README.md)

@@ -2,109 +2,82 @@
 
 # Content Repurposing
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-social-distill)
 
-Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice.
+**Turn one article into reviewable platform-native drafts.** Bring: Author, original text and date; audience, platforms, post count and reuse permission. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Author, original text and date; audience, platforms, post count and reuse permission.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-social-distill
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gr-social-distill. Adapt the case source into one Chinese X post and one Chinese LinkedIn post. Preserve attribution, use no links and do not publish.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-social-distill
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-social-distill
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gr-social-distill` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
 
-## Example request
+In one small observation, 3 of 5 people could not find export; 2 completed it only after a prompt. The team renamed the control but has not retested.
 
-Ask your agent:
+The useful lesson: record understanding separately from independent completion. Test the same task again before claiming the rename worked.
 
-```text
-Use gr-social-distill. Turn this article into one English LinkedIn post. Explain the useful takeaway before linking the blog; keep third-party experiences attributed to their original author.
-```
 
-**Bring:** Source text or URL, requested channels, language, reader and approved voice samples. You can start with the context already available; the agent should ask for material gaps.
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-social-distill/)
 
-## What you get
+## Case and reasoning
 
-- Requested platform drafts.
-- Source links.
-- Adaptation notes.
-- Optional carousel or image brief.
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-## Example
+## Acceptance criteria
 
-*Illustrative output; replace the sample context with your own.*
+- Both drafts are complete; counts and assistance remain unchanged; attribution is explicit; drafts are not reported as published.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-Source: a product guide with a tested export example.
+## Practical questions
 
-LinkedIn: explain the buyer's export problem and the tested solution.
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-X: isolate one practical detail and keep its source link.
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-Visual brief: show the actual export steps; do not invent a product screenshot.
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-## How this workflow approaches the task
+## Package and related resources
 
-### 1. Choose the reader payoff
+[SKILL.md](SKILL.md) · [Complete case](examples/worked-example.md)
 
-Identify the specific question, decision or action the piece should help with. Match the source material to that purpose before choosing a format.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-### 2. Produce the artifact
-
-Write the requested draft or specification at a usable level of detail. Use source examples and a consistent voice; a list of topics is not a finished article.
-
-### 3. Review the actual result
-
-Check the promise against the body, the facts against their sources, and the format against the delivery surface. Publishing and measurement remain distinct tasks.
-
-**A useful checkpoint:** Original claim + date → reader-facing explanation → practical takeaway → source link. A carousel outline remains an outline until rendered.
-
-## See the complete example
-
-[Open the input brief, editorial decisions and finished output](examples/worked-example.md). This shows the level of detail to ask for—not only the names of the deliverables.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-
-This workflow starts from supplied material; it does not replace a monthly content strategy or publish automatically.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **Content Repurposing** | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. |
-| [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. |
-| [Brand Voice Calibration](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-brand-voice-calibration) | Build a reusable voice guide from original writing, speech and the author’s own corrections. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

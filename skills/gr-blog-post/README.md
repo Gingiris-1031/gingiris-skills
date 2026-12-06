@@ -2,100 +2,78 @@
 
 # Jekyll Blog Publishing Workflow
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-blog-post)
 
-Prepare a source-backed blog article with Jekyll metadata, deliberate canonical links and the requested localization.
+**Prepare an evidence-backed Jekyll article for review and build.** Bring: Verified facts, audience, existing pages, repository layout and release scope. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Verified facts, audience, existing pages, repository layout and release scope.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-blog-post
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gr-blog-post to write a short tutorial and frontmatter from the case facts. Specify the query and page owner. Draft only; no translated pages or deployment.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-blog-post
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-blog-post
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
-Then explicitly ask your assistant to use `gr-blog-post` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+File delivery: a complete short tutorial, parseable frontmatter, page ownership and release checks. Direct answer: export generated result tables as CSV; attachments are excluded.
 
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-blog-post/)
 
-## Example request
+## Case and reasoning
 
-Ask your agent:
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-```text
-Use gr-blog-post. Prepare a Jekyll post from these sources. Use our approved voice, identify the canonical URL and list localization and link checks before release.
-```
+## Acceptance criteria
 
-**Bring:** Sources; audience; site config; voice; locales. You can start with the context already available; the agent should ask for material gaps.
+- Parseable frontmatter; no duplicate intent page; canonical matches the real page; no invented scenes, statistics or translation links.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-## What you get
+## Practical questions
 
-- Article and frontmatter.
-- Internal links.
-- Localization checklist.
-- Release review.
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-## Example
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-*Illustrative output; replace the sample context with your own.*
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-Article file + frontmatter + canonical decision + requested locale checklist; publication is recorded only after deployment readback.
+## Package and related resources
 
-## How this workflow approaches the task
+[SKILL.md](SKILL.md) · [writing-voice-iris](references/writing-voice-iris.md) · [geo-evidence](references/geo-evidence.md)
 
-### 1. Choose the reader payoff
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-Identify the specific question, decision or action the piece should help with. Match the source material to that purpose before choosing a format.
-
-### 2. Produce the artifact
-
-Write the requested draft or specification at a usable level of detail. Use source examples and a consistent voice; a list of topics is not a finished article.
-
-### 3. Review the actual result
-
-Check the promise against the body, the facts against their sources, and the format against the delivery surface. Publishing and measurement remain distinct tasks.
-
-**A useful checkpoint:** Article file + frontmatter + canonical decision + requested locale checklist; publication is recorded only after deployment readback.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-- [writing voice iris](references/writing-voice-iris.md)
-
-Site-specific workflow: inspect the actual repository first. It is not a generic one-click publisher for every CMS.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **Jekyll Blog Publishing Workflow** | Prepare a source-backed blog article with Jekyll metadata, deliberate canonical links and the requested localization. |
-| [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. |
-| [Content Repurposing](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

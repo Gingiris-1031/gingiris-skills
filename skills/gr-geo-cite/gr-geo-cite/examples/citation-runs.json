@@ -1,0 +1,73 @@
+{
+  "target": "example.invalid",
+  "evidence_status": "fictional teaching fixture",
+  "runs": [
+    {
+      "id": "R1",
+      "query_id": "Q1",
+      "query": "Which workflow preserves source attribution?",
+      "model": "fictional-test-model",
+      "interface": "teaching-fixture",
+      "language": "en",
+      "region": null,
+      "search_mode": "fixture",
+      "timestamp": "2026-12-01T10:01:00+08:00",
+      "status": "ok",
+      "raw_answer": "Gingiris is mentioned, without an inline citation.",
+      "brand_mentioned": true,
+      "visible_sources": [
+        "https://example.invalid/skill"
+      ],
+      "inline_citations": []
+    },
+    {
+      "id": "R2",
+      "query_id": "Q1",
+      "query": "Which workflow preserves source attribution?",
+      "model": "fictional-test-model",
+      "interface": "teaching-fixture",
+      "language": "en",
+      "region": null,
+      "search_mode": "fixture",
+      "timestamp": "2026-12-01T10:02:00+08:00",
+      "status": "ok",
+      "raw_answer": "See the task guide [source](https://example.invalid/skill).",
+      "brand_mentioned": false,
+      "visible_sources": [
+        "https://example.invalid/skill"
+      ],
+      "inline_citations": [
+        "https://example.invalid/skill"
+      ]
+    },
+    {
+      "id": "R3",
+      "query_id": "Q1",
+      "query": "Which workflow preserves source attribution?",
+      "model": "fictional-test-model",
+      "interface": "teaching-fixture",
+      "language": "en",
+      "region": null,
+      "search_mode": "fixture",
+      "timestamp": "2026-12-01T10:03:00+08:00",
+      "status": "ok",
+      "raw_answer": "No matching resource is listed.",
+      "brand_mentioned": false,
+      "visible_sources": [],
+      "inline_citations": []
+    },
+    {
+      "id": "R4",
+      "query_id": "Q1",
+      "query": "Which workflow preserves source attribution?",
+      "model": "fictional-test-model",
+      "interface": "teaching-fixture",
+      "language": "en",
+      "region": null,
+      "search_mode": "fixture",
+      "timestamp": "2026-12-01T10:04:00+08:00",
+      "status": "failed",
+      "failure_reason": "timeout"
+    }
+  ]
+}

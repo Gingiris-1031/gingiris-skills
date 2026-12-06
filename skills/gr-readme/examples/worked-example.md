@@ -1,33 +1,54 @@
-# Replace a feature list with a first-use path
+# Show the first successful outcome before asking readers to install
 
-## Starting point
+> All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations.
 
-A fictional interview tool describes itself as “a powerful toolkit with AI analysis, export and collaboration.” A visitor still does not know what to bring or what to expect.
+## Fictional product facts
 
-## Revised first screen
+CsvCheck has `check.py`, reading a local CSV and checking required headers with Python 3.11 and no third-party dependencies. It reports missing columns without editing input. No UI, hosted service, automatic repair or real usage data exists. Commands below describe the fictional project, not a bundled script in this Skill.
 
-### Turn customer interviews into a product backlog
+## Before
 
-Bring an interview transcript. Get observed user tasks, candidate requirements and acceptance checks that your team can review.
+“A powerful, flexible, intelligent data-quality platform that transforms your workflow.” The reader learns neither input nor output.
 
-**Example input:** A user exports a table to compare two cohorts.
+## Rewritten README core
 
-**Example output:** A candidate comparison requirement, the supporting observation and a task-based acceptance check. The tool does not infer how common the need is from one interview.
+# CsvCheck
 
-## Why the change matters
+Check a CSV for missing required columns before uploading it.
 
-The category and target task are explicit. A small output example shows the level of detail. The installation path belongs immediately after that introduction, with the actual prerequisite and command—not a mock command copied from another repository.
+For small teams handing off CSVs. Supply a local file and required column names; receive a missing-column report. The input file is unchanged.
 
-## Review table
+### Start
 
-| Reader question | What the README should show |
-|---|---|
-| Is this for my task? | One specific use case and its audience |
-| What do I provide? | A sample input or brief |
-| What comes back? | A readable artifact, not only a list of feature names |
-| How do I try it? | Tested installation and first invocation |
-| Where is the detail? | Links to source, examples and contribution guidance |
+Requires Python 3.11 and this project's source:
 
-## Completion check
+```bash
+python3 check.py sample.csv --required email,name
+```
 
-Ask someone unfamiliar with the repository to identify the target task, locate the first command and describe the sample output. If they cannot do that, revisit the first screen before adding more badges. The example demonstrates editorial reasoning; it does not establish a conversion uplift.
+Sample input:
+
+```csv
+email
+person@example.invalid
+```
+
+Expected output:
+
+```text
+Missing required columns: name
+```
+
+### Scope
+
+Checks headers, not whether an email address is real. Does not fill missing data or upload files. Confirm permission before processing shared data.
+
+### Troubleshooting
+
+File not found: check the path. Missing columns: correct the source or revisit the real requirements. Invalid argument: inspect project help. Do not fabricate rows to pass a check.
+
+## Acceptance record
+
+The interface and expected output come from a fictional fact card; no real application has been executed. For a real project, run the shortest command in isolation, verify input hashes and output, then record the tested version. Logos, badges and star CTAs cannot substitute for this test. Unsupported cloud and auto-repair claims are omitted.
+
+[Back to usage guide](../README.md)

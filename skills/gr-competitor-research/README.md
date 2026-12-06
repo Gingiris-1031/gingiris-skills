@@ -1,86 +1,81 @@
 <p><a href="https://gingiris.com"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-wordmark.png" alt="Gingiris" width="210"></a></p>
 
-# Competitor Research Playbook
+# Competitor Research Compatibility Package
 
-[中文](README.zh-CN.md) · [Complete case](examples/worked-example.md) · [All skills](https://tools.gingiris.com/skills/)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor-research)
 
-Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment.
+**Use the canonical competitor method through a compatibility name.** Bring: Installed name, target task and local customizations to retain. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-## 1. When this helps
+## When to use it
 
-A fictional developer tool wants to copy a larger competitor’s launch strategy. The available material includes an early setup tutorial, a current customer-logo page and an undated traffic chart. The decision is which single asset to build first, not who has the biggest audience.
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
-Choose a named decision and time window. A general company profile is not the same as reconstructing an early acquisition path.
+**Compatibility name:** methodology and references come from `competitor-research-playbook`; prefer that maintained name for new installs.
 
-## 2. Your inputs and first request
+## Inputs and invocation
 
-**Bring：** Your product, buyer, market, stage, decision, competitor URLs and research budget.
+Bring: Installed name, target task and local customizations to retain.
 
-Start with the materials you have. Ask the assistant to identify missing evidence before it fills a gap with assumptions.
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills -s competitor-research-playbook
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-competitor-research
 ```
 
-Run in a terminal with Node.js/npm; select your assistant. Then send this task in the assistant conversation:
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
 
 ```text
-Use competitor-research-playbook. Compare our launch-stage SaaS with one relevant competitor’s earliest available content. Separate observed facts from inference and propose a test we can run this week.
-Separate evidence, assumptions and unverified items. Deliver a reviewable artifact; do not publish it.
+I used gr-competitor-research. Explain the maintained entry, then use the supplied case. Preserve local customizations and do not publish.
+For a real task, replace the teaching inputs with material you may use.
 ```
 
-<details>
-<summary>Browse, try without permanent installation, or troubleshoot</summary>
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-npx -y skills use Gingiris-1031/gingiris-skills@competitor-research-playbook
+npx -y skills use Gingiris-1031/gingiris-skills@gr-competitor-research
 ```
 
-The first command lists repository skills. The second prints a prompt and may download supporting files to a temporary folder; it does not perform the task. A remote assistant needs access to those materials. Installation defaults to the current project; add -g for user-level scope. If discovery fails, check the selected assistant, installation scope and session reload requirements. Installing does not connect platform accounts or authorize publication.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
 </details>
 
-## 3. What the finished delivery looks like
+## Complete delivery preview
 
-**Deliverables：** Benchmark rationale; historical timeline; evidence register; counterevidence; action card
+This excerpt shows the level of work; open the full case for the complete artifact.
 
-> Early setup tutorial → borrow the runnable-task format. Current customer logos → do not infer early payment. One experiment → ask a matching developer to run the guide.
 
-This is a labeled teaching example, not a customer outcome. The linked case contains the supplied inputs, complete worked delivery and review criteria.
+A fictional developer tool wants to copy a larger competitor’s launch strategy. The available material includes an early setup tutorial, a current customer-logo page and an undated traffic chart. The decision is which single asset to build first, not who has the biggest audience.
 
-[**Read the complete worked case →**](examples/worked-example.md)
 
-## 4. Case and decision rationale
+[Complete inputs, output and reasoning](examples/entry-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-competitor-research/)
 
-The transferable unit is the job and proof format, not the competitor’s scale. Contradictory or missing evidence changes the proposed asset.
+## Case and reasoning
 
-The case shows both the proposed action and the inference we should not make. Use the reasoning with your own evidence; do not copy its fictional numbers into a real claim.
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-## 5. Acceptance before you use it
+## Acceptance criteria
 
-Every real observation needs its original URL, date and scope. Separate logos, usage and payment. Deliver a source ledger, a rejected inference and one experiment the team can actually run.
+- The maintained source is explicit; avoid running duplicate workflows; preserve user changes; a compatibility name is not a separate method.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-- The output answers the requested decision and includes the actual artifact, not only a list of tasks.
-- You can trace factual claims and see what remains unverified.
-- A proposed experiment, publication or schedule stays labeled as proposed until executed and read back.
+## Practical questions
 
-[Use the practical Skill evaluation guide](https://tools.gingiris.com/guides/ai-agent-skill-evaluation/)
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-## Workflow files and related skills
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-- [SKILL.md](SKILL.md) — the actual workflow instructions
-- [decision review](references/decision-review.md)
-- [early customer evidence](references/early-customer-evidence.md)
-- [history](references/history.md)
-- [podcast evidence](references/podcast-evidence.md)
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-- [Competitor Analysis](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor) — Run a focused competitor scan and connect the findings to customer hypotheses and a concrete next decision.
-- [Open-Source Growth Attribution](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/oss-growth-attribution) — Reconstruct a repository’s growth timeline and representative content from public evidence, with explicit attribution limits.
-- [AI Content Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) — Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar.
+## Package and related resources
 
----
+[SKILL.md](SKILL.md) · [podcast-evidence](references/podcast-evidence.md) · [decision-review](references/decision-review.md) · [history](references/history.md) · [research-templates](references/research-templates.md) · [early-customer-evidence](references/early-customer-evidence.md)
 
-If this helps you finish a real task, [give Gingiris Skills a star](https://github.com/Gingiris-1031/gingiris-skills). Share the task, the result and what was missing in an Issue; remove private material first.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

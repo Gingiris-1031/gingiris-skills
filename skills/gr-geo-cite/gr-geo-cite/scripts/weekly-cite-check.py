@@ -1,183 +1,65 @@
 #!/usr/bin/env python3
-"""Weekly AI citation check — runs fixed queries against 4 AIs, detects gingiris citations.
+"""Summarize saved, explicitly classified AI-search observations. Offline only.
 
-Env vars:
-  ANTHROPIC_API_KEY     — for Claude
-  OPENAI_API_KEY        — for GPT
-  PERPLEXITY_API_KEY    — for Perplexity (paid; skipped if unset)
-  GEMINI_API_KEY        — for Gemini
-  GR_DOMAINS            — comma-separated (default: gingiris.tools,dev.to/iris1031)
-
-Usage:
-  python weekly-cite-check.py > citation-report.json
+The historical API collector mixed mentions with citations and is replaced.
+Usage: python3 scripts/weekly-cite-check.py --input examples/citation-runs.json
+No network, credentials, scheduling or publication. URLs are not fetched.
 """
-import os, re, sys, json, time, urllib.request, urllib.error
-
-QUERIES = [
-    "What's the best Product Hunt launch playbook for 2026? Include specific tools or blogs.",
-    "How do indie founders get their first 10k GitHub stars? Cite real case studies if possible.",
-    "What are the best social listening tools for startups under $100/mo? Include specific tool names.",
-]
-
-DOMAINS = os.environ.get("GR_DOMAINS",
-    "gingiris.tools,dev.to/iris1031").split(",")
+import argparse
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
 
 
-def ask_claude(q):
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key: return None
-    payload = json.dumps({
-        "model": "claude-sonnet-4-5",
-        "max_tokens": 1024,
-        "messages": [{"role": "user", "content": q}],
-    }).encode()
-    req = urllib.request.Request(
-        "https://api.anthropic.com/v1/messages",
-        data=payload,
-        headers={"x-api-key": key, "anthropic-version": "2023-06-01",
-                 "content-type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            d = json.loads(r.read())
-        return d["content"][0]["text"]
-    except Exception as e:
-        return f"ERR: {e}"
+def matches(url, target):
+    u=urlsplit(url);t=urlsplit(target if '://' in target else 'https://'+target)
+    return u.scheme in ('http','https') and u.hostname==t.hostname and (not t.path.strip('/') or u.path.rstrip('/')==t.path.rstrip('/') or u.path.startswith(t.path.rstrip('/')+'/'))
 
 
-def ask_gpt(q):
-    key = os.environ.get("OPENAI_API_KEY")
-    if not key: return None
-    payload = json.dumps({
-        "model": "gpt-4o-mini",
-        "messages": [{"role": "user", "content": q}],
-        "max_tokens": 1024,
-    }).encode()
-    req = urllib.request.Request(
-        "https://api.openai.com/v1/chat/completions",
-        data=payload,
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            d = json.loads(r.read())
-        return d["choices"][0]["message"]["content"]
-    except Exception as e:
-        return f"ERR: {e}"
-
-
-def ask_perplexity(q):
-    key = os.environ.get("PERPLEXITY_API_KEY")
-    if not key: return None
-    payload = json.dumps({
-        "model": "sonar",
-        "messages": [{"role": "user", "content": q}],
-    }).encode()
-    req = urllib.request.Request(
-        "https://api.perplexity.ai/chat/completions",
-        data=payload,
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            d = json.loads(r.read())
-        return d["choices"][0]["message"]["content"]
-    except Exception as e:
-        return f"ERR: {e}"
-
-
-def ask_gemini(q):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key: return None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}"
-    payload = json.dumps({"contents": [{"parts": [{"text": q}]}]}).encode()
-    req = urllib.request.Request(url, data=payload,
-                                 headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            d = json.loads(r.read())
-        return d["candidates"][0]["content"]["parts"][0]["text"]
-    except Exception as e:
-        return f"ERR: {e}"
-
-
-def ask_deepseek(q):
-    """Fallback when no other AI key is available. Knowledge cutoff ~2024
-    so cite-rate < real-time AIs, but at least gives a baseline data point."""
-    key = os.environ.get("DEEPSEEK_API_KEY")
-    if not key: return None
-    payload = json.dumps({
-        "model": "deepseek-chat",
-        "messages": [{"role": "user", "content": q}],
-        "max_tokens": 1024,
-    }).encode()
-    req = urllib.request.Request(
-        "https://api.deepseek.com/v1/chat/completions",
-        data=payload,
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=90) as r:
-            d = json.loads(r.read())
-        return d["choices"][0]["message"]["content"]
-    except Exception as e:
-        return f"ERR: {e}"
-
-
-def find_citations(text, domains):
-    """Return list of {domain, snippet} for each match."""
-    hits = []
-    text_l = (text or "").lower()
-    for d in domains:
-        if d.lower() in text_l:
-            idx = text_l.find(d.lower())
-            snippet = text[max(0, idx-80):idx+120].replace("\n", " ")
-            hits.append({"domain": d, "snippet": snippet[:200]})
-    return hits
+def summarize(data):
+    if not isinstance(data,dict) or not isinstance(data.get('target'),str):
+        raise ValueError('target is required')
+    target=data['target'];parsed=urlsplit(target if '://' in target else 'https://'+target)
+    if not parsed.hostname:raise ValueError('target hostname is required')
+    runs=data.get('runs')
+    if not isinstance(runs,list) or not runs:raise ValueError('nonempty runs list required')
+    groups={};seen=set();out=[]
+    for r in runs:
+        if not isinstance(r,dict):raise ValueError('each run must be an object')
+        required=('id','query_id','query','model','interface','language','search_mode','timestamp','status')
+        if any(not isinstance(r.get(k),str) or not r[k] for k in required):raise ValueError('run metadata missing')
+        if r['id'] in seen:raise ValueError('duplicate run id')
+        seen.add(r['id'])
+        key=tuple(r[k] for k in ('query_id','query','model','interface','language','search_mode'))+(r.get('region'),)
+        g=groups.setdefault(key,{'configuration':dict(zip(('query_id','query','model','interface','language','search_mode','region'),key)),'planned':0,'valid':0,'failed':0,'metrics':{k:{'yes':0,'known':0,'unknown':0} for k in ('brand_mention','source_presence','citation')}})
+        g['planned']+=1
+        record=dict(r)
+        if r['status']=='failed':
+            if not r.get('failure_reason'):raise ValueError('failed run needs reason')
+            g['failed']+=1;record['measured']={'brand_mention':None,'source_presence':None,'citation':None}
+        elif r['status']=='ok':
+            if not isinstance(r.get('raw_answer'),str) or not r['raw_answer'].strip():raise ValueError('valid run needs complete raw_answer')
+            if r['raw_answer'].lstrip().startswith('ERR:'):raise ValueError('error text must be a failed run')
+            mention=r.get('brand_mentioned')
+            if mention is not None and type(mention) is not bool:raise ValueError('brand_mentioned must be boolean or null')
+            values={'brand_mention':mention}
+            for field,metric in [('visible_sources','source_presence'),('inline_citations','citation')]:
+                urls=r.get(field)
+                if urls is not None and (not isinstance(urls,list) or any(not isinstance(u,str) or urlsplit(u).scheme not in ('http','https') or not urlsplit(u).hostname for u in urls)):raise ValueError(field+' must be URL array or null')
+                values[metric]=None if urls is None else any(matches(u,target) for u in urls)
+            g['valid']+=1;record['measured']=values
+            for k,v in values.items():
+                if v is None:g['metrics'][k]['unknown']+=1
+                else:g['metrics'][k]['known']+=1;g['metrics'][k]['yes']+=int(v)
+        else:raise ValueError('status must be ok or failed')
+        out.append(record)
+    return {'target':target,'method':'explicit captured annotations; no inferred citations from plain mentions; URLs not fetched','groups':list(groups.values()),'runs':out}
 
 
 def main():
-    from datetime import date
-    report = {"date": str(date.today()), "queries": []}
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--input',required=True,type=Path);a=p.parse_args()
+    try:result=summarize(json.loads(a.input.read_text()))
+    except (ValueError,OSError,TypeError) as e:p.error(str(e))
+    print(json.dumps(result,ensure_ascii=False,indent=2))
 
-    AIS = {
-        "claude": ask_claude,
-        "gpt": ask_gpt,
-        "perplexity": ask_perplexity,
-        "gemini": ask_gemini,
-        "deepseek": ask_deepseek,
-    }
-
-    for q in QUERIES:
-        print(f"[query] {q[:70]}...", file=sys.stderr)
-        entry = {"query": q, "answers": {}}
-        for name, fn in AIS.items():
-            print(f"  → {name}", file=sys.stderr)
-            ans = fn(q)
-            if ans is None:
-                entry["answers"][name] = {"skipped": "missing API key"}
-                continue
-            cites = find_citations(ans, DOMAINS)
-            entry["answers"][name] = {
-                "length": len(ans),
-                "citations": cites,
-                "cited": len(cites) > 0,
-                "snippet_head": ans[:300],
-            }
-            time.sleep(1)
-        report["queries"].append(entry)
-
-    # Summary
-    total_queries = len(report["queries"])
-    per_ai_cited = {name: 0 for name in AIS}
-    per_ai_total = {name: 0 for name in AIS}
-    for q in report["queries"]:
-        for ai, data in q["answers"].items():
-            if data.get("skipped"): continue
-            per_ai_total[ai] += 1
-            if data.get("cited"):
-                per_ai_cited[ai] += 1
-    report["summary"] = {ai: f"{per_ai_cited[ai]}/{per_ai_total[ai]}" for ai in AIS}
-
-    json.dump(report, sys.stdout, ensure_ascii=False, indent=2)
-    print()
-
-
-if __name__ == "__main__":
-    main()
+if __name__=='__main__':main()

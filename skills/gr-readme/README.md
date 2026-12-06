@@ -2,107 +2,80 @@
 
 # GitHub README Writing
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-readme)
 
-Rewrite a repository introduction around a clear use case, a runnable first step and a verifiable expected result.
+**Show the first successful outcome before asking readers to install.** Bring: Existing README, package files, supported features, prerequisites and target reader. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Existing README, package files, supported features, prerequisites and target reader.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-readme
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gr-readme to rewrite the fictional offline CSV checker README with a first screen, shortest invocation, output and acceptance table. Do not promise cloud features.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-readme
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-readme
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gr-readme` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
 
-## Example request
+“A powerful, flexible, intelligent data-quality platform that transforms your workflow.” The reader learns neither input nor output.
 
-Ask your agent:
 
-```text
-Use gr-readme. Audit this repository README for a first-time user. Rewrite the opening, put a working quick start near the top, and distinguish shipped features from plans.
-```
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-readme/)
 
-**Bring:** Repository URL, intended users, shipped capabilities, installation path, examples and known limits. You can start with the context already available; the agent should ask for material gaps.
+## Case and reasoning
 
-## What you get
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-- Positioning sentence.
-- Rewritten README.
-- Quick-start and expected output.
-- Review checklist.
+## Acceptance criteria
 
-## Example
+- First screen explains purpose, input and output; install differs from execution; fictional software is not a bundled capability; claims stay bounded.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-*Illustrative output; replace the sample context with your own.*
+## Practical questions
 
-Before: “A powerful growth toolkit.”
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-After: “Turn customer interviews into a prioritized product backlog.”
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-Then show one install command, a request using an interview excerpt, and a sample backlog row with an acceptance check.
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-## How this workflow approaches the task
+## Package and related resources
 
-### 1. Choose the reader payoff
+[SKILL.md](SKILL.md) · [Complete case](examples/worked-example.md)
 
-Identify the specific question, decision or action the piece should help with. Match the source material to that purpose before choosing a format.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-### 2. Produce the artifact
-
-Write the requested draft or specification at a usable level of detail. Use source examples and a consistent voice; a list of topics is not a finished article.
-
-### 3. Review the actual result
-
-Check the promise against the body, the facts against their sources, and the format against the delivery surface. Publishing and measurement remain distinct tasks.
-
-**A useful checkpoint:** Before: generic feature list → after: target task, prerequisites, exact install command, first invocation and expected artifact.
-
-## See the complete example
-
-[Open the input brief, editorial decisions and finished output](examples/worked-example.md). This shows the level of detail to ask for—not only the names of the deliverables.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-
-A clearer README can be tested for activation. Stars and historical project growth do not prove that copy caused growth.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **GitHub README Writing** | Rewrite a repository introduction around a clear use case, a runnable first step and a verifiable expected result. |
-| [Open-Source Growth Attribution](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/oss-growth-attribution) | Reconstruct a repository’s growth timeline and representative content from public evidence, with explicit attribution limits. |
-| [Backlink Research and Outreach Planning](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-backlinks) | Find relevant editorial, review and community opportunities and prepare a source-backed outreach plan. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

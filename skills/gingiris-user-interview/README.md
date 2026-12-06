@@ -2,103 +2,80 @@
 
 # User Research and Cold-Start Playbook
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gingiris-user-interview)
 
-Plan interviews, Beta tasks and cohort follow-up around observed behavior and adoption barriers.
+**Design a bounded beta around a real user task.** Bring: Target user, contact permission, first-value task, budget and feedback capacity. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Target user, contact permission, first-value task, budget and feedback capacity.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-user-interview
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gingiris-user-interview to plan a two-week beta for the case report tool, including a recruitment draft and funnel ledger. Planning only.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gingiris-user-interview
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-user-interview
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gingiris-user-interview` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
 
-## Example request
+Can a person turn a recent interview into a report they would actually use? Recruit people with a recent reporting task; record user versus buyer roles. Interest in AI alone is not sufficient qualification.
 
-Ask your agent:
 
-```text
-Use gingiris-user-interview. Plan a small Beta cohort for our new workflow. Include active and stalled users, a real task to observe, follow-up questions and criteria for changing the onboarding.
-```
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gingiris-user-interview/)
 
-**Bring:** Product task, user segments, available behavioral data, interview access and pilot resources. You can start with the context already available; the agent should ask for material gaps.
+## Case and reasoning
 
-## What you get
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-- Research plan.
-- Task-based Beta design.
-- Adoption barriers.
-- Cohort follow-up and cold-start decision card.
+## Acceptance criteria
 
-## Example
+- Budget and hours reconcile; permission is explicit; activation is a meaningful task; payment and retention are not inferred from opinions.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-*Illustrative output; replace the sample context with your own.*
+## Practical questions
 
-Cohort segment → real task → observed friction → revised onboarding → repeat task and follow-up result.
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-## How this workflow approaches the task
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-### 1. Frame the decision
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-Choose the user task, comparison stage and decision the research must support. A broad topic becomes a bounded question before collecting more sources.
+## Package and related resources
 
-### 2. Build the evidence
+[SKILL.md](SKILL.md) · [podcast-evidence](references/podcast-evidence.md) · [cold-start-decision-card](references/cold-start-decision-card.md) · [templates](references/templates.md) · [interview-recovery](references/interview-recovery.md) · [interview-guide](references/interview-guide.md)
 
-Keep observations, source dates and interpretations separate. Use alternative explanations to decide which missing fact is worth investigating next.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-### 3. Make the handoff
-
-Turn the finding into an experiment, a requirement or a follow-up task with an observable check. Preserve unresolved questions beside the recommendation.
-
-**A useful checkpoint:** Cohort segment → real task → observed friction → revised onboarding → repeat task and follow-up result.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-- [cold start decision card](references/cold-start-decision-card.md)
-- [cold start ops](references/cold-start-ops.md)
-- [interview guide](references/interview-guide.md)
-- [interview recovery](references/interview-recovery.md)
-
-Historical case metrics are context, not universal activation or payment benchmarks.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **User Research and Cold-Start Playbook** | Plan interviews, Beta tasks and cohort follow-up around observed behavior and adoption barriers. |
-| [User Interview Execution](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-user-interview) | Turn interview observations into testable requirements, priorities and a follow-up check. |
-| [Competitor Analysis](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor) | Run a focused competitor scan and connect the findings to customer hypotheses and a concrete next decision. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

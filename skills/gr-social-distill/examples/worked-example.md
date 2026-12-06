@@ -1,37 +1,40 @@
-# One approved article, two distinct social drafts
+# Turn one article into reviewable platform-native drafts
 
-## Source brief
+> All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations.
 
-A fictional approved article explains why a product team's export-label change still needs a follow-up usability check. Its available facts are five interviews, three participants unable to find export, a label change and no post-change result.
+## Source and task
 
-## LinkedIn draft
+Fictional supplied note S1, by “Recorder”, dated 2026-12-01: five people attempted an export task; three could not find the control, and two of those completed it after a moderator prompt. The team renamed “More” to “Export report” but has not retested. The author favors observing behavior before asking whether people like a feature.
 
-We changed an export label after three of five interviewees could not find the action.
+The requested artifacts are Chinese. The [Chinese case](worked-example.zh-CN.md) contains both complete drafts; this page explains their transformation, not a third channel deliverable.
 
-The change is complete. The outcome is still unknown.
+## Delivered X post, English reference
 
-That distinction makes our next review more useful. Instead of reporting “export improved,” we can ask whether a user now completes the same task without a prompt, and where they pause if they cannot.
+In one small observation, 3 of 5 people could not find export; 2 completed it only after a prompt. The team renamed the control but has not retested.
 
-For the next test, we would also record whether the participant has seen the interface before. Familiarity could explain a faster result.
+The useful lesson: record understanding separately from independent completion. Test the same task again before claiming the rename worked.
 
-The article walks through a three-column review: what we observed, what we changed and what would count as improvement.
+## Delivered LinkedIn post, English reference
 
-[Attach the approved source URL.]
+“I understand it” and “I can finish it myself” are different kinds of evidence.
 
-## X draft
+In Recorder's small study, five participants attempted an export task. Three could not find the control; two of those finished after a prompt. The team then renamed “More” to “Export report”. No retest has happened.
 
-Three of five interviewees could not find export. We changed the label; we do not yet know whether it helped.
+A completion-only log could hide the problem. Add a column for moderator help and the step where it occurred.
 
-For each shipped fix, add one line to the review: what observation would show the user can now finish the task?
+On the next run, use the same task and distinguish independent completion, assisted completion and non-completion. Record the product version and participant context. That helps the team decide whether the issue lies in the label, the path or the task itself.
 
-[Source URL]
+Five participants do not represent all users. A renamed control is not a solved problem. The supported next step is a documented retest.
 
-## Adaptation choices
+## Adaptation ledger
 
-LinkedIn keeps the reasoning and next-test detail. X carries one observation and one practical action. Both preserve the denominator and the missing outcome; neither adds a customer quote or a success metric.
+| Decision | Reason |
+|---|---|
+| Keep counts, assistance and missing retest | All are explicitly in S1 |
+| Attribute the example | It is not the user's experience |
+| Add a three-state recording suggestion | Labeled editorial advice, not a measured result |
+| No media or extra channels | They were not requested |
 
-## Visual brief
+Review permission and actual editor length before publication. Status: complete drafts only; no publication or performance claim.
 
-Use an observation/action/check table from the article. Keep product screenshots out until genuine assets are supplied. The draft and image brief are separate deliverables; an outline is not an exported carousel.
-
-This is a synthetic content adaptation example. It has not been posted, measured or attributed to a real founder.
+[Back to usage guide](../README.md)

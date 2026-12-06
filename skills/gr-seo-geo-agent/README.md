@@ -2,49 +2,80 @@
 
 # SEO/GEO Agent Migration Guide
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-seo-geo-agent)
 
-**Deprecated entry.** For a new installation, use [gingiris-seo-geo-agent](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo-agent). This package retains the existing installation name; it is not a separate growth methodology.
+**Migrate the retired SEO/GEO name to the maintained workflow.** Bring: Installed name, target task and local customizations to retain. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
+
+## When to use it
+
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
+
+**Retired name:** install and invoke `gingiris-seo-geo-agent`. This page supports migration, not another implementation.
+
+## Inputs and invocation
+
+Bring: Installed name, target task and local customizations to retain.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
 
 ```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo-agent
+npx -y skills add Gingiris-1031/gingiris-skills -s gingiris-seo-geo-agent
 ```
 
-Read the maintained package's README for setup, examples and supporting resources. Existing users can inspect this package's [SKILL.md](SKILL.md) before migrating.
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
 
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+```text
+I used gr-seo-geo-agent. Explain the maintained entry, then use the supplied case. Preserve local customizations and do not publish.
+For a real task, replace the teaching inputs with material you may use.
+```
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
-
-
-## Browse, try, then install
-
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
-
-**Browse without installing:**
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
+npx -y skills use Gingiris-1031/gingiris-skills@gingiris-seo-geo-agent
 ```
 
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Try without a permanent installation:**
+</details>
 
-```bash
-npx -y skills use Gingiris-1031/gingiris-skills@gr-seo-geo-agent
-```
+## Complete delivery preview
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
-**Install this skill for ongoing use:**
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-seo-geo-agent
-```
+K1: CSV table export, no attachments. K2: supplied research summary says users ask about the export entry and sharing permission; this is not search-volume data. K3: existing `/features/export/` and `/guides/export/`. GSC access and citation baselines are unavailable.
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
 
-Then explicitly ask your assistant to use `gr-seo-geo-agent` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-seo-geo-agent/)
+
+## Case and reasoning
+
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
+
+## Acceptance criteria
+
+- The maintained source is explicit; avoid running duplicate workflows; preserve user changes; a compatibility name is not a separate method.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
+
+## Practical questions
+
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
+
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
+
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
+
+## Package and related resources
+
+[SKILL.md](SKILL.md) · [full-sop](references/full-sop.md)
+
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
+
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

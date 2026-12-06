@@ -13,6 +13,9 @@ outputs = {}
 for f in src.rglob('*'):
     if f.is_file() and '__pycache__' not in f.parts:
         rel = f.relative_to(src)
+        # Entry-specific usage guides are editorial; method and reference files stay generated.
+        if str(rel) in {'README.md', 'README.zh-CN.md'}:
+            continue
         data = f.read_bytes()
         if str(rel) == 'SKILL.md':
             data = text.replace('name: competitor-research-playbook\n','name: gr-competitor-research\n',1).encode()

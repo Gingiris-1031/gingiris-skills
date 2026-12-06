@@ -162,3 +162,6 @@ npx -y skills use Gingiris-1031/gingiris-skills@xiaohongshu-founder-ip
 
 
 [查看完整案例与分阶段补全清单](docs/CASE-STUDIES.md)。
+
+
+[按任务查找技能与理解引用证据](docs/GEO-EVIDENCE.md) · [Question → page / 问题到页面](docs/skill-question-map.csv)

@@ -175,3 +175,6 @@ The first command lists skills and descriptions (66 on 2026-12-03). The second p
 
 
 [Browse complete cases and the phased upgrade plan](docs/CASE-STUDIES.md).
+
+
+[Find a skill by task and understand citation evidence](docs/GEO-EVIDENCE.md) · [Question → page / 问题到页面](docs/skill-question-map.csv)

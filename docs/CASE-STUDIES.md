@@ -1,8 +1,8 @@
 # Worked cases and README upgrade plan / 案例与 README 分阶段计划
 
-Phase 1 has six reviewed bilingual usage guides and complete teaching cases. These are fictional educational reconstructions, not audited customer outcomes. Phase 2 now also includes the reviewed Xiaohongshu founder-content guide and bilingual card example. The other 59 packages remain queued for the same editorial review; an existing example file alone is not completion.
+21 of 66 main-library packages now have reviewed bilingual guides and complete teaching cases or explicit compatibility/migration examples. The other 45 remain queued. A package is not necessarily an independent workflow.
 
-第一阶段为六个已审阅的双语指南与完整教学案例。示例是教学重构，不是经审计的客户成果。第二阶段另已补齐小红书创始人内容指南与双语卡片示例。其余59个按批次继续；有旧案例文件不等于已经达到本次标准。
+主库66个包中，21个已完成双语指南与完整教学案例（含明确的兼容/迁移说明），其余45个待补。示例不是客户业绩，包数量不等于独立方法数量。
 
 ## Phase 1 / 第1阶段 · 6 skills
 
@@ -16,20 +16,20 @@ Phase 1 has six reviewed bilingual usage guides and complete teaching cases. The
 ## Phase 2 / 第2阶段 · 15 skills
 
 - [Xiaohongshu Founder Content](../skills/xiaohongshu-founder-ip/README.md) / [小红书创始人 IP 图文](../skills/xiaohongshu-founder-ip/README.zh-CN.md) — [Case](../skills/xiaohongshu-founder-ip/examples/worked-example.md) · [案例](../skills/xiaohongshu-founder-ip/examples/worked-example.zh-CN.md)
-- [Content Repurposing](../skills/gr-social-distill/README.md) / [文章转社媒草稿](../skills/gr-social-distill/README.zh-CN.md) — queued / 待补
-- [Brand Voice Calibration](../skills/gr-brand-voice-calibration/README.md) / [个人与品牌文风校准](../skills/gr-brand-voice-calibration/README.zh-CN.md) — queued / 待补
-- [WeChat Editorial Workflow](../skills/gr-wechat-editorial/README.md) / [微信公众号内容工作流](../skills/gr-wechat-editorial/README.zh-CN.md) — queued / 待补
-- [Jekyll Blog Publishing Workflow](../skills/gr-blog-post/README.md) / [Jekyll 博客发布工作流](../skills/gr-blog-post/README.zh-CN.md) — queued / 待补
-- [User Interview Execution](../skills/gr-user-interview/README.md) / [用户访谈与需求验收](../skills/gr-user-interview/README.zh-CN.md) — queued / 待补
-- [User Research and Cold-Start Playbook](../skills/gingiris-user-interview/README.md) / [用户研究与冷启动运营](../skills/gingiris-user-interview/README.zh-CN.md) — queued / 待补
-- [Competitor Analysis](../skills/gr-competitor/README.md) / [竞品分析执行入口](../skills/gr-competitor/README.zh-CN.md) — queued / 待补
-- [Competitor Research Compatibility Package](../skills/gr-competitor-research/README.md) / [竞品研究兼容包](../skills/gr-competitor-research/README.zh-CN.md) — queued / 待补
-- [GitHub README Writing](../skills/gr-readme/README.md) / [GitHub README 写作](../skills/gr-readme/README.zh-CN.md) — queued / 待补
-- [Backlink Research and Outreach Planning](../skills/gr-backlinks/README.md) / [外链研究与合作准备](../skills/gr-backlinks/README.zh-CN.md) — queued / 待补
-- [Technical SEO Audit and Monitoring](../skills/gr-seo-patrol/README.md) / [技术 SEO 巡检](../skills/gr-seo-patrol/README.zh-CN.md) — queued / 待补
-- [AI Search Citation Tracking](../skills/gr-geo-cite/README.md) / [AI 搜索引用追踪](../skills/gr-geo-cite/README.zh-CN.md) — queued / 待补
-- [SEO/GEO Operations](../skills/gingiris-seo-geo-agent/README.md) / [SEO/GEO 运营](../skills/gingiris-seo-geo-agent/README.zh-CN.md) — queued / 待补
-- [SEO/GEO Agent Migration Guide](../skills/gr-seo-geo-agent/README.md) / [SEO/GEO Agent 迁移说明](../skills/gr-seo-geo-agent/README.zh-CN.md) — queued / 待补
+- [Content Repurposing](../skills/gr-social-distill/README.md) / [文章转社媒草稿](../skills/gr-social-distill/README.zh-CN.md) — [Case](../skills/gr-social-distill/examples/worked-example.md) · [案例](../skills/gr-social-distill/examples/worked-example.zh-CN.md)
+- [Brand Voice Calibration](../skills/gr-brand-voice-calibration/README.md) / [个人与品牌文风校准](../skills/gr-brand-voice-calibration/README.zh-CN.md) — [Case](../skills/gr-brand-voice-calibration/examples/worked-example.md) · [案例](../skills/gr-brand-voice-calibration/examples/worked-example.zh-CN.md)
+- [WeChat Editorial Workflow](../skills/gr-wechat-editorial/README.md) / [微信公众号内容工作流](../skills/gr-wechat-editorial/README.zh-CN.md) — [Case](../skills/gr-wechat-editorial/examples/worked-example.md) · [案例](../skills/gr-wechat-editorial/examples/worked-example.zh-CN.md)
+- [Jekyll Blog Publishing Workflow](../skills/gr-blog-post/README.md) / [Jekyll 博客发布工作流](../skills/gr-blog-post/README.zh-CN.md) — [Case](../skills/gr-blog-post/examples/worked-example.md) · [案例](../skills/gr-blog-post/examples/worked-example.zh-CN.md)
+- [User Interview Execution](../skills/gr-user-interview/README.md) / [用户访谈与需求验收](../skills/gr-user-interview/README.zh-CN.md) — [Case](../skills/gr-user-interview/examples/worked-example.md) · [案例](../skills/gr-user-interview/examples/worked-example.zh-CN.md)
+- [User Research and Cold-Start Playbook](../skills/gingiris-user-interview/README.md) / [用户研究与冷启动运营](../skills/gingiris-user-interview/README.zh-CN.md) — [Case](../skills/gingiris-user-interview/examples/worked-example.md) · [案例](../skills/gingiris-user-interview/examples/worked-example.zh-CN.md)
+- [Competitor Analysis](../skills/gr-competitor/README.md) / [竞品分析执行入口](../skills/gr-competitor/README.zh-CN.md) — [Case](../skills/gr-competitor/examples/entry-example.md) · [案例](../skills/gr-competitor/examples/entry-example.zh-CN.md)
+- [Competitor Research Compatibility Package](../skills/gr-competitor-research/README.md) / [竞品研究兼容包](../skills/gr-competitor-research/README.zh-CN.md) — [Case](../skills/gr-competitor-research/examples/entry-example.md) · [案例](../skills/gr-competitor-research/examples/entry-example.zh-CN.md)
+- [GitHub README Writing](../skills/gr-readme/README.md) / [GitHub README 写作](../skills/gr-readme/README.zh-CN.md) — [Case](../skills/gr-readme/examples/worked-example.md) · [案例](../skills/gr-readme/examples/worked-example.zh-CN.md)
+- [Backlink Research and Outreach Planning](../skills/gr-backlinks/README.md) / [外链研究与合作准备](../skills/gr-backlinks/README.zh-CN.md) — [Case](../skills/gr-backlinks/examples/worked-example.md) · [案例](../skills/gr-backlinks/examples/worked-example.zh-CN.md)
+- [Technical SEO Audit and Monitoring](../skills/gr-seo-patrol/README.md) / [技术 SEO 巡检](../skills/gr-seo-patrol/README.zh-CN.md) — [Case](../skills/gr-seo-patrol/examples/worked-example.md) · [案例](../skills/gr-seo-patrol/examples/worked-example.zh-CN.md)
+- [AI Search Citation Tracking](../skills/gr-geo-cite/README.md) / [AI 搜索引用追踪](../skills/gr-geo-cite/README.zh-CN.md) — [Case](../skills/gr-geo-cite/examples/worked-example.md) · [案例](../skills/gr-geo-cite/examples/worked-example.zh-CN.md)
+- [SEO/GEO Operations](../skills/gingiris-seo-geo-agent/README.md) / [SEO/GEO 运营](../skills/gingiris-seo-geo-agent/README.zh-CN.md) — [Case](../skills/gingiris-seo-geo-agent/examples/worked-example.md) · [案例](../skills/gingiris-seo-geo-agent/examples/worked-example.zh-CN.md)
+- [SEO/GEO Agent Migration Guide](../skills/gr-seo-geo-agent/README.md) / [SEO/GEO Agent 迁移说明](../skills/gr-seo-geo-agent/README.zh-CN.md) — [Case](../skills/gr-seo-geo-agent/examples/worked-example.md) · [案例](../skills/gr-seo-geo-agent/examples/worked-example.zh-CN.md)
 
 ## Phase 3 / 第3阶段 · 15 skills
 

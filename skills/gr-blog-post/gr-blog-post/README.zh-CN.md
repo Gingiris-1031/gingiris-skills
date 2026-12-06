@@ -2,92 +2,78 @@
 
 # Jekyll 博客发布工作流
 
-[English](README.md) · [全部技能](https://github.com/Gingiris-1031/gingiris-skills)
+[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-blog-post)
 
-把审定文章整理为 Jekyll 发布文件，检查元信息、语言与部署结果。
+**把已核实的答案整理成可构建的Jekyll文章。** 输入：正文事实、目标读者、现有页面、仓库布局与发布范围。 交付：下方完整案例中的成稿、表格或行动卡，并附判断依据和验收方式。
 
-喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
+## 适用场景
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+当你需要“把已核实的答案整理成可构建的Jekyll文章”时使用。它交付具体任务成果，所需账号、数据与工具仍由运行环境提供。先看案例中的输入是否与你相近；不要把示例数字当行业基准。
 
 
-## 浏览、试用和安装
 
-需要 Node.js/npm、网络连接，以及能读取 Skills 的 AI 助手。以下命令在终端运行；业务任务在助手对话框里提出。
+## 输入与调用
 
-**先看有哪些技能（不安装）：**
+准备：正文事实、目标读者、现有页面、仓库布局与发布范围。
+
+在终端安装，需要 Node.js/npm、网络及支持 Skills 的助手：
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-blog-post
+```
+
+按提示选择助手。默认当前项目，`-g`为用户级；`-y`接受npm下载提示，不代替技能选择。安装后在对话中调用：
+
+```text
+使用 gr-blog-post。根据案例事实写一篇短教程及frontmatter，明确主问题与页面归属。仅草稿，不创建翻译页或发布。
+实际使用时，把教学素材替换成你有权限提供的真实材料。
+```
+
+已有上下文直接复用，缺关键证据时只追问影响决定的字段。安装成功不等于完成任务；未发现技能时检查助手、目录和会话加载状态。
+
+<details><summary>浏览与临时试用</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-2026-12-03 用 CLI 1.10.0 实测显示 `Found 66 skills` 和各项描述；数量会随仓库变化。`skills list` 查看的是已安装项，含义不同。
-
-**先试一次（无需正式安装）：**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-blog-post
 ```
 
-命令输出 prompt，并可能将参考文件下载到临时目录。把 prompt 和你的任务、素材一起交给助手；命令本身不会替你完成业务任务。远程助手无法读取本机临时路径时，需要另行提供它要读取的参考文件。
+浏览不安装；临时试用输出prompt，可能下载参考文件到临时目录。还需把prompt和素材交给助手，远端助手不能读本机路径时需另提供文件。
 
-**长期使用（只安装本技能）：**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-blog-post
-```
+## 完整交付预览
 
-按提示选择助手，默认安装到当前项目；加 `-g` 才是用户级安装。这里 `npx -y` 只跳过 npm 下载确认，不代表跳过技能安装选项。不要为试一个技能选择安装全部。
+以下是案例的一部分，用于快速判断交付粒度；完整内容见链接。
 
-安装后在助手中明确说“请使用 gr-blog-post”，附上下面的实际任务示例。若助手未发现技能，检查所选助手与项目位置，按该助手说明重新加载会话。
+文件交付：完整短教程、可解析frontmatter、页面归属和发布检查。直接答案：报告结果可在结果页导出CSV，当前不包含附件。
 
+[查看完整输入、交付与判断依据](examples/worked-example.zh-CN.md) · [网站案例](https://tools.gingiris.com/zh/skills/examples/gr-blog-post/)
 
-## 调用示例
+## 案例与判断依据
 
-向助手提出任务：
+本例所有人物、产品、输入和数字均为教学重构，非客户业绩。用于展示交付与判断，不是已执行的真实运营。 案例逐步展示：输入能支持什么、哪些结论仍未知、为什么选择当前动作。可复用结构与判断方法，不复制成自己的历史成果。
 
-```text
-请使用 gr-blog-post。用这些材料准备 Jekyll 文章，使用认可文风，确定 canonical，并列出多语与链接发布检查。
-```
+## 验收标准
 
-**准备材料：** 素材；受众；站点配置；文风；语言。已有上下文可直接使用，影响交付的缺口再补充。
+- 可解析frontmatter；同意图不重复建页；canonical与真实页面对应；不编场景、数字或翻译链接。
+- 所有新增事实能回到来源；未知不填零，拟议动作不写成已完成。
+- 真正交付可读草稿或可操作表格；局部预览、规划与真实执行明确区分。
+- 如果需要外部工具，报告实际访问状态；没有凭证仍可完成不依赖账号的部分。
+- 公开发布、联系他人和账户写入按实际授权执行，结果另行回读。
 
-## 交付内容
+## 常见问题
 
-- 正文元数据。
-- 内链。
-- 多语检查。
-- 发布审核。
+**装好就会自动执行吗？** 不会。安装提供指令和参考，仍需向助手提出任务并提供材料。
 
-## 这个工作流怎样推进任务
+**案例可以直接用吗？** 可用来练习，不能把教学人物、数据或经历写成自己的真实成果。
 
-### 1. 确定读者收益
+**能保证排名、引用或增长吗？** 不能。文档完整和工具可用只是前提；结果需要独立测量。
 
-明确内容要帮助读者回答的问题、作出的决定或采取的动作，再根据素材选择形式。
+## 包内说明与相关入口
 
-### 2. 完成具体交付
+[SKILL.md](SKILL.md) · [writing-voice-iris](references/writing-voice-iris.md) · [geo-evidence](references/geo-evidence.md)
 
-把草稿或规格写到可以继续使用的颗粒度，用来源细节和稳定文风支撑表达；选题列表不等于完整正文。
+[案例与完成进度](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [引用与GEO口径](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-### 3. 审阅实际结果
-
-核对标题与正文、事实与来源、格式与渠道是否一致，分别记录内容交付、发布与测量。
-
-**这次需要拿到：** 正文元数据；内链；多语检查；发布审核。结合上面的调用示例，检查交付是否回答了你的具体问题。
-
-## 包内材料
-
-- [SKILL.md](SKILL.md)：工作流与执行说明。
-- [writing-voice-iris.md](references/writing-voice-iris.md)
-
-联网调研、私人数据读取与账号操作取决于助手的工具和已有授权。具体范围以本次任务为准。
-
-## 什么时候换用相关技能
-
-| 工作流 | 更适合的下一步 |
-|---|---|
-| **Jekyll 博客发布工作流** | 把审定文章整理为 Jekyll 发布文件，检查元信息、语言与部署结果。 |
-| [AI 内容运营](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-ai-content-ops) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 |
-| [文章转社媒草稿](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-social-distill) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 |
-
-[支持与反馈](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT 许可](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+觉得有帮助，欢迎 [Star](https://github.com/Gingiris-1031/gingiris-skills) 或提交具体使用反馈。[Gingiris](https://gingiris.com) · [MIT](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

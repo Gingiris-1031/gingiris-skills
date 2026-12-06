@@ -2,109 +2,84 @@
 
 # User Interview Execution
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-user-interview)
 
-Turn interview observations into testable requirements, priorities and a follow-up check.
+**Turn interview observations into testable requirements.** Bring: Raw notes, task, participant scope, moderator interventions and the decision. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Raw notes, task, participant scope, moderator interventions and the decision.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-user-interview
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gr-user-interview with the three case observations. Deliver a requirement card, retest task and follow-up draft. Do not contact participants.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-user-interview
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-user-interview
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gr-user-interview` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
 
-## Example request
+Problem: first-time users may not recognize the export entry. O1/O3 support this; O2 is a counterexample. Three observations do not establish prevalence.
 
-Ask your agent:
+Blocked value: taking the finished report to a colleague. Category: core-task discoverability. Proposed priority: inspect this before adding export formats, subject to the team's resource decision.
 
-```text
-Use gr-user-interview. Review these five interviews. Separate observed workarounds from feature requests and define one change we can validate in a follow-up session.
-```
+Options: A, show export directly; B, rename the menu. Neither is proven superior. Proposed owners: design for prototypes, research for retest; actual people are unassigned.
 
-**Bring:** Current decision, intended sample, original notes, real user task and follow-up conditions. You can start with the context already available; the agent should ask for material gaps.
 
-## What you get
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-user-interview/)
 
-- Screening and interview plan.
-- Evidence synthesis.
-- Requirement and acceptance card.
-- Follow-up plan.
+## Case and reasoning
 
-## Example
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-*Illustrative output; replace the sample context with your own.*
+## Acceptance criteria
 
-| Observed task | Candidate requirement | Acceptance check |
-|---|---|---|
-| A user exports a table to compare two cohorts | Preserve the two-cohort comparison in the product | The user completes that comparison without exporting |
+- Separate observations from solutions; retain counterexamples and assistance; do not reveal the control in the task or claim the message was sent.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-## How this workflow approaches the task
+## Practical questions
 
-### 1. Frame the decision
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-Choose the user task, comparison stage and decision the research must support. A broad topic becomes a bounded question before collecting more sources.
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-### 2. Build the evidence
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-Keep observations, source dates and interpretations separate. Use alternative explanations to decide which missing fact is worth investigating next.
+## Package and related resources
 
-### 3. Make the handoff
+[SKILL.md](SKILL.md) · [cold-start-decision-card](references/cold-start-decision-card.md) · [templates](references/templates.md) · [research-to-acceptance](references/research-to-acceptance.md) · [interview-recovery](references/interview-recovery.md)
 
-Turn the finding into an experiment, a requirement or a follow-up task with an observable check. Preserve unresolved questions beside the recommendation.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-**A useful checkpoint:** Observation: user exports a table to finish a task → candidate requirement → prototype task → observable completion criterion.
-
-## See the complete example
-
-[Open the input brief, editorial decisions and finished output](examples/worked-example.md). This shows the level of detail to ask for—not only the names of the deliverables.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-- [cold start decision card](references/cold-start-decision-card.md)
-- [interview recovery](references/interview-recovery.md)
-- [research to acceptance](references/research-to-acceptance.md)
-- [templates](references/templates.md)
-
-Interview counts and positive feedback do not establish PMF. Recruitment and outreach require appropriate authorization.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **User Interview Execution** | Turn interview observations into testable requirements, priorities and a follow-up check. |
-| [User Research and Cold-Start Playbook](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-user-interview) | Plan interviews, Beta tasks and cohort follow-up around observed behavior and adoption barriers. |
-| [Competitor Analysis](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-competitor) | Run a focused competitor scan and connect the findings to customer hypotheses and a concrete next decision. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)

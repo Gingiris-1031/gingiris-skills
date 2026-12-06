@@ -2,100 +2,85 @@
 
 # Technical SEO Audit and Monitoring
 
-[中文](README.zh-CN.md) · [All skills](https://github.com/Gingiris-1031/gingiris-skills)
+[中文](README.zh-CN.md) · [Skill directory](https://tools.gingiris.com/skills/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-seo-patrol)
 
-Inspect site health, search evidence and metadata issues, then separate verified findings from missing observations.
+**Turn page anomalies into an evidence-backed repair queue.** Bring: Page URLs, crawl snapshot, GSC window, comparable baseline and edit permissions. Receive the finished draft, table or action card shown in the complete case, with reasoning and acceptance checks.
 
-If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
+## When to use it
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+Use this for the concrete task above. Accounts, data and external tools depend on the runtime. Compare the case inputs with your situation; illustrative counts are not industry benchmarks.
 
 
-## Browse, try, then install
 
-You need Node.js/npm, network access and an AI assistant that supports Skills. Run commands in a terminal; give the actual work request to your assistant.
+## Inputs and invocation
 
-**Browse without installing:**
+Bring: Page URLs, crawl snapshot, GSC window, comparable baseline and edit permissions.
+
+Requires Node.js/npm, connectivity and a Skills-compatible assistant. Run in a terminal:
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills -s gr-seo-patrol
+```
+
+Choose the assistant when prompted. Default scope is this project; `-g` is user-level. `-y` accepts npm download prompts, not all skill choices. Then ask your assistant:
+
+```text
+Use gr-seo-patrol to diagnose only the supplied case snapshots. Prioritize issues and verification; do not equate HTTP 200 with indexing or edit production.
+For a real task, replace the teaching inputs with material you may use.
+```
+
+Reuse existing context; ask only for gaps that change the decision. Installation is not task completion. If undiscovered, check the assistant, project scope and session loading.
+
+<details><summary>Browse or try first</summary>
 
 ```bash
 npx -y skills add Gingiris-1031/gingiris-skills -l
-```
-
-Tested with CLI 1.10.0 on 2026-12-03: `Found 66 skills`, with descriptions. The count can change. `skills list` instead lists skills already installed.
-
-**Try without a permanent installation:**
-
-```bash
 npx -y skills use Gingiris-1031/gingiris-skills@gr-seo-patrol
 ```
 
-This prints a prompt and may download supporting files into a temporary directory. Give the prompt and your task/materials to your assistant; the command does not perform the task itself. A remote assistant needs the referenced files supplied separately if it cannot access the local temporary path.
+Browsing does not install. Temporary use prints a prompt and may download supporting files to a temporary folder. Give the prompt and inputs to your assistant; supply files separately if a remote assistant cannot read local paths.
 
-**Install this skill for ongoing use:**
+</details>
 
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-seo-patrol
-```
+## Complete delivery preview
 
-Select your assistant when prompted. Installation defaults to the current project; add `-g` for user-level scope. `npx -y` accepts npm's package download prompt, not the skill install choices. You do not need the entire collection to try one skill.
-
-Then explicitly ask your assistant to use `gr-seo-patrol` with the task example below. If it is not discovered, check the selected assistant and project scope, and reload the session as that assistant requires.
+This excerpt shows the level of work; open the full case for the complete artifact.
 
 
-## Example request
+| Priority | Finding | Limit | Next check |
+|---|---|---|---|
+| P1 | B shows error content with a success status | Possible soft 404, not a verified search-engine classification | Owner decides whether to restore content or return a real 404; do not redirect unrelated content to home |
+| P2 | C redirects to A | Only first hop observed | Inspect chain and task equivalence |
+| Observe | A is accessible | Does not prove indexing or rank | Check URL inspection when authorized |
+| Unknown | Search performance and GA receipt | Missing evidence | Obtain dated data and event receipt; do not report zero |
 
-Ask your agent:
 
-```text
-Use gr-seo-patrol. Investigate an organic-click drop. Compare equivalent windows, inspect affected URLs and distinguish indexing issues from missing data.
-```
+[Complete inputs, output and reasoning](examples/worked-example.md) · [Website case](https://tools.gingiris.com/skills/examples/gr-seo-patrol/)
 
-**Bring:** Domain; affected URLs; comparison window; authorized GSC or analytics. You can start with the context already available; the agent should ask for material gaps.
+## Case and reasoning
 
-## What you get
+All people, products, inputs and counts in this case are teaching reconstructions, not client results or completed live operations. The case separates supported conclusions, unknowns and proposed next actions. Reuse the method, not the invented history as your own result.
 
-- Audit findings.
-- Source and time.
-- Repair priorities.
-- Verification record.
+## Acceptance criteria
 
-## Example
+- Each finding has a snapshot; missing data stays unknown; HTTP, indexing, rank and event receipt remain distinct; repairs have retests.
+- New facts map to sources; unknown is not zero and a proposal is not a completed action.
+- Deliver readable copy or an actionable table; label excerpts, plans and live execution separately.
+- Report actual external-tool access; complete independent work when credentials are unavailable.
+- Publication, outreach and account writes follow authorization and require separate readback.
 
-*Illustrative output; replace the sample context with your own.*
+## Practical questions
 
-Affected URL → comparable GSC window → canonical/indexing evidence → confirmed issue or unknown → verification step.
+**Does installation run the work?** No. It supplies instructions and references; provide a task and inputs to your assistant.
 
-## How this workflow approaches the task
+**Can I use the case directly?** For practice, yes. Do not present invented people, counts or experiences as real outcomes.
 
-### 1. Establish the observation window
+**Does this guarantee rankings, citations or growth?** No. Complete documentation and working tools are prerequisites, not measured outcomes.
 
-Name the site, market, query set and collection dates. Distinguish available measurements from inaccessible sources before diagnosing performance.
+## Package and related resources
 
-### 2. Connect evidence to a page
+[SKILL.md](SKILL.md) · [geo-evidence](references/geo-evidence.md)
 
-Explain which reader intent or technical issue affects which URL. A keyword, citation or backlink is meaningful only in its page and audience context.
+[Case library and progress](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/CASE-STUDIES.md) · [Citation and GEO definitions](https://github.com/Gingiris-1031/gingiris-skills/blob/main/docs/GEO-EVIDENCE.md)
 
-### 3. Prioritize and verify
-
-Select the smallest useful content or technical change, state its expected signal and recheck after delivery. Keep crawlability, indexing and ranking as separate states.
-
-**A useful checkpoint:** Affected URL → comparable GSC window → canonical/indexing evidence → confirmed issue or unknown → verification step.
-
-## Inside the package
-
-- [SKILL.md](SKILL.md): workflow and task instructions.
-- [scripts/](scripts/): inspect prerequisites before running a helper.
-
-Planning a patrol does not schedule it. API inspection, indexing requests, rankings and traffic are separate outcomes.
-
-Live research, private data and account actions depend on the tools and authorization available in your agent.
-
-## Choose this or a related workflow
-
-| Workflow | Best next task |
-|---|---|
-| **Technical SEO Audit and Monitoring** | Inspect site health, search evidence and metadata issues, then separate verified findings from missing observations. |
-| [AI Search Citation Tracking](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-geo-cite) | Check whether selected AI answers cite your pages and prepare evidence-grounded improvements to those pages. |
-| [SEO/GEO Operations](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo-agent) | Run a dated search-performance review and turn verified issues into a prioritized maintenance queue. |
-
-[All skills](https://github.com/Gingiris-1031/gingiris-skills#choose-a-workflow) · [Support](https://github.com/Gingiris-1031/gingiris-skills#support) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
+If useful, [star the repository](https://github.com/Gingiris-1031/gingiris-skills) or file specific feedback. [Gingiris](https://gingiris.com) · [MIT license](https://github.com/Gingiris-1031/gingiris-skills/blob/main/LICENSE)
