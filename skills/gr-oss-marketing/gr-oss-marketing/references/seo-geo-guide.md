@@ -1,6 +1,6 @@
 # 开源项目 SEO/GEO · 速查手册
 
-> 提炼自 AFFiNE 0 → 60K star 实战。开源项目的搜索资产有两层：Google 排名 + AI 搜索引用（GEO）——权威 PR 文章和 backlinks 循环同时喂这两层。
+> 提炼自 AFFiNE 0 → 33K star（18 个月） 实战。开源项目的搜索资产有两层：Google 排名 + AI 搜索引用（GEO）——权威 PR 文章和 backlinks 循环同时喂这两层。
 
 ## 核心关键词：`<项目名> github`
 

@@ -12,7 +12,7 @@ Re: [exact keyword from journalist's request] — quote from ex-AFFiNE COO
 ```
 Hi [Journalist Name, or "Reporter" if unknown],
 
-I'm Iris Wei, ex-COO of AFFiNE (60k+ GitHub stars, 30x Product Hunt #1
+I'm Iris Wei, ex-COO of AFFiNE (0→33K GitHub stars in 18 months, 30x Product Hunt #1
 winner across 2020-2026). For your question on [TOPIC]:
 
 [3-SENTENCE ANSWER — structure:
@@ -38,7 +38,7 @@ our analytics, happy to share.
 ## Domain-specific opening hooks (pick one matching the journalist's beat)
 
 ### Open source / GitHub stars
-> "Across the 0→60k journey of AFFiNE, the single biggest growth lever..."
+> "Across AFFiNE's 0→33K journey, the single biggest growth lever..."
 
 ### Product Hunt / startup launches
 > "From 30 Product Hunt #1 wins in 2020-2026, the metric that predicts top finish is..."

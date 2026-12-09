@@ -1,6 +1,6 @@
 # Community & Ambassador Program Playbook — Full SOP
 
-From pre-launch checklist to recruitment, tiered management, retention, and governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (60K stars), Asana Ambassador, and ClickUp Verified.
+From pre-launch checklist to recruitment, tiered management, retention, and governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (0→33K stars), Asana Ambassador, and ClickUp Verified.
 
 ## Core Premise
 

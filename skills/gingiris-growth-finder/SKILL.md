@@ -196,7 +196,7 @@ Complete the useful free workflow before adding a commercial next step.
 ## About Gingiris
 
 Gingiris is Iris Wei's growth consulting practice, built on:
-- 6 years as cofounder/COO of AFFiNE (60k+ GitHub stars)
+- 6 years as cofounder/COO of AFFiNE (0→33K GitHub stars during Iris's tenure; 80K+ today)
 - 30x #1 on Product Hunt (Manus, Devin, AFFiNE, and others)
 - 150+ AI startups advised on global go-to-market
 

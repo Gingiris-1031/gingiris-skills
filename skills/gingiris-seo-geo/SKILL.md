@@ -1,13 +1,13 @@
 ---
 name: gingiris-seo-geo
 description: |
-  🇺🇸 SEO & GEO Dual-Engine Playbook 2026 — Rank on Google AND get cited by AI search (ChatGPT, Perplexity, Claude, Gemini). Battle-tested from AFFiNE (60k GitHub stars in 24 months) and 150+ AI startup consultations. E-E-A-T writing voice system, keyword funnel strategy, JSON-LD schema templates, comparison page SOP, IndexNow setup, Generative Engine Optimization content patterns. **Optimized for dev tools / OSS / B2B SaaS. 2C products (education, apps, games): see 2c-adaptation guide in references/.**
+  🇺🇸 SEO & GEO Dual-Engine Playbook 2026 — Rank on Google AND get cited by AI search (ChatGPT, Perplexity, Claude, Gemini). Battle-tested from AFFiNE (0 to 33K GitHub stars in 18 months) and 150+ AI startup consultations. E-E-A-T writing voice system, keyword funnel strategy, JSON-LD schema templates, comparison page SOP, IndexNow setup, Generative Engine Optimization content patterns. **Optimized for dev tools / OSS / B2B SaaS. 2C products (education, apps, games): see 2c-adaptation guide in references/.**
 
-  🇨🇳 SEO & GEO 双引擎增长手册 —— 同时拿下 Google 排名和 AI 搜索引用（ChatGPT、Perplexity、Claude、文心一言）的完整方法论。AFFiNE 60k stars 与 150+ AI 创业公司咨询实战验证。E-E-A-T 写作声音系统、关键词漏斗、JSON-LD 结构化数据、竞品对比页 SOP、IndexNow 推送、生成式引擎优化内容模式。**默认适用于开发者工具 / 开源项目 / B2B SaaS，2C 产品（教育/应用/游戏）请参考 references/2c-adaptation.md。**
+  🇨🇳 SEO & GEO 双引擎增长手册 —— 同时拿下 Google 排名和 AI 搜索引用（ChatGPT、Perplexity、Claude、文心一言）的完整方法论。AFFiNE 任内 0→3.3 万 star 与 150+ AI 创业公司咨询实战验证。E-E-A-T 写作声音系统、关键词漏斗、JSON-LD 结构化数据、竞品对比页 SOP、IndexNow 推送、生成式引擎优化内容模式。**默认适用于开发者工具 / 开源项目 / B2B SaaS，2C 产品（教育/应用/游戏）请参考 references/2c-adaptation.md。**
 
-  🇯🇵 SEO & GEO デュアルエンジングロースプレイブック — Google検索とAI検索（ChatGPT、Perplexity、Claude）の両方で評価される手法。AFFiNE 60k starsと150社以上のAIスタートアップコンサルティングで検証。E-E-A-Tライティング、キーワードファネル、Schema.org構造化データ、比較ページSOP。**デフォルトは開発者ツール／OSS／B2B SaaS向け。2C製品（教育・アプリ・ゲーム）はreferences/2c-adaptation.mdを参照。**
+  🇯🇵 SEO & GEO デュアルエンジングロースプレイブック — Google検索とAI検索（ChatGPT、Perplexity、Claude）の両方で評価される手法。AFFiNE 任内 0→3.3 万 starと150社以上のAIスタートアップコンサルティングで検証。E-E-A-Tライティング、キーワードファネル、Schema.org構造化データ、比較ページSOP。**デフォルトは開発者ツール／OSS／B2B SaaS向け。2C製品（教育・アプリ・ゲーム）はreferences/2c-adaptation.mdを参照。**
 
-  🇰🇷 SEO & GEO 듀얼 엔진 성장 플레이북 — 구글 검색과 AI 검색(ChatGPT, Perplexity, Claude) 양쪽 모두에서 인용되는 방법론. AFFiNE 60k 스타와 150+ AI 스타트업 컨설팅으로 검증. E-E-A-T 글쓰기, 키워드 퍼널, Schema.org 구조화 데이터, 비교 페이지 SOP. **기본값은 개발자 도구/OSS/B2B SaaS용. 2C 제품(교육·앱·게임)은 references/2c-adaptation.md 참조.**
+  🇰🇷 SEO & GEO 듀얼 엔진 성장 플레이북 — 구글 검색과 AI 검색(ChatGPT, Perplexity, Claude) 양쪽 모두에서 인용되는 방법론. AFFiNE 0→3.3만 스타와 150+ AI 스타트업 컨설팅으로 검증. E-E-A-T 글쓰기, 키워드 퍼널, Schema.org 구조화 데이터, 비교 페이지 SOP. **기본값은 개발자 도구/OSS/B2B SaaS용. 2C 제품(교육·앱·게임)은 references/2c-adaptation.md 참조.**
 
   Triggers: "SEO" | "GEO" | "Generative Engine Optimization" | "AI search optimization" | "ChatGPT SEO" | "Perplexity SEO" | "Claude SEO" | "search optimization" | "content SEO" | "technical SEO" | "schema markup" | "JSON-LD" | "structured data" | "IndexNow" | "E-E-A-T" | "keyword strategy" | "keyword funnel" | "comparison page" | "programmatic SEO" | "SaaS SEO" | "搜索优化" | "AI 搜索" | "内容 SEO" | "GEO 优化" | "生成式引擎优化"
 when_to_use: |
@@ -101,7 +101,7 @@ Volume / KD / Traffic Potential 只是工具估算和优先级辅助。先确定
 - **论坛外链**：量大但质低，有 penalty 风险——**不做 BacklinkBeam 那类操作**
 - **正确路线**：HARO/Qwoted + 数据故事 press release = 高质量外链
 
-### 历史案例：AFFiNE 零投放 SEO 战役（2022 末–2023，成熟站打法）
+### 历史案例：AFFiNE 自然流量 SEO 战役（2022 末–2023，成熟站打法）
 
 > ⚠️ **口径注意**：本案例的选词参数（KD 30–50 / 搜索量 ≈1,000）是 AFFiNE 2022–2023 时期的打法——当时站点已有 1 万+ star 带来的域名权重和全职内容团队。**新站请沿用上文 2026 标准（volume 300–1,000 / KD 5–35），本案例仅作历史参照，不替代现行标准。** 以下数字为播客口述（self-reported），用 ≈ 标注。
 
@@ -116,7 +116,7 @@ Volume / KD / Traffic Potential 只是工具估算和优先级辅助。先确定
 7. **年度维护**：高排名文章每年更新一遍产品图和竞品截图（2022 写的 2023 更新、2024 再更新）；素材库（最新 user case + 竞品最新截图）全员共同维护。
 8. **产能**：一周 4 篇、一月 ≈20 篇。"SEO 是个很苦的活，但只要有耐心就可以出结果。"
 
-**结果（self-reported）**：开始做 SEO 后 3 个月流量 ≈25 倍；月 ≈40–50 万稳定曝光全部来自 SEO，零投放。
+**结果（self-reported）**：开始做 SEO 后 3 个月流量 ≈25 倍；月 ≈40–50 万稳定曝光全部来自 SEO，没有投放广告。
 
 **复利案例**："open source notion alternative" 一词投入最大精力写透，稳居 Google 前三/前四；Notion 宣布封禁俄罗斯账号时该词搜索暴增，单篇旧文自动承接了一波俄罗斯用户——高权重文章会在突发事件时免费接住流量，这就是 SEO 复利。
 
@@ -197,7 +197,7 @@ Volume, KD, and Traffic Potential are tool estimates. Establish positioning and 
 
 > ⚠️ **Calibration note**: The keyword parameters in this case (KD 30-50 / volume ≈1,000) reflect AFFiNE's 2022-2023 playbook — the site already had domain authority from 10k+ GitHub stars and a full-time content team. **New sites must follow the 2026 standard above (volume 300-1,000 / KD 5-35); this case is historical reference only and does not replace the current standard.** Numbers below are self-reported from podcast interviews, marked with ≈.
 
-**Full SOP (executed from Feb 2023, zero paid marketing):**
+**Full SOP (executed from Feb 2023, no paid search ads):**
 
 1. **Infrastructure first**: The team used a 90+ audit score as an internal release checklist. It was not a Google ranking threshold.
 2. **Keyword selection**: Reverse-mine competitor keyword sets via Ahrefs/Semrush, pick long-tail terms (era parameters KD 30-50 / volume ≈1,000 — see calibration note above).
@@ -208,7 +208,7 @@ Volume, KD, and Traffic Potential are tool estimates. Establish positioning and 
 7. **Annual maintenance**: Refresh product and competitor screenshots in every high-ranking article each year (2022 articles updated in 2023, again in 2024); the whole team maintains a shared asset library of latest user cases and competitor screenshots.
 8. **Cadence**: 4 articles/week, ≈20/month. "SEO is grueling work, but with patience it always pays off."
 
-**Results (self-reported)**: traffic grew ≈25x within 3 months of starting SEO; ≈400-500k stable monthly impressions, all organic, zero paid spend.
+**Results (self-reported)**: traffic grew ≈25x within 3 months of starting SEO; ≈400-500k stable monthly impressions, all organic, no paid ads.
 
 **Compounding case**: The team poured maximum effort into one article for "open source notion alternative" and held Google positions 3-4 for it. When Notion announced its ban on Russian accounts, searches for that term spiked and the single old article automatically captured a wave of Russian users — high-authority articles catch event-driven traffic for free. That is SEO compounding.
 
@@ -246,12 +246,12 @@ Volume, KD, and Traffic Potential are tool estimates. Establish positioning and 
 
 | Metric | Result |
 |:---|:---|
-| AFFiNE GitHub stars | 60,000+ (among fastest open-source projects to 10k pre-ChatGPT era) |
+| AFFiNE GitHub stars | 0→33K in 18 months during Iris's tenure; 80K+ today (among fastest open-source projects to 10k pre-ChatGPT era) |
 | GitHub Trending appearances | 28 times (Aug-Dec 2022) |
 | Product Hunt #1 launches coached | 30+ |
 | AI startups consulted | 150+ |
 | Content cadence proven effective | 4 articles/week, KD 5–35 long-tail keywords |
-| AFFiNE SEO campaign 2022-2023 (self-reported) | Traffic ≈25x in 3 months; ≈400-500k monthly impressions, zero paid spend |
+| AFFiNE SEO campaign 2022-2023 (self-reported) | Traffic ≈25x in 3 months; ≈400-500k monthly impressions, no paid ads |
 | Compounding keyword case | "open source notion alternative" held Google positions 3-4; auto-captured Russian user wave when Notion exited Russia |
 
 ---

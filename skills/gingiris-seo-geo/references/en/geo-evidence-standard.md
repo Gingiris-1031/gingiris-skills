@@ -27,7 +27,7 @@
 ## 2. Evidence Discipline (never fabricate, always source)
 
 Label every enhancement by provenance:
-- `[original-supported]` — from the original or our own verifiable data (AFFiNE 60K stars, analook 32K impressions)
+- `[original-supported]` — from the original or our own verifiable data (AFFiNE 0→33K stars, analook 32K impressions)
 - `[externally-verified]` — cite a primary source, **verify before writing** (papers/official reports/authorities)
 - `[needs-source]` — if you can't verify it, **flag it; never invent**
 

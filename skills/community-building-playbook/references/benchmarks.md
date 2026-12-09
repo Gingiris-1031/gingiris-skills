@@ -85,7 +85,7 @@ Value upgrade path: Free → Privacy → Collaboration → Security
 
 ---
 
-## AFFiNE — Open Source Community (0 → 60K GitHub Stars)
+## AFFiNE — Open Source Community (0 → 33K GitHub Stars in 18 months)
 
 ### Cold Start
 - 2022-07-24: Founder decided to open source in one week (triggered by investor conversation)

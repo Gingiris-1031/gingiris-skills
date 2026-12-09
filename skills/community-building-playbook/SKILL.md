@@ -33,7 +33,7 @@ metadata:
 
 # Community Building Playbook — Developer & User Community Growth
 
-Real-world frameworks distilled from Notion, Lovable ($50M ARR in 6 months via CLG), AFFiNE (0→60K GitHub Stars), ClickUp, Asana, and Lark's global community operations. Read [`references/benchmarks.md`](references/benchmarks.md) for deep dives into each case study when you need them.
+Real-world frameworks distilled from Notion, Lovable ($50M ARR in 6 months via CLG), AFFiNE (0→33K GitHub Stars in 18 months), ClickUp, Asana, and Lark's global community operations. Read [`references/benchmarks.md`](references/benchmarks.md) for deep dives into each case study when you need them.
 
 ---
 

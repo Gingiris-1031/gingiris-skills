@@ -68,4 +68,4 @@ README はあなたのホームページです。ほとんどの訪問者は10�
 | 5k-10k | ホスト版 / Pro 機能 |
 | 10k+ | エンタープライズティア + カスタムデプロイ |
 
-Gingiris 制作 — AFFiNE を0から60k+スターに成長。[@WeiYipei on X](https://x.com/WeiYipei) フォロー。
+Gingiris 制作 — AFFiNE を18か月で0から3.3万スターに成長。[@WeiYipei on X](https://x.com/WeiYipei) フォロー。

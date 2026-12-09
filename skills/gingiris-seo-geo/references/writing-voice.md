@@ -128,7 +128,7 @@ retention is just expensive noise.
 ```markdown
 | Key Stat | Value |
 |----------|-------|
-| GitHub Stars | 60,000+ |
+| GitHub Stars | 0→33K in 18 months (Iris's tenure); 80K+ today |
 | Time to 10k Stars | 43 days |
 | Product Hunt #1 | 30+ launches coached |
 | Countries Reached | 100+ |

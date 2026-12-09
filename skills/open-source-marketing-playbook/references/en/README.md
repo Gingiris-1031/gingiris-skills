@@ -68,4 +68,4 @@ Your README is your homepage. Most visitors decide in 10 seconds whether to star
 | 5k-10k | Hosted version / Pro features |
 | 10k+ | Enterprise tier + Custom deployments |
 
-Built by Gingiris — grew AFFiNE from 0 to 60k+ stars. Follow [@WeiYipei on X](https://x.com/WeiYipei).
+Built by Gingiris — grew AFFiNE from 0 to 33K stars in 18 months. Follow [@WeiYipei on X](https://x.com/WeiYipei).

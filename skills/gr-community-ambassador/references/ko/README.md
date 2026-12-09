@@ -1,6 +1,6 @@
 # 커뮤니티 & 앰배서더 프로그램 플레이북 — 완전 SOP
 
-사전 체크리스트부터 모집, 단계별 관리, 리텐션, 거버넌스까지. Notion(2,000만 사용자, 앰배서더 실제 인터뷰), AFFiNE(60K 스타), Asana Ambassador, ClickUp Verified 사례에서 구축.
+사전 체크리스트부터 모집, 단계별 관리, 리텐션, 거버넌스까지. Notion(2,000만 사용자, 앰배서더 실제 인터뷰), AFFiNE(0→3.3만 스타), Asana Ambassador, ClickUp Verified 사례에서 구축.
 
 ## 핵심 전제
 

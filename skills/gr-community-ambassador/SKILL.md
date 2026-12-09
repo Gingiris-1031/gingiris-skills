@@ -2,7 +2,7 @@
 name: gr-community-ambassador
 version: 1.2.0
 description: |
-  You launched an ambassador program. 3 applications. One ghosted after week 2. Should you lower the bar? Offer more perks? Spam influencers? This gives you the complete community & ambassador operations SOP — from pre-launch checklist to recruitment to tiered management to retention to governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (60K stars), Asana, and ClickUp programs. By @WeiYipei.
+  You launched an ambassador program. 3 applications. One ghosted after week 2. Should you lower the bar? Offer more perks? Spam influencers? This gives you the complete community & ambassador operations SOP — from pre-launch checklist to recruitment to tiered management to retention to governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (0→33K stars), Asana, and ClickUp programs. By @WeiYipei.
 
   What's inside:
   • Pre-launch readiness checklist (6 conditions that must be true before starting)
@@ -16,11 +16,11 @@ description: |
   • Governance & risk control (behavior code, escalation matrix)
   • Real templates: recruitment post, welcome email, annual calendar
 
-  🇨🇳 你搞了个大使计划。来了3个申请。一个第二周就消失了。该降门槛？加福利？群发KOL？这份SOP给你从启动前置条件到招募到留存到治理的完整社区/大使运营方法论。基于 Notion（2000万用户，大使真实访谈）、AFFiNE（60K stars）、Asana、ClickUp 实战案例。
+  🇨🇳 你搞了个大使计划。来了3个申请。一个第二周就消失了。该降门槛？加福利？群发KOL？这份SOP给你从启动前置条件到招募到留存到治理的完整社区/大使运营方法论。基于 Notion（2000万用户，大使真实访谈）、AFFiNE（任内 0→3.3 万 star）、Asana、ClickUp 实战案例。
 
-  🇯🇵 アンバサダープログラムを立ち上げた。応募3件。1人は2週間で消えた。基準を下げる？特典を増やす？このSOPは、事前チェックリストから採用、段階管理、リテンション、ガバナンスまでの完全なコミュニティ＆アンバサダー運営フレームワークを提供します。Notion（2000万ユーザー）、AFFiNE（60K stars）の実例から構築。
+  🇯🇵 アンバサダープログラムを立ち上げた。応募3件。1人は2週間で消えた。基準を下げる？特典を増やす？このSOPは、事前チェックリストから採用、段階管理、リテンション、ガバナンスまでの完全なコミュニティ＆アンバサダー運営フレームワークを提供します。Notion（2000万ユーザー）、AFFiNE（任内 0→3.3 万 star）の実例から構築。
 
-  🇰🇷 앰배서더 프로그램을 시작했습니다. 지원 3건. 하나는 2주 만에 사라졌습니다. 기준을 낮출까요? 이 SOP는 사전 체크리스트부터 모집, 단계별 관리, 리텐션, 거버넌스까지 완전한 커뮤니티 & 앰배서더 운영 프레임워크를 제공합니다. Notion(2000만 사용자), AFFiNE(60K stars) 실전 사례에서 구축.
+  🇰🇷 앰배서더 프로그램을 시작했습니다. 지원 3건. 하나는 2주 만에 사라졌습니다. 기준을 낮출까요? 이 SOP는 사전 체크리스트부터 모집, 단계별 관리, 리텐션, 거버넌스까지 완전한 커뮤니티 & 앰배서더 운영 프레임워크를 제공합니다. Notion(2000만 사용자), AFFiNE(0→3.3만 stars) 실전 사례에서 구축.
 
   Triggers: "ambassador program" | "community building" | "community management" | "DevRel" | "developer relations" | "community growth" | "大使计划" | "社区运营" | "社区搭建" | "コミュニティ運営" | "アンバサダー" | "커뮤니티 운영" | "앰배서더" | "open source community" | "user retention"
 tags:
@@ -46,7 +46,7 @@ source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-com
 
 > 🌍 **Language / 语言**: 中文 | [English](references/en/README.md) | [日本語](references/ja/README.md) | [한국어](references/ko/README.md)
 >
-> Complete SOP for community building and ambassador program operations: pre-launch checklist, 6-step community setup, ambassador recruitment & tiered management, incentive design, event operations, content creation systems, health metrics, and governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (60K GitHub stars), Asana Ambassador, and ClickUp Verified programs.
+> Complete SOP for community building and ambassador program operations: pre-launch checklist, 6-step community setup, ambassador recruitment & tiered management, incentive design, event operations, content creation systems, health metrics, and governance. Built from Notion (20M users, real ambassador interviews), AFFiNE (0→33K GitHub stars during Iris's tenure; 80K+ today), Asana Ambassador, and ClickUp Verified programs.
 
 ---
 
@@ -218,7 +218,7 @@ source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-com
 
 ---
 
-*Built from Notion (20M users), AFFiNE (60K stars), Asana Ambassador, ClickUp Verified. By @WeiYipei.*
+*Built from Notion (20M users), AFFiNE (0→33K stars), Asana Ambassador, ClickUp Verified. By @WeiYipei.*
 
 <!-- gingiris-community-cta:start -->
 ## 加入出海社群与购买资料包 · Community & Resources
