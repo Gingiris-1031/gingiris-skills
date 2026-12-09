@@ -1,4 +1,4 @@
-![Gingiris Skills — 把正在做的事，往前推一步。](docs/assets/gingiris-skills-zh.png)
+![Gingiris Skills — Make your next move. 把正在做的事，往前推一步。](docs/assets/gingiris-skills-hero.png)
 
 # Gingiris Skills
 
@@ -6,7 +6,7 @@
 
 给创始人与增长团队使用的开源 AI Agent 工作流。带上产品背景和原始素材，选择一个聚焦的技能，完成竞品简报、完整文稿、发布计划或可审阅的实验方案。
 
-[English](README.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 

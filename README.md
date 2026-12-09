@@ -1,4 +1,4 @@
-![Gingiris Skills — Make your next move.](docs/assets/gingiris-skills-en.png)
+![Gingiris Skills — Make your next move. 把正在做的事，往前推一步。](docs/assets/gingiris-skills-hero.png)
 
 # Gingiris Skills
 
@@ -6,7 +6,7 @@
 
 An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.
 
-[中文](README.zh-CN.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
