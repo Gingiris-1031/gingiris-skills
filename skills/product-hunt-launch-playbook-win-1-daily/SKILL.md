@@ -65,13 +65,15 @@ Or read: [Gingiris Launch Playbook](https://github.com/Gingiris-1031/gingiris-la
 
 ## 💎 Premium Deep-Dive
 
-**[Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur)** — ¥99
+**[Product Hunt Launch Action Guide](https://gingiris.gumroad.com/l/zxamur)** — US$49 (English, Gumroad)
 - Complete hour-by-hour timeline
 - Hunter selection framework
 - Community mobilization templates
 - Post-launch conversion playbook
 
-**[Complete Launch Bundle](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)** — All 4 playbooks
+**[Complete Global Launch Playbook Bundle](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)** — US$249, all 4 English playbooks
+
+中文读者：PH 发布 SOP 包含在 ¥599 全套出海资料包里，微信添加 **staywildgrow** 购买。
 
 ## 🎯 1-on-1 Launch Coaching
 
