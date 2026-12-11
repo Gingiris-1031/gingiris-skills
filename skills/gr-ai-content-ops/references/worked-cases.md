@@ -1,4 +1,4 @@
-# Worked planning cases: Ring2 and Analook
+# Worked planning cases: Ring2 and AnyRival
 
 Checked 2026-11-14 using public page text. These are planning examples, not proven growth outcomes, full product tests or customer testimonials. Website claims remain claims. No private analytics, customer data or private source documents are included. Refresh these observations before reuse; the two brands are examples, not required clients or defaults.
 
@@ -18,9 +18,9 @@ Short illustrative seed (not a complete LinkedIn draft), without unverified prod
 
 Production note (not post copy): append the actual reviewed guide URL and informative visual when ready. Measure qualified workflow inquiries and agreed pilot scope separately from visits. No conversion baseline was collected.
 
-## Analook: make research output useful and inspect the path to activation
+## AnyRival (formerly Analook): make research output useful and inspect the path to activation
 
-Sources: https://www.analook.com/ ; https://www.analook.com/blog/competitor-seo-analysis-guide.html ; https://www.analook.com/reports/linear.html . Homepage exposes URL input, sample-report and comparison links. These are observed entry points, not a successful report-generation test. The guide is available and already covers research-to-decision, so duplicating it is not the first recommendation.
+Sources: https://www.anyrival.com/ ; https://www.anyrival.com/blog/competitor-seo-analysis-guide.html ; https://www.anyrival.com/reports/linear.html . Homepage exposes URL input, sample-report and comparison links. These are observed entry points, not a successful report-generation test. The guide is available and already covers research-to-decision, so duplicating it is not the first recommendation.
 
 Evidence gate: the guide includes numerical performance/causal assertions and personal narratives whose underlying evidence was not established in this review. Homepage text includes both signup-free and sign-in messaging for free reports. Verify the intended flow before using a 'no signup' CTA. Do not carry unsupported efficiency or AI-citation claims into social. No current pricing, speed or accuracy promises are endorsed here.
 
@@ -34,11 +34,11 @@ Short illustrative seed (not a complete LinkedIn draft):
 
 > A keyword gap is a research lead, not a publishing queue. Before assigning an article, check whether the query matches your buyer, what the existing results answer, and what evidence you can add. Record the source and date beside the proposed next step. That makes the recommendation easier to review—and easier to change when the evidence changes.
 
-Production note: attach the reviewed worksheet and https://www.analook.com/blog/competitor-seo-analysis-guide.html only after the destination's claim review. Measure landing visits, analysis starts, successful outputs and useful follow-on actions separately. No analysis was submitted in this check.
+Production note: attach the reviewed worksheet and https://www.anyrival.com/blog/competitor-seo-analysis-guide.html only after the destination's claim review. Measure landing visits, analysis starts, successful outputs and useful follow-on actions separately. No analysis was submitted in this check.
 
 ## Decisions this pair should produce
 
-| Decision | Ring2 | Analook |
+| Decision | Ring2 | AnyRival |
 |---|---|---|
 | First bottleneck hypothesis | Understanding workflow and delivery responsibility | Turning available evidence into a decision and trying the tool |
 | First parent | Existing guide plus scenario illustration | Existing guide plus verified report/worksheet |
@@ -51,4 +51,4 @@ Neither hypothesis is a measured acquisition result. A proposed pilot could use 
 
 ## Follow-up clarification, 2026-11-14
 
-The owner confirms Analook content is authentic and useful. Earlier review gaps are not findings of falsity. Use the content as first-party material and assist with targeted verification. The Linear report’s June 23, 2026 figures (52,720 estimated monthly organic visits; 3,582 ranked keywords) match the public report and local HTML. This confirms publication consistency, not independently recomputed traffic. Retain the historical date and estimate definition when adapting.
+The owner confirms AnyRival content is authentic and useful. Earlier review gaps are not findings of falsity. Use the content as first-party material and assist with targeted verification. The Linear report’s June 23, 2026 figures (52,720 estimated monthly organic visits; 3,582 ranked keywords) match the public report and local HTML. This confirms publication consistency, not independently recomputed traffic. Retain the historical date and estimate definition when adapting.

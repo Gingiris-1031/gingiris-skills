@@ -26,4 +26,4 @@ A reviewed tutorial might become a short viewpoint, a card set and a demonstrati
 
 Keep campaign messaging consistent between social and the relevant landing page. Changing the website requires scope and authorization; do not update it merely because a content plan mentions alignment.
 
-For website-backed campaigns and LinkedIn adaptations, use [website-to-social](website-to-social.md); compare the [Ring2 and Analook planning cases](worked-cases.md).
+For website-backed campaigns and LinkedIn adaptations, use [website-to-social](website-to-social.md); compare the [Ring2 and AnyRival planning cases](worked-cases.md).

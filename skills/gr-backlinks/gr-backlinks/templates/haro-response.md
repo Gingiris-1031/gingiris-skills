@@ -28,7 +28,7 @@ our analytics, happy to share.
    Site: https://tools.gingiris.com
    X: @WeiYipei
 
-[Disclosure: I run gingiris.tools and analook.com.
+[Disclosure: I run gingiris.tools and anyrival.com.
  No expectation of a link in your article — providing this quote because the
  data is unique and the topic matches my domain.]
 ```
