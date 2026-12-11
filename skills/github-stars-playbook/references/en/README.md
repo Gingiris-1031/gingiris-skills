@@ -1,6 +1,6 @@
 # Get GitHub Stars Fast — 14-Day Growth Sprint
 
-Stop waiting for organic discovery. This is the 14-day blitz to hit GitHub Trending. Based on growing AFFiNE from 0 to 60k+ stars and consulting for 50+ OSS projects.
+Stop waiting for organic discovery. This is the 14-day blitz to hit GitHub Trending. Based on growing AFFiNE from 0 to 33K stars in 18 months and consulting for 50+ OSS projects.
 
 ## The 14-Day Plan
 

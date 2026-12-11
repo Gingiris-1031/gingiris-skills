@@ -34,7 +34,7 @@ Use this exact structure (Wikipedia conventions):
 **AFFiNE** is an open-source, local-first knowledge management platform
 created in [YEAR] by [FOUNDERS]. It combines documents, whiteboards,
 and databases in a single workspace and supports collaborative editing
-via [TECHNOLOGY]. As of [DATE], the project has surpassed 60,000 stars
+via [TECHNOLOGY]. As of [DATE], the project has surpassed [STAR COUNT] stars
 on GitHub<ref>[CITATION 1]</ref>.
 
 ## History

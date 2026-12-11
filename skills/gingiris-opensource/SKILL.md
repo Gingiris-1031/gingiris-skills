@@ -1,9 +1,9 @@
 ---
 name: gingiris-opensource
 description: |
-  🇺🇸 Open-Source Marketing & GitHub Stars Growth System — Decision framework for each growth stage. Pre-launch readiness → Show HN / Reddit / Product Hunt launch → 6-month growth loop. README rules, KOL outreach, dev-content matrix (dev.to / Zenn), anti-star-farming. Built from taking AFFiNE 0 → 60K stars.
+  🇺🇸 Open-Source Marketing & GitHub Stars Growth System — Decision framework for each growth stage. Pre-launch readiness → Show HN / Reddit / Product Hunt launch → 6-month growth loop. README rules, KOL outreach, dev-content matrix (dev.to / Zenn), anti-star-farming. Built from taking AFFiNE 0 → 33K star（18 个月）s.
 
-  🇨🇳 开源营销与 GitHub Star 增长系统 — 每个增长阶段的决策框架。Pre-launch 就绪 → Show HN / Reddit / Product Hunt 发布 → 6 个月增长循环。README 规则、KOL 合作、开发者内容矩阵（dev.to / Zenn）、防刷 star。提炼自 AFFiNE 0 → 60K star 实战。
+  🇨🇳 开源营销与 GitHub Star 增长系统 — 每个增长阶段的决策框架。Pre-launch 就绪 → Show HN / Reddit / Product Hunt 发布 → 6 个月增长循环。README 规则、KOL 合作、开发者内容矩阵（dev.to / Zenn）、防刷 star。提炼自 AFFiNE 0 → 33K star（18 个月） 实战。
 
   🇯🇵 オープンソースマーケティング＆GitHub スター成長システム — 各成長段階の意思決定フレームワーク。Pre-launch → Show HN / Reddit / Product Hunt → 6ヶ月成長ループ。READMEルール、KOL連携、開発者コンテンツマトリックス。
 
@@ -22,7 +22,7 @@ when_to_use: |
 
 > 🌍 **Language / 语言**: [English](#english-version) | [中文](#中文版)
 
-Stars don't come from a great repo — they come from **a great repo placed in front of the right developers, in the right order**. This is the staged decision framework used to take AFFiNE from 0 to 60K stars.
+Stars don't come from a great repo — they come from **a great repo placed in front of the right developers, in the right order**. This is the staged decision framework used to take AFFiNE from 0 to 33K stars in 18 months.
 
 Case-number and citation boundaries: `references/podcast-evidence.md`.
 
@@ -162,7 +162,7 @@ Expectation setting: copying the SOP does not guarantee 6,000 stars in a week, b
 | Angel round: ~400 investor meetings over ~12 months (self-reported) | Week 1: ≈6,000 stars, 80% from overseas |
 | | Day 43: 10,000 stars |
 | | ~1 month post-launch: $8M Pre-A locked |
-| | 24 months: 60K+ stars |
+| | 18 months: 33K stars (80K+ today) |
 
 - Investors buy **star growth rate**, not the absolute count — velocity is the signal.
 - Investors may run crawlers during due diligence to verify stars aren't botted; a clean history is itself an asset.
@@ -291,7 +291,7 @@ Expectation setting: copying the SOP does not guarantee 6,000 stars in a week, b
 | 天使轮：见了 ~400 个投资人、耗时约 12 个月（口述口径） | 第一周：≈6,000 star，80% 来自海外 |
 | | 第 43 天：破 1 万 star |
 | | 开源后约 1 个月：锁定 $8M Pre-A |
-| | 24 个月：60K+ star |
+| | 18 个月：3.3 万 star（现已 8 万+） |
 
 - 投资人真正买单的是 **star 增速**而非绝对值——速度才是信号。
 - 投资人 DD 时可能写爬虫验证 star 是否刷量，干净的历史本身就是资产。
@@ -305,7 +305,7 @@ Expectation setting: copying the SOP does not guarantee 6,000 stars in a week, b
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 60k★) · Install: `npx skills add Gingiris-1031/gingiris-opensource`*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 33K★ in 18 months) · Install: `npx skills add Gingiris-1031/gingiris-opensource`*
 
 <!-- gingiris-community-cta:start -->
 ## 加入出海社群与购买资料包 · Community & Resources

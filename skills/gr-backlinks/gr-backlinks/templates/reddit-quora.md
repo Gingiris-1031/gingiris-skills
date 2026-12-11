@@ -55,7 +55,7 @@
 - 3 questions/week answered
 - Each answer: 300-600 words
 - Structure: 1) Direct answer first sentence, 2) Data/example second, 3) Personal anecdote third, 4) Takeaway last
-- **Always include 1 specific number** (e.g. "60k stars", "30 PH wins", "9-21 day median")
+- **Always include 1 specific number** (e.g. "33K stars", "30 PH wins", "9-21 day median")
 - Link to blog **only when** blog has 10x more detail than answer
 
 ### Question discovery

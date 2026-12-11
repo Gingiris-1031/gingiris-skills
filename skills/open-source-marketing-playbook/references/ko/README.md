@@ -68,4 +68,4 @@ README는 당신의 홈페이지입니다. 대부분의 방문자는 10초 안�
 | 5k-10k | 호스팅 버전 / Pro 기능 |
 | 10k+ | 엔터프라이즈 티어 + 커스텀 배포 |
 
-Gingiris 제작 — AFFiNE를 0에서 60k+ 스타로 성장시킨 실적. [@WeiYipei on X](https://x.com/WeiYipei) 팔로우.
+Gingiris 제작 — AFFiNE를 18개월 만에 0에서 3.3만 스타로 성장시킨 실적. [@WeiYipei on X](https://x.com/WeiYipei) 팔로우.

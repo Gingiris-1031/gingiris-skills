@@ -1,13 +1,13 @@
 ---
 name: gr-readme
 description: |
-  🇺🇸 GitHub README Writing System — Craft a README that converts visitors to stars in <3 seconds. Proven structure from AFFiNE's 0→60K star journey: tagline engineering, first-screen law, section-by-section copywriting guide, Claude Code integration section, anti-patterns, and a pre-publish checklist. Use when you need to write or rewrite a specific README file.
+  🇺🇸 GitHub README Writing System — Craft a README that converts visitors to stars in <3 seconds. Proven structure from AFFiNE's 0 → 33K star（18 个月） journey: tagline engineering, first-screen law, section-by-section copywriting guide, Claude Code integration section, anti-patterns, and a pre-publish checklist. Use when you need to write or rewrite a specific README file.
 
-  🇨🇳 GitHub README 写作系统 — 打造 3 秒内把访客转化为 star 的 README。来自 AFFiNE 0→60K star 实战：tagline 工程、首屏法则、逐节文案指南、Claude Code 集成板块、反模式、发布前自检清单。需要写或改一个具体 README 文件时使用。
+  🇨🇳 GitHub README 写作系统 — 打造 3 秒内把访客转化为 star 的 README。来自 AFFiNE 0 → 33K star（18 个月） 实战：tagline 工程、首屏法则、逐节文案指南、Claude Code 集成板块、反模式、发布前自检清单。需要写或改一个具体 README 文件时使用。
 
-  🇯🇵 GitHub README 作成システム — 3秒以内にビジターをスターに変えるREADMEを作る。AFFiNE 0→60Kスター実績から: タグライン設計、ファーストスクリーン法則、セクション別ライティングガイド、Claude Codeインテグレーション、アンチパターン、公開前チェックリスト。
+  🇯🇵 GitHub README 作成システム — 3秒以内にビジターをスターに変えるREADMEを作る。AFFiNE 0→3.3万スター実績から: タグライン設計、ファーストスクリーン法則、セクション別ライティングガイド、Claude Codeインテグレーション、アンチパターン、公開前チェックリスト。
 
-  🇰🇷 GitHub README 작성 시스템 — 3초 안에 방문자를 스타로 전환하는 README 작성법. AFFiNE 0→60K 스타 실전: 태그라인 설계, 첫 화면 법칙, 섹션별 카피라이팅 가이드, Claude Code 통합 섹션, 안티패턴, 게시 전 체크리스트.
+  🇰🇷 GitHub README 작성 시스템 — 3초 안에 방문자를 스타로 전환하는 README 작성법. AFFiNE 0→3.3만 스타 실전: 태그라인 설계, 첫 화면 법칙, 섹션별 카피라이팅 가이드, Claude Code 통합 섹션, 안티패턴, 게시 전 체크리스트.
 
   Triggers: "write README" | "README template" | "GitHub README" | "project description" | "tagline" | "open source README" | "README structure" | "README review" | "fix README" | "rewrite README" | "README写作" | "写README" | "README模板" | "项目介绍" | "开源项目文案" | "改README" | "README检查" | "README 구조" | "README 작성" | "README 검토" | "READMEの書き方" | "READMEレビュー"
 
@@ -54,7 +54,7 @@ allowed-tools: Read Edit Write WebSearch
 
 # GitHub README Writing System
 
-> Built from taking AFFiNE from 0 to 60K stars. The README didn't just describe the product — it *was* the product for the first 30 days.
+> Built from taking AFFiNE from 0 to 33K stars. The README didn't just describe the product — it *was* the product for the first 30 days.
 >
 > — (AFFiNE case, Iris Wei @WeiYipei, ep01/ep03/ep06)
 
@@ -120,7 +120,7 @@ Every sentence in a README is an instruction to the reader's brain. Make it conc
 
 ## README 结构框架 / README Structure Framework
 
-Derived from analysis of insforge (agentic coding backend), dify (60K+ star LLM platform), and AFFiNE's 0→60K growth.
+Derived from analysis of insforge (agentic coding backend), dify (60K+ star LLM platform), and AFFiNE's 0→33K growth.
 
 ```
 [Logo + Project Name]
@@ -582,7 +582,7 @@ If `## Contributing` runs for 400 lines in the README, it's buried in prose and 
 
 Stars are distribution signals. GitHub Trending, search ranking, investor due diligence — all use star velocity as a legitimacy proxy.
 
-> AFFiNE hit 6K stars in week 1, 10K in month 1, 60K+ total. 28 consecutive GitHub Trending appearances, driven by two weeks of obsessive community engagement.
+> AFFiNE hit 6K stars in week 1, 10K in month 1, 33K when Iris left after 18 months (80K+ today). 28 consecutive GitHub Trending appearances, driven by two weeks of obsessive community engagement.
 > — (Iris Wei @WeiYipei, ep01/ep06)
 
 A README that converts well drives star velocity → drives trending → drives more stars. README is the entry point of this loop.
@@ -605,7 +605,7 @@ All sourced from Iris Wei (@WeiYipei) podcast episodes (ep01 / ep03 / ep06):
 |--------|-------|--------|
 | Stars, week 1 | 6,000 | ep01/ep03 |
 | Stars, month 1 | 10,000 | ep01 |
-| Stars, total | 60,000+ | ep01/ep03 |
+| Stars when Iris left (18 months) | 33,000 (80K+ today) | ep01/ep03 |
 | GitHub Trending appearances | 28 consecutive | ep06 |
 | Tagline strategy | "Open source Notion alternative" — targeted offline / data export / privacy pain | ep01 |
 | Product state at launch | "套壳" demo (wrapper demo, incomplete) | ep03/ep06 |
@@ -710,13 +710,13 @@ When someone sends you a README to review, run through this in order:
 - [Claude Code GitHub Discussions](https://github.com/anthropics/claude-code/discussions)
 
 ### 案例 README / Case Study READMEs
-- [AFFiNE](https://github.com/toeverything/AFFiNE) — 0→60K stars case study (primary reference)
+- [AFFiNE](https://github.com/toeverything/AFFiNE) — 0 → 33K star（18 个月）s case study (primary reference)
 - [Dify](https://github.com/langgenius/dify) — 60K+ star LLM platform, aggressive Quick Start placement
 - [InsForge](https://github.com/insforgehq/insforge) — agentic coding backend, clean tagline + mermaid architecture
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 60k★)*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 33K★ in 18 months)*
 *For overall OSS growth strategy → use `gr-oss-marketing` or `gingiris-opensource`*
 *For README writing specifically → this is the skill*
 

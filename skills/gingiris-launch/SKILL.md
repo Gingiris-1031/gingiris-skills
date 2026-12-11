@@ -311,7 +311,7 @@ A 48h student-union election — structurally the same game as a PH launch windo
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE (60k★), 30× Product Hunt #1 · Install: `npx skills add Gingiris-1031/gingiris-launch`*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0→33K★), 30× Product Hunt #1 · Install: `npx skills add Gingiris-1031/gingiris-launch`*
 
 <!-- gingiris-community-cta:start -->
 ## 加入出海社群与购买资料包 · Community & Resources

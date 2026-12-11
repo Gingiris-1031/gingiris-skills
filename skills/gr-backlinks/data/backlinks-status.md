@@ -30,7 +30,7 @@ SourceForge、Launch Llama、Viesearch、Entireweb、ExactSeek、Deep Blue Direc
 | Featured.com | ⏳ 未注册（2025-05 收购 HARO 品牌，量最大，可选） |
 | Source of Sources / Help a B2B Writer | ⏳ 未注册（免费补充） |
 
-Bio 在用："Iris Wei — former COO of AFFiNE (0→60k GitHub stars), advising AI startups on go-global growth & SEO/GEO."
+Bio 在用："Iris Wei — former COO of AFFiNE (0→33K GitHub stars in 18 months), advising AI startups on go-global growth & SEO/GEO."
 
 ## 诚实评估
 

@@ -14,7 +14,7 @@ Subject: Re: [exact query subject line — do not paraphrase]
 
 **Yipei Wei (Iris)**
 Founder, Gingiris — open-source growth advisory
-ex-cofounder & COO, AFFiNE (60K GitHub stars)
+ex-cofounder & COO, AFFiNE (0→33K GitHub stars during Iris's tenure; 80K+ today)
 https://gingiris.com
 iris.wei@gingiris.com
 

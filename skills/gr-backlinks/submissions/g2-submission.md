@@ -21,7 +21,7 @@
 - Self-hosting + cloud options
 - Open source (MPL-2.0 license)
 - Cross-platform (Web, macOS, Windows, Linux, iOS, Android)
-- 60,000+ GitHub stars
+- 0→33K GitHub stars in 18 months during Iris's tenure (80K+ today)
 - Built by the Toeverything team
 
 ### Pricing tier (verify current model)

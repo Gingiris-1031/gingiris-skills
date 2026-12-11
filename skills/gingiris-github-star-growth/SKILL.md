@@ -1,19 +1,19 @@
 ---
 name: gingiris-github-star-growth
 description: |
-  🇺🇸 GitHub Star Sustained Growth Playbook — Monthly 300+ star growth SOP. Content rhythm, community ops, event-driven growth, contributor & ambassador systems. Battle-tested: AFFiNE 0→60K+, Client Project A 0→10K stars.
+  🇺🇸 GitHub Star Sustained Growth Playbook — Monthly 300+ star growth SOP. Content rhythm, community ops, event-driven growth, contributor & ambassador systems. Battle-tested: AFFiNE 0→33K, Client Project A 0→10K stars.
   
-  🇨🇳 GitHub Star 持续增长实操手册 — 月增 300+ Star 的完整 SOP。内容节奏、社区运营、活动驱动增长、Contributor 与 Ambassador 体系。实战验证：AFFiNE 0→60K+、Client Project A 0→10K Star。
+  🇨🇳 GitHub Star 持续增长实操手册 — 月增 300+ Star 的完整 SOP。内容节奏、社区运营、活动驱动增长、Contributor 与 Ambassador 体系。实战验证：AFFiNE 0→33K、Client Project A 0→10K Star。
   
-  🇯🇵 GitHub Star 持続成長プレイブック — 月間300+ Star成長SOP。コンテンツリズム、コミュニティ運営、イベント駆動成長、Contributor＆Ambassadorシステム。実戦検証：AFFiNE 0→60K+、Client Project A 0→10K Star。
+  🇯🇵 GitHub Star 持続成長プレイブック — 月間300+ Star成長SOP。コンテンツリズム、コミュニティ運営、イベント駆動成長、Contributor＆Ambassadorシステム。実戦検証：AFFiNE 0→33K、Client Project A 0→10K Star。
   
-  🇰🇷 GitHub Star 지속 성장 플레이북 — 월 300+ 스타 성장 SOP. 콘텐츠 리듬, 커뮤니티 운영, 이벤트 기반 성장, Contributor & Ambassador 시스템. 실전 검증: AFFiNE 0→60K+, Client Project A 0→10K 스타.
+  🇰🇷 GitHub Star 지속 성장 플레이북 — 월 300+ 스타 성장 SOP. 콘텐츠 리듬, 커뮤니티 운영, 이벤트 기반 성장, Contributor & Ambassador 시스템. 실전 검증: AFFiNE 0→33K, Client Project A 0→10K 스타.
   
   Triggers: "GitHub star growth" | "sustained star growth" | "monthly star growth" | "star growth SOP" | "contributor system" | "ambassador program" | "open source community" | "community growth" | "developer community growth" | "star持续增长" | "Star增长" | "开源社区运营" | "贡献者体系"
 when_to_use: |
   Use this skill when you need to: sustain monthly GitHub star growth (300+/month), build
   contributor and ambassador systems, operate developer community content rhythm, or scale
-  an open-source project from 1K to 60K+ stars long-term.
+  an open-source project from 1K to 33K+ stars long-term.
   Trigger phrases: "GitHub star growth" | "monthly stars" | "contributor system" |
   "open source community" | "Star持续增长" | "开源社区运营" | "贡献者体系"
 metadata:
@@ -24,7 +24,7 @@ metadata:
 
 # GitHub Star 持续增长实操手册
 
-> ⚠️ **Scope Differentiation**: `gingiris-opensource` = Launch burst (0→1K in 72h). **This skill** = Sustained monthly growth (1K→10K→60K+).
+> ⚠️ **Scope Differentiation**: `gingiris-opensource` = Launch burst (0→1K in 72h). **This skill** = Sustained monthly growth (1K→10K→33K+).
 
 ---
 
@@ -211,7 +211,7 @@ AI 冒充真人互动。平台规则、KOL 报价、账号数据与转化率必�
 
 | 项目 | 成果 | 时间线 | 关键策略 |
 |:---|:---|:---|:---|
-| AFFiNE | 10K stars in 43 days, 60K+ total | 2023-2026 | Reddit(2000+ stars) + HN + KOL + Contributor体系 |
+| AFFiNE | 10K stars in 43 days, 33K when Iris left (80K+ today) | 2023-2026 | Reddit(2000+ stars) + HN + KOL + Contributor体系 |
 | Client Project A | 0→10K stars | 8 个月 | 月度300 SOP + HN Agency + YouTube |
 
 ### AFFiNE Star 时间轴（一手口径）
@@ -223,7 +223,7 @@ AI 冒充真人互动。平台规则、KOL 报价、账号数据与转化率必�
 | 第一周 | ≈6,000 star（80% 来自海外） |
 | 43 天 | 破 10,000 star |
 | 2022-08 至 2022-12 | ≈28 次登上 GitHub Trending（开源第 5 天登顶） |
-| 24 个月 | 60,000+ star |
+| 18 个月 | 33,000 star（现已 8 万+） |
 
 - **Reddit 实证**：r/selfhosted、PKM 等子版块带来几万流量，累计转化至少 2,000 star（≈10 帖火 3-4 帖，其余没火或被 remove）。
 - **可信度背书**：全程零 paid marketing、从未买星，多家投资人 DD 时写爬虫验证 star 来源，完全干净。

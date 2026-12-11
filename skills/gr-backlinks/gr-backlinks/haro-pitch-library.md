@@ -8,7 +8,7 @@
 | Topic | Use this credential opening | Specific data to cite |
 |---|---|---|
 | Product Hunt launches | "Across our 30 PH #1 wins (2020-2026)..." | hunter activity r=0.61 / 60% LinkedIn DM open / Wed 12:01 PST sweet spot |
-| GitHub stars / OSS growth | "Running AFFiNE from 0 to 60K GitHub stars..." | 43 days to 10k / Day 5 Trending +1,100 / 28 Trending appearances |
+| GitHub stars / OSS growth | "Growing AFFiNE from 0 to 33K GitHub stars in 18 months..." | 1K in 72h / 10K in 43 days / 28 Trending appearances in 2022 |
 | SEO for indie founders | "Auditing 58 indie SaaS blogs in Q2 2026..." | 0.035% baseline CTR / 43 titles needed shortening / Layout-level fixes 20 pages |
 | GEO / AI search | "Our 2026 GEO audit measured 71k sites..." | 0.29% AI traffic / 40% AIO click loss / 18% Perplexity grounds Quora |
 | Social listening tools | "Our 27-tool 2026 audit showed..." | 22% multilingual / $79 median / 35% 90-day churn |

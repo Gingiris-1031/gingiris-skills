@@ -1,4 +1,4 @@
-![Gingiris Skills — 把正在做的事，往前推一步。](docs/assets/gingiris-skills-zh.png)
+![Gingiris Skills — Make your next move. 把正在做的事，往前推一步。](docs/assets/gingiris-skills-hero.png)
 
 # Gingiris Skills
 
@@ -6,7 +6,9 @@
 
 给创始人与增长团队使用的开源 AI Agent 工作流。带上产品背景和原始素材，选择一个聚焦的技能，完成竞品简报、完整文稿、发布计划或可审阅的实验方案。
 
-[English](README.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
+
+[![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
 
 喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
@@ -65,24 +67,28 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 
 ## 按任务选择
 
-| 工作流 | 用来解决什么 |
-|---|---|
-| [增长任务路由](skills/gr/README.zh-CN.md) | 把模糊的增长问题收敛为一个任务，再调用对应专长 Skill。 |
-| [竞品研究与决策](skills/competitor-research-playbook/README.zh-CN.md) | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 |
-| [用户访谈与需求验收](skills/gr-user-interview/README.zh-CN.md) | 将访谈中的原始观察转为可验证需求、优先级与回访验收。 |
-| [AI 内容运营](skills/gr-ai-content-ops/README.zh-CN.md) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 |
-| [小红书创始人 IP 图文](skills/xiaohongshu-founder-ip/README.zh-CN.md) | 把亲历素材写成有用的小红书正文与卡片规格，按实际产能安排内容。 |
-| [文章转社媒草稿](skills/gr-social-distill/README.zh-CN.md) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 |
-| [SEO 与 AI 搜索策略](skills/gingiris-seo-geo/README.zh-CN.md) | 把买家的搜索问题映射到有用页面，制定可衡量的 SEO/GEO 改进计划。 |
-| [产品发布策略](skills/gingiris-launch/README.zh-CN.md) | 选择与买家匹配的发布路径，再安排准备、交付和激活跟进。 |
-| [开源增长策略](skills/gingiris-opensource/README.zh-CN.md) | 根据仓库就绪度、用户任务和团队产能，选择开源发布与使用增长策略。 |
-| [B2B 增长与首单诊断](skills/gr-b2b-growth/README.zh-CN.md) | 找出首单受阻的买家、定价、交付或激活问题，选择下一步验证。 |
-| [社区大使计划](skills/community-ambassador-playbook/README.zh-CN.md) | 区分志愿大使、付费创作者和代码贡献者，设计招募、支持、激励与治理。 |
-| [GitHub README 写作](skills/gr-readme/README.zh-CN.md) | 围绕明确用途、可执行的第一步和可核验结果，改写仓库介绍。 |
+| 工作流 | 用来解决什么 | 免费在线工具 |
+|---|---|---|
+| [增长任务路由](skills/gr/README.zh-CN.md) | 把模糊的增长问题收敛为一个任务，再调用对应专长 Skill。 | [增长诊断](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [竞品研究与决策](skills/competitor-research-playbook/README.zh-CN.md) | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 | [SWOT 模板](https://tools.gingiris.com/tools/swot-analysis-template/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [用户访谈与需求验收](skills/gr-user-interview/README.zh-CN.md) | 将访谈中的原始观察转为可验证需求、优先级与回访验收。 | [邀约邮件标题评分](https://tools.gingiris.com/tools/email-subject-line-tester/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [AI 内容运营](skills/gr-ai-content-ops/README.zh-CN.md) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 | – |
+| [小红书创始人 IP 图文](skills/xiaohongshu-founder-ip/README.zh-CN.md) | 把亲历素材写成有用的小红书正文与卡片规格，按实际产能安排内容。 | – |
+| [文章转社媒草稿](skills/gr-social-distill/README.zh-CN.md) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 | – |
+| [SEO 与 AI 搜索策略](skills/gingiris-seo-geo/README.zh-CN.md) | 把买家的搜索问题映射到有用页面，制定可衡量的 SEO/GEO 改进计划。 | [CTR 计算器](https://tools.gingiris.com/tools/ctr-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [KOL 达人合作](skills/gingiris-kol-outreach/README.zh-CN.md) | 按播放中位数筛达人、核价、写 brief，每条内容用 UTM 追踪。 | [CPM 计算器](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [出海策略](skills/gingiris-go-global/README.zh-CN.md) | 按阶段完成市场判断、竞品研究、定位和前 100 个用户。 | [TAM/SAM/SOM 计算器](https://tools.gingiris.com/tools/tam-sam-som-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [产品发布策略](skills/gingiris-launch/README.zh-CN.md) | 选择与买家匹配的发布路径，再安排准备、交付和激活跟进。 | [PH Maker 评论生成器](https://tools.gingiris.com/tools/ph-comment-generator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [开源增长策略](skills/gingiris-opensource/README.zh-CN.md) | 根据仓库就绪度、用户任务和团队产能，选择开源发布与使用增长策略。 | [GitHub Star 追踪](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [B2B 增长与首单诊断](skills/gr-b2b-growth/README.zh-CN.md) | 找出首单受阻的买家、定价、交付或激活问题，选择下一步验证。 | [SaaS 指标计算器](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [社区大使计划](skills/community-ambassador-playbook/README.zh-CN.md) | 区分志愿大使、付费创作者和代码贡献者，设计招募、支持、激励与治理。 | – |
+| [GitHub README 写作](skills/gr-readme/README.zh-CN.md) | 围绕明确用途、可执行的第一步和可核验结果，改写仓库介绍。 | [README 生成器](https://tools.gingiris.com/tools/github-readme-generator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
 
 [查看全部 66 个包，按任务分组 →](docs/CATALOG.zh-CN.md)
 
 其中包含兼容名称和专门版本，包的数量不代表独立方法的数量。
+
+在线工具不用注册，用的是和技能相同的方法。想要完整的清单、时间线和案例数据，可以看 [Gingiris 增长资料包](https://gingiris.com/zh/learning#bundle)（24 份文档）；英文读者可以看 [Gingiris playbooks](https://tools.gingiris.com/playbooks/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh)。
 
 ## 为什么把方法做成工作流？
 
@@ -140,12 +146,15 @@ CLI 安装的是选定技能包。根目录模板和完整文档需要另行克�
 | [项目简报](templates/growth-project-brief.zh-CN.md) | 整理真实任务需要的背景 |
 | [技能源码](skills/) | 查看流程、参考材料和辅助工具 |
 | [Hugging Face 镜像](https://huggingface.co/datasets/Gingiris/gingiris-skills) | 浏览同步包 |
+| [skills.sh 页面](https://skills.sh/gingiris-1031/gingiris-skills) | 查看安装量，从目录直接安装 |
+| [Agent Skills 官方文档（Anthropic）](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) | 了解宿主如何发现和加载 `SKILL.md` |
+| [免费增长工具](https://tools.gingiris.com/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) | 不用助手也能用同一套方法的计算器和生成器 |
 
 欢迎提交 [Issue](https://github.com/Gingiris-1031/gingiris-skills/issues)，写明技能名、任务、实际输出和需要改进的部分。更清楚的示例、翻译和小修正都很有价值；分享前移除私人客户信息。
 
 ## 支持与交流
 
-由 **Iris Wei / Gingiris** 维护。可浏览[增长工具与咨询](https://tools.gingiris.com/)，或联系微信 **staywildgrow** 了解社群和独立付费资料包。它们是可选服务，不影响开源技能使用。
+由 **Iris Wei / Gingiris** 维护。可浏览[增长工具](https://tools.gingiris.com/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh)和[咨询服务](https://gingiris.com/zh)，或联系微信 **staywildgrow** 了解社群和独立付费资料包。它们是可选服务，不影响开源技能使用。
 
 如果某个工作流对你有帮助，可以 Star 仓库，或把对应示例分享给需要的人。
 

@@ -1,15 +1,15 @@
 # GitHub Star 持续增长完整 SOP
 
 > 版本：1.0 | 作者：Iris (生姜iris)
-> 数据来源：AFFiNE (60K+ stars) 实战 + Client Project A (10K stars) 8个月辅导
-> 适用阶段：Launch 之后的持续增长期（1K→10K→60K+）
+> 数据来源：AFFiNE (0→33K stars) 实战 + Client Project A (10K stars) 8个月辅导
+> 适用阶段：Launch 之后的持续增长期（1K→10K→33K+）
 
 ---
 
 ## 一、核心理念
 
 **Star 不是虚荣指标**——它是开源项目的社会证明，直接影响：
-- 开发者试用意愿（"60K stars 的项目不会差"）
+- 开发者试用意愿（"3 万 star 的项目不会差"）
 - B2B 客户信任度（Enterprise 采购看社区活跃度）
 - 人才吸引力（开发者想为知名项目贡献）
 - 融资估值（投资人用 Star 作为 proxy metric）
@@ -208,7 +208,7 @@
 **标题公式**：
 ```
 Show HN: [Tool Name] – [具体数据 or 技术亮点]
-例：Show HN: AFFiNE – Open-source Notion alternative with 60K stars
+例：Show HN: AFFiNE – Open-source Notion alternative with 33K stars
 ```
 
 **最佳时间**：周二-周四，UTC 13:00-15:00
@@ -418,4 +418,4 @@ Ambassador ≠ Contributor。Ambassador 是**非代码贡献者**，通过内容
 
 ---
 
-*本文档基于 AFFiNE (60K+ stars) 和 Client Project A (10K stars) 的实战经验编写。数据均为真实执行数据，非推测。*
+*本文档基于 AFFiNE (0→33K stars) 和 Client Project A (10K stars) 的实战经验编写。数据均为真实执行数据，非推测。*

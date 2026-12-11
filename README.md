@@ -1,4 +1,4 @@
-![Gingiris Skills — Make your next move.](docs/assets/gingiris-skills-en.png)
+![Gingiris Skills — Make your next move. 把正在做的事，往前推一步。](docs/assets/gingiris-skills-hero.png)
 
 # Gingiris Skills
 
@@ -6,9 +6,9 @@
 
 An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.
 
-[中文](README.zh-CN.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
 
-[![MIT license](https://img.shields.io/badge/license-MIT-4e7550)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
+[![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
 
 If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
@@ -70,24 +70,28 @@ For another task, replace the skill name. If the task itself is unclear, install
 
 ## Choose a workflow
 
-| Workflow | What it helps you do |
-|---|---|
-| [Growth Workflow Router](skills/gr/README.md) | Choose one specialist for a concrete growth problem instead of loading an entire playbook collection. |
-| [Competitor Research Playbook](skills/competitor-research-playbook/README.md) | Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment. |
-| [User Interview Execution](skills/gr-user-interview/README.md) | Turn interview observations into testable requirements, priorities and a follow-up check. |
-| [AI Content Operations](skills/gr-ai-content-ops/README.md) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. |
-| [Xiaohongshu Founder Content](skills/xiaohongshu-founder-ip/README.md) | Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan. |
-| [Content Repurposing](skills/gr-social-distill/README.md) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. |
-| [SEO & AI Search Strategy](skills/gingiris-seo-geo/README.md) | Map buyer questions to useful pages and a measurable SEO/GEO improvement plan. |
-| [Product Launch Strategy](skills/gingiris-launch/README.md) | Choose a launch path that fits the buyer, then organize preparation, delivery and activation follow-up. |
-| [Open-Source Growth Strategy](skills/gingiris-opensource/README.md) | Choose a launch and adoption strategy from repository readiness, user tasks and team capacity. |
-| [B2B Growth and First-Sale Diagnosis](skills/gr-b2b-growth/README.md) | Diagnose buyer, pricing, delivery and activation constraints before choosing a product-led or sales-led motion. |
-| [Community Ambassador Programs](skills/community-ambassador-playbook/README.md) | Design a contributor program with distinct volunteer, paid-creator and code-contributor roles. |
-| [GitHub README Writing](skills/gr-readme/README.md) | Rewrite a repository introduction around a clear use case, a runnable first step and a verifiable expected result. |
+| Workflow | What it helps you do | Try it free in the browser |
+|---|---|---|
+| [Growth Workflow Router](skills/gr/README.md) | Choose one specialist for a concrete growth problem instead of loading an entire playbook collection. | [Growth Diagnostic](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [Competitor Research Playbook](skills/competitor-research-playbook/README.md) | Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment. | [SWOT template](https://tools.gingiris.com/tools/swot-analysis-template/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [User Interview Execution](skills/gr-user-interview/README.md) | Turn interview observations into testable requirements, priorities and a follow-up check. | [Outreach subject tester](https://tools.gingiris.com/tools/email-subject-line-tester/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [AI Content Operations](skills/gr-ai-content-ops/README.md) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. | – |
+| [Xiaohongshu Founder Content](skills/xiaohongshu-founder-ip/README.md) | Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan. | – |
+| [Content Repurposing](skills/gr-social-distill/README.md) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. | – |
+| [SEO & AI Search Strategy](skills/gingiris-seo-geo/README.md) | Map buyer questions to useful pages and a measurable SEO/GEO improvement plan. | [CTR calculator](https://tools.gingiris.com/tools/ctr-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [KOL Outreach](skills/gingiris-kol-outreach/README.md) | Shortlist creators by median views, price each post, write the brief and track every post with UTMs. | [CPM calculator](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [Go-Global Strategy](skills/gingiris-go-global/README.md) | Run market sizing, competitor research, positioning and the first 100 users phase by phase. | [TAM/SAM/SOM calculator](https://tools.gingiris.com/tools/tam-sam-som-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [Product Launch Strategy](skills/gingiris-launch/README.md) | Choose a launch path that fits the buyer, then organize preparation, delivery and activation follow-up. | [PH maker comment generator](https://tools.gingiris.com/tools/ph-comment-generator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [Open-Source Growth Strategy](skills/gingiris-opensource/README.md) | Choose a launch and adoption strategy from repository readiness, user tasks and team capacity. | [GitHub star tracker](https://tools.gingiris.com/tools/github-star-tracker/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [B2B Growth and First-Sale Diagnosis](skills/gr-b2b-growth/README.md) | Diagnose buyer, pricing, delivery and activation constraints before choosing a product-led or sales-led motion. | [SaaS metrics calculator](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [Community Ambassador Programs](skills/community-ambassador-playbook/README.md) | Design a contributor program with distinct volunteer, paid-creator and code-contributor roles. | – |
+| [GitHub README Writing](skills/gr-readme/README.md) | Rewrite a repository introduction around a clear use case, a runnable first step and a verifiable expected result. | [README generator](https://tools.gingiris.com/tools/github-readme-generator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
 
 [Full catalog: 66 packages grouped by task →](docs/CATALOG.md)
 
 The catalog includes compatibility names and specialized variants. Package count is not a count of independent methods.
+
+The browser tools run without sign-up and use the same methods as the skills. For the long-form versions (checklists, timelines and case data), see the [Gingiris playbooks](https://tools.gingiris.com/playbooks/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills); Chinese readers can get the [24-document growth resource pack](https://gingiris.com/zh/learning#bundle).
 
 ## Why use a workflow instead of starting from scratch?
 
@@ -153,12 +157,15 @@ If discovery fails, check your target agent and install scope, then start a fres
 | [Project brief](templates/growth-project-brief.md) | Assemble the context needed for a real assignment |
 | [Skill source](skills/) | Inspect instructions, references and available helpers |
 | [Hugging Face mirror](https://huggingface.co/datasets/Gingiris/gingiris-skills) | Browse the mirrored packages |
+| [skills.sh listing](https://skills.sh/gingiris-1031/gingiris-skills) | See install counts and install a package from the directory |
+| [Agent Skills documentation (Anthropic)](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) | Learn how hosts discover and load `SKILL.md` packages |
+| [Free growth tools](https://tools.gingiris.com/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) | Calculators and generators that apply the same methods without an agent |
 
 Open an [issue](https://github.com/Gingiris-1031/gingiris-skills/issues) with the skill, your brief, the observed output and the part that needs improvement. Small corrections, better examples and clearer translations are useful contributions. Remove private client material before sharing.
 
 ## Support
 
-Maintained by **Iris Wei / Gingiris**. Explore [growth tools and consulting](https://tools.gingiris.com/), or contact **staywildgrow** on WeChat for the community and separate paid resource pack. These services are optional; the skills are open source.
+Maintained by **Iris Wei / Gingiris**. Explore [growth tools](https://tools.gingiris.com/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) and [consulting](https://gingiris.com/en), or contact **staywildgrow** on WeChat for the community and separate paid resource pack. These services are optional; the skills are open source.
 
 If a workflow is useful, star the repository or share the relevant example so another team can find it.
 

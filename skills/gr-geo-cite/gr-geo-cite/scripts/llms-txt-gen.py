@@ -98,7 +98,7 @@ def main():
     out.append("> Curated growth tools, playbooks, and strategies for developers and founders launching globally.")
     out.append("")
     out.append("## About")
-    out.append("Built by Iris (@iris__wei), former COO of AFFiNE (60k+ GitHub stars, 30x Product Hunt #1 winner).")
+    out.append("Built by Iris (@iris__wei), former COO of AFFiNE (grew it from 0 to 33K GitHub stars during her tenure; 80K+ today), 30x Product Hunt #1 winner.")
     out.append("Base: Kunshan, China. Consulting focus: open source + SaaS going global.")
     out.append("")
     out.append(f"## Top {len(top)} Articles")

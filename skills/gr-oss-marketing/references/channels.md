@@ -1,6 +1,6 @@
 # 开源分发渠道矩阵 · 速查手册
 
-> 提炼自 AFFiNE 0 → 60K star 与 Client Project A 0 → 10K star（8 个月）实战。
+> 提炼自 AFFiNE 0 → 33K star（18 个月）与 Client Project A 0 → 10K star（8 个月）实战。
 > 分两段用：Launch 爆发期（T-0 → T+14）与持续增长期（T+14 → T+180，月增 300+ star 节奏）。
 
 ## Launch 期渠道（T-0 → T+14）
