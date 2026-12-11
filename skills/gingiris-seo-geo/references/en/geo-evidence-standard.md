@@ -1,7 +1,7 @@
 # GEO Evidence-Layer Standard (Evidence First, 2026-06)
 
 > One line: **Make the content worth citing, then make its evidence readable and verifiable.** Tables, FAQs, and schema do not automatically produce AI citations.
-> Sources: peer-reviewed research (Aggarwal et al., KDD 2024) + Yao GEO weight method (MIT, attributed) + AFFiNE/analook practice.
+> Sources: peer-reviewed research (Aggarwal et al., KDD 2024) + Yao GEO weight method (MIT, attributed) + AFFiNE/AnyRival (formerly Analook) practice.
 
 ## 1. Internal Editorial Rubric (not AI algorithm weights)
 
@@ -27,7 +27,7 @@
 ## 2. Evidence Discipline (never fabricate, always source)
 
 Label every enhancement by provenance:
-- `[original-supported]` — from the original or our own verifiable data (AFFiNE 0→33K stars, analook 32K impressions)
+- `[original-supported]` — from the original or our own verifiable data (AFFiNE 0→33K stars, AnyRival (formerly Analook) 32K impressions)
 - `[externally-verified]` — cite a primary source, **verify before writing** (papers/official reports/authorities)
 - `[needs-source]` — if you can't verify it, **flag it; never invent**
 

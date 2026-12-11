@@ -44,7 +44,7 @@ The planning workflow now asks a short adaptive intake for product and competito
 
 ## Version 1.2.0
 
-Adds website-to-social planning, existing-content claim audits, informative visual briefs, independent asset readiness and activation measurement. Includes dated public-source Ring2 and Analook planning examples, not performance case studies. 新增官网到社媒的内容流程，以 Ring2 和 Analook 展示不同的素材、证据和转化路径；案例不是增长成效背书。
+Adds website-to-social planning, existing-content claim audits, informative visual briefs, independent asset readiness and activation measurement. Includes dated public-source Ring2 and AnyRival planning examples, not performance case studies. 新增官网到社媒的内容流程，以 Ring2 和 AnyRival 展示不同的素材、证据和转化路径；案例不是增长成效背书。
 
 ### 1.2.1
 Complete LinkedIn case/analysis drafts with substantive reasoning; cooperative claim-level verification of user-confirmed material. 完整长稿与逐项辅助验证，避免把核验缺口误写成内容不实。

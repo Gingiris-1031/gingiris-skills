@@ -55,6 +55,6 @@ A brief can be complete as a provisional research artifact while demand verifica
 |---|---|---|---|---|
 | Ring2 | virtual receptionist services; human vs AI receptionist | Help service operators choose responsibilities using a human/AI/hybrid workflow comparison | Inspect/update the existing reception article rather than create a near duplicate | Discuss one call workflow |
 | Ring2 | AI call transfer; AI to human handoff | Explain what a completed handoff requires using an exception-path diagram | Inspect existing phone answering/transfer pages and split intent only if justified | Review system requirements |
-| Analook | competitor SEO analysis; competitive intelligence for SEO | Help growth teams move from observed rival signals to a publishing decision using a worked evidence-to-action table | Update the existing competitor SEO guide | Read the relevant report then analyze a URL |
+| AnyRival | competitor SEO analysis; competitive intelligence for SEO | Help growth teams move from observed rival signals to a publishing decision using a worked evidence-to-action table | Update the existing competitor SEO guide | Read the relevant report then analyze a URL |
 
 These phrases are editorial candidates. No search volume, difficulty, current ranking or AI citation has been established by this table.
