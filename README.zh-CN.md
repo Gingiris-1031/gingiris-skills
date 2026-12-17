@@ -6,14 +6,45 @@
 
 给创始人与增长团队使用的开源 AI Agent 工作流。带上产品背景和原始素材，选择一个聚焦的技能，完成竞品简报、完整文稿、发布计划或可审阅的实验方案。
 
-[English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/)
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [交付示例](#先看交付结果) · [快速开始](#快速开始) · [完整目录](docs/CATALOG.zh-CN.md) · [网站](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
 
 喜欢这份技能？欢迎在 [GitHub 点个 Star](https://github.com/Gingiris-1031/gingiris-skills)，也可以把使用反馈提到 Issues，帮助我们继续改进。
 
-[浏览全部技能](https://tools.gingiris.com/skills/) · [Gingiris 官网](https://gingiris.com)
+[浏览全部技能](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) · [Gingiris 官网](https://gingiris.com)
+
+## 快速开始
+
+需要 Node.js/npm 和支持 Skills 的助手。先安装与你当前任务相关的工作流，安装时选择实际使用的 Agent。
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
+```
+
+然后给助手一个具体任务：
+
+```text
+请使用 gr-ai-content-ops，先读产品简报、演示记录和支持问题。
+买家正在评估 AI 接待试点，经常问回拨由谁负责。
+本周有六小时做内容，请写一篇有用的博客草稿和一篇 LinkedIn 改写，
+说明页面意图、仍待核验的产品说法，以及发布前需要准备的配图。
+```
+
+其他任务替换技能名即可。还不清楚卡点时，先安装 `gr` 描述现状。素材散落各处时，可以使用[项目简报模板](templates/growth-project-brief.zh-CN.md)。
+
+## 按任务选择技能
+
+| 任务 | 技能 | 安装 |
+|---|---|---|
+| 把模糊的增长问题收敛为一个任务，再调用对应专长 Skill。 | `gr` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr` |
+| 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 | `gr-ai-content-ops` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops` |
+| 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 | `competitor-research-playbook` | `npx -y skills add Gingiris-1031/gingiris-skills --skill competitor-research-playbook` |
+| 把一次亲历的判断，写成读者愿意看、也能用的小红书图文。 | `xiaohongshu-founder-ip` | `npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip` |
+| 把访谈观察转成可复测的需求交接。 | `gr-user-interview` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-user-interview` |
+| 让读者看见首次成功结果，再决定安装。 | `gr-readme` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-readme` |
+| 根据仓库就绪度、用户任务和团队产能，选择开源发布与使用增长策略。 | `gingiris-opensource` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource` |
 
 
 ## 先看交付结果
@@ -45,25 +76,6 @@
 **交付：** 区分事实与推断的证据表，再给出一个可运行指南实验、验证条件和后续决定。
 
 [查看证据到行动的完整过程](skills/competitor-research-playbook/examples/worked-example.zh-CN.md) · [使用说明](skills/competitor-research-playbook/README.zh-CN.md)
-
-## 快速开始
-
-需要 Node.js/npm 和支持 Skills 的助手。先安装与你当前任务相关的工作流，安装时选择实际使用的 Agent。
-
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
-```
-
-然后给助手一个具体任务：
-
-```text
-请使用 gr-ai-content-ops，先读产品简报、演示记录和支持问题。
-买家正在评估 AI 接待试点，经常问回拨由谁负责。
-本周有六小时做内容，请写一篇有用的博客草稿和一篇 LinkedIn 改写，
-说明页面意图、仍待核验的产品说法，以及发布前需要准备的配图。
-```
-
-其他任务替换技能名即可。还不清楚卡点时，先安装 `gr` 描述现状。素材散落各处时，可以使用[项目简报模板](templates/growth-project-brief.zh-CN.md)。
 
 ## 按任务选择
 

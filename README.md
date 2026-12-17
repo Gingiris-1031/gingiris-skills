@@ -6,14 +6,46 @@
 
 An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.
 
-**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills)
 
 [![MIT license](https://img.shields.io/badge/license-MIT-C0D696?labelColor=000000)](LICENSE) [![Hugging Face mirror](https://img.shields.io/badge/Hugging%20Face-mirror-B0D5DF?labelColor=000000)](https://huggingface.co/datasets/Gingiris/gingiris-skills) [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=flat)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 
 
 If this skill helps you, [give Gingiris Skills a star on GitHub](https://github.com/Gingiris-1031/gingiris-skills). Feedback and real use cases are welcome in Issues.
 
-[Explore all skills](https://tools.gingiris.com/skills/) · [Gingiris](https://gingiris.com)
+[Explore all skills](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) · [Gingiris](https://gingiris.com)
+
+## Quick start
+
+Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your actual agent in the installer.
+
+```bash
+npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
+```
+
+Give it a specific brief:
+
+```text
+Use gr-ai-content-ops. Read our product brief, demo notes and support questions.
+Our buyer is evaluating an AI reception pilot and asks who owns a callback.
+We have six content hours this week. Write one useful blog draft and a native
+LinkedIn version. Show the page intent, product claims needing verification,
+and the visual we would need before publication.
+```
+
+For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).
+
+## Which skill for which task
+
+| Task | Skill | Install |
+|---|---|---|
+| Choose one specialist for a concrete growth problem instead of loading an entire playbook collection. | `gr` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr` |
+| Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. | `gr-ai-content-ops` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops` |
+| Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment. | `competitor-research-playbook` | `npx -y skills add Gingiris-1031/gingiris-skills --skill competitor-research-playbook` |
+| Turn a founder's real decisions into useful Xiaohongshu posts. | `xiaohongshu-founder-ip` | `npx -y skills add Gingiris-1031/gingiris-skills --skill xiaohongshu-founder-ip` |
+| Turn interview observations into testable requirements. | `gr-user-interview` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-user-interview` |
+| Show the first successful outcome before asking readers to install. | `gr-readme` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gr-readme` |
+| Choose a launch and adoption strategy from repository readiness, user tasks and team capacity. | `gingiris-opensource` | `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource` |
 
 
 ## See the work
@@ -47,26 +79,6 @@ The examples below use fictional briefs so you can inspect the output without ex
 **Output:** An evidence table that separates dated observations from unsupported conclusions, followed by a runnable-guide experiment with a defined success signal.
 
 [Inspect the evidence-to-action example](skills/competitor-research-playbook/examples/worked-example.md) · [Install the workflow](skills/competitor-research-playbook/README.md)
-
-## Quick start
-
-Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your actual agent in the installer.
-
-```bash
-npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
-```
-
-Give it a specific brief:
-
-```text
-Use gr-ai-content-ops. Read our product brief, demo notes and support questions.
-Our buyer is evaluating an AI reception pilot and asks who owns a callback.
-We have six content hours this week. Write one useful blog draft and a native
-LinkedIn version. Show the page intent, product claims needing verification,
-and the visual we would need before publication.
-```
-
-For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).
 
 ## Choose a workflow
 

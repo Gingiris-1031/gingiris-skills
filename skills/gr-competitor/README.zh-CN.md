@@ -2,15 +2,19 @@
 
 # 竞品分析执行入口
 
-[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor)
+[English](README.md) · [技能目录](https://tools.gingiris.com/skills/zh/) · [Hugging Face](https://huggingface.co/datasets/Gingiris/gr-competitor) · [AnyRival](https://www.anyrival.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=gr-competitor)
 
-**把竞品客户线索变成可验证的买方假设。** 输入：我方任务、付款方假设、竞品来源与日期、时间预算。 交付：下方完整案例中的成稿、表格或行动卡，并附判断依据和验收方式。
+**在 Claude Code、Cursor 等支持 Skills 的 AI 助手里做竞品分析：把竞品客户线索变成可验证的买方假设。** 输入：我方任务、付款方假设、竞品来源与日期、时间预算。 交付：下方完整案例中的成稿、表格或行动卡，并附判断依据和验收方式。
 
 ## 适用场景
 
 当你需要“把竞品客户线索变成可验证的买方假设”时使用。它交付具体任务成果，所需账号、数据与工具仍由运行环境提供。先看案例中的输入是否与你相近；不要把示例数字当行业基准。
 
 
+
+## 需要实时流量和 SEO 数据？
+
+这个技能基于你提供的资料工作。如果想在同一个 AI 助手里拿到竞品的实时流量、SEO 和定价数据，可以接入 [AnyRival MCP 服务](https://www.anyrival.com/zh/docs/mcp.html)（同一团队开发）。其中 `check_website_traffic` 工具对已登录账号免费，每天最多 20 次。
 
 ## 输入与调用
 
