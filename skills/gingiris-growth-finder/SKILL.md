@@ -1,6 +1,6 @@
 ---
 name: gingiris-growth-finder
-description: 'Diagnose a product''s growth model, stage, and current constraint, then route the request to the narrowest
+description: 'Plan the first PMF validation spend by payer, budget and hours. Diagnose a product''s growth model, stage, and current constraint, then route the request to the narrowest
   Gingiris specialist and execute it when installed. Use for broad or uncertain growth questions involving go-to-market,
   Product Hunt, GitHub stars, open-source marketing, B2B SaaS, PLG, ASO, SEO/GEO, AI citations, KOL outreach, UGC,
   international expansion, user interviews, competitor research, or community programs. Trigger when users ask “how
@@ -14,6 +14,14 @@ metadata:
 ---
 
 # Gingiris Growth Finder
+
+## 0–1 PMF 预算决策 / First experiment
+
+用户要验证预算或第一笔投入时，在常规路由前直接完成本节，勿转回入口。按实际审批链选 proc（个人自付）、smb（团队负责人拍板）、enterprise（多方审批），未知用 unknown。使用扣除固定开支后的美元现金与团队总小时。币种未确认或预算未知省略 --usd，工时未知省略 --hours，不把未知记成实际零。负数或非有限值先纠正。
+
+在本技能目录运行 `python3 scripts/pmf.py smb --usd 10000 --hours 80`，替换为本次输入。不能执行时按 [预算卡源码](scripts/pmf.py) 手算，取不超过余额的最近档，余款保留。零工时暂停，工时未知或不足只做零现金范围核对。示例按已有软件和远程试验设计，硬件量产、正式合规等需另估。金额是上限，已有资源可用先花零。数字为实验假设，不是行业均值。
+
+用用户语言只交当前一步。写本周最大未知、唯一负责人、对象筛选和一句邀约、现场任务、现金上限、分母与过关条件、复查日及失败后的纠偏。到期前标待观察，过关只申请复验。没有授权不联系、不扣款。若已有实绩，先算同批实收减退款、履约、支持人工与获客支出。负值暂停扩量，缺成本不判回本，零付款不算付费获客成本。试用额度、口头意向、签约和到账分列。
 
 **The meta-skill that picks the right Gingiris playbook for your growth problem.**
 

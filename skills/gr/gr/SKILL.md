@@ -1,8 +1,8 @@
 ---
 name: gr
 description: >
-  Route product-growth requests to one Gingiris specialist skill. Use when broad
-  or explicit requests about launch, Product Hunt, GitHub/open-source growth,
+  Route product-growth requests to one Gingiris specialist skill. Use for broad
+  or explicit requests about PMF budgets, launch, Product Hunt, GitHub/open-source growth,
   SEO/GEO, B2B/PLG, ASO, interviews, competitors, KOL, UGC, community, content,
   backlinks, or README conversion, including 出海增长、产品发布、找增长渠道、竞品分析、
   用户访谈、社区运营. Ask short multiple-choice questions only when the route is
@@ -10,6 +10,10 @@ description: >
 ---
 
 # Gingiris Growth Router
+
+## PMF spending decisions
+
+For “how much should I spend to validate this?” route to `gingiris-growth-finder` for the first experiment. Interview design alone stays with `gr-user-interview`. Preserve payer, approval or veto, task_cycle, available_cash (net of commitments, with currency), hours and evidence. Reuse known context. Ask at most three questions that change the decision: who paid and who can block it, when the task repeats, and what cash and time remain. Unknown payer means clarify with no spending. Never infer purchasing authority from the domain. Do not send messages or spend money.
 
 Turn a growth request into one useful next outcome. Classify, dispatch, execute,
 and hand off. Do not replace specialist workflows with generic advice.

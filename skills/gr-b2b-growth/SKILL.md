@@ -8,25 +8,15 @@ metadata:
   author: Iris / Gingiris
   version: "0.2.0"
   source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gr-b2b-growth
-tags:
-  - b2b-growth
-  - plg
-  - slg
-  - saas
-  - product-led-growth
-  - sales-led-growth
-  - b2b-saas
-  - revenue-growth
-  - arr
-  - go-to-market
-  - startup-growth
-  - claude-code
-  - ai-agent-skill
-  - agent-skill
-  - latest
+  tags: b2b-growth, plg, slg, saas, product-led-growth, sales-led-growth, b2b-saas, revenue-growth, arr, go-to-market, startup-growth, claude-code, ai-agent-skill, agent-skill, latest
 ---
 
 # gr-b2b-growth — B2B SaaS 增长
+
+## 先核实首单由谁批准
+
+小团队先让员工用另一份获准样本独立完成第二轮，记录返工与支持工时。请老板确认“达到什么标准、哪天、由谁批准哪笔支出？”同一公司多人试用只计一家。只有代做才能完成时按服务重算毛利。
+企业分别记录业务发起、技术否决、书面数据授权、采购入库、合同、签收和到账，不假定顺序。无书面数据授权只用合成演示。试点书写清基线、测试集、质量和权限、验收人、费用币种、变更范围、删除与回款日。无负责人或决策日就冻结新增定制。竞品能力不得写成我方已有权益。
 
 ## 什么时候用
 
