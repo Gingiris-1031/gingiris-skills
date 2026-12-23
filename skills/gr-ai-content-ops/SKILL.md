@@ -14,6 +14,17 @@ metadata:
 
 # AI Content Operations / AI 内容运营
 
+## 从真实问题写到下一步 / Decision check
+
+Turn one reader problem into a complete draft and a channel-specific conversion test. Respond in the user’s language. Treat illustrative numbers as hypotheses.
+
+没有选题时，从获准使用的搜索问句、流失反馈和售前异议各找一条。按读者本周要完成的任务、错误代价、现有证明材料筛一条。缺材料就提出最小补证任务，不造访谈原话、客户背书或转化数。询问渠道效果时，比较同平台、同受众、同格式、同发布年龄，不能把单次低曝光断定为限流。
+
+若用户要发布稿，给出能独立阅读的标题、具体困境、操作步骤、一个可复做示例、限制和单一 CTA。搜索页先给可引用答案与出处，职业社交帖先写决策冲突和亲手做过的步骤，社区先解决原问题并核对推广规则。共用事实，重写开头、例子和行动，不能只换标签。若只需选题或诊断，不强制扩稿。
+
+**示例草稿**　“团队周报为什么又要重写？先拿出上周被退回的一段，把‘访问下降’拆成哪个入口、哪段时间、多少有效访问。再加一句‘下一周由谁核实’。把改前和改后交给同一位同事，看看他能否说出下一步。若两版都说不清，先补缺失的指标定义。试着改一段，记录还需要几轮追问。”
+复盘时分别记阅读、有效到达、首次任务与付费。曝光高而没有启动任务，先查承诺与落地页是否一致。
+
 Turn real material into a manageable content operation whose delivery and outcomes can be checked. Work in the user's language. Deliver the requested scope; a single-platform team does not need a multi-channel matrix.
 
 ## Start with the reader's reason to care

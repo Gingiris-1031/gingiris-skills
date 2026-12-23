@@ -1,5 +1,15 @@
 # Competitor Research Playbook / 竞品研究
 
+## 历史证据与行动验收 / Decision check
+
+Check historical screenshots, channel evidence and claim boundaries before copying a tactic. Respond in the user’s language. Treat illustrative numbers as hypotheses.
+
+先问买家不上这款产品时用什么。如果答案是表格或手工服务，将它纳入任务替代项；只有采购任务和买家重合才当直接竞品。按首次可见、验证期、收敛后和规模化候选阶段对照，不足以判定 PMF 时只留日期。
+
+历史表每行包含主体、原始域名、存档链接、快照日期、截图文件或缺图原因、首屏原文、CTA、证据能支持的变化。核对截图最终域名、页面语言、日期与动态资源；混入现网页、错误跳转或登录墙就撤图并注明缺口。每期社媒另列账号归属、原帖链接与发布日、采样窗口、样本数、互动分母和预算来源。不可用发帖频次倒推投放额。跨期用同口径，估算流量不换算成付费用户。
+
+**示例假设**　旧页写“申请试用”，新页写“预约演示”。可以判断主按钮改变。尚不能断言企业销售增长或具体转型日期。下一步核对同期定价页及销售岗位，再为我方设计一个不承诺未上线功能的入口测试。
+
 唯一维护源：`skills/competitor-research-playbook/`。`gr-competitor-research` 是自动生成的兼容名称，带完整本地 references，可独立安装。不要分别编辑；维护者运行 `python3 scripts/sync-competitor.py`，用 `--check` 检测漂移。版本相同意味着正文与方法文件相同（入口名称除外）。
 
 ## 任务契约 / Research brief

@@ -37,6 +37,16 @@ tags:
 
 # B2B SaaS Growth — PLG / SLG Playbook
 
+## 首单与续费判断 / Decision check
+
+Scope a paid pilot, track procurement separately and check delivery margin before expanding. Respond in the user’s language. Treat illustrative numbers as hypotheses.
+
+先找最近丢掉的一单，记录使用者、预算批准人、技术否决人和采购负责人。自助团队让另一员工换项目再做一次，记录支持分钟、返工、到期账户及实际续费。企业把需求、书面授权、签约、技术通过、业务验收、入库、发票和到账分别记录日期与凭证，允许先签约后验收。
+
+只想看功能可用合成数据限时演示。涉及真实数据先核书面范围；涉及专属开发先谈费用、工时上限与变更单。交付试点确认信：“请确认本轮只验证【一项任务】，以【旧基线】和【通过线】验收，由【人】在【日期】签收。费用【金额币种】，不含【边界】。通过后由谁在何日发出下一份采购文件？若不继续，我们将在【日期】清理数据。” 未明确负责人或决策日期时暂停新增定制。
+
+**示例假设**　每月实收 150 美元，非人工成本 30 美元，支持 3 小时每小时 50 美元，已亏 30 美元。先限制服务范围或另报实施费。不得用潜在年单冲抵本期亏损。
+
 Podcast-derived stage evidence and claim boundaries: `references/podcast-evidence.md`.
 
 > 🌍 **Language / 语言**: [English](#english-version) | [中文](#中文版)

@@ -25,7 +25,7 @@ when_to_use: |
 
 | 参数 | 默认值（B2B/开源）| 2C 建议值 |
 |------|------|------|
-| 关键词 volume 下限 | 300 | 50（长尾高转化词量少但值得做）|
+| 关键词 volume 参考 | 300 | 50（长尾高转化词量少但值得做）|
 | E-E-A-T 要求 | 创始人真实声音 | YMYL 品类（教育/医疗/金融）需可验证资质 + 方法论透明页 |
 | 启动渠道 | PH / GitHub / HN | Reddit 垂类社区 / 小红书 / TikTok / 知乎 / Quora |
 | 程序化页面风险 | 低 | 需"每页独有价值"，防 doorway page penalty |
@@ -37,6 +37,16 @@ when_to_use: |
 ---
 
 # SEO & GEO 双引擎增长手册
+
+## 关键词的商业回报 / Decision check
+
+Prioritize search intent, verify AI citations and calculate contribution from the same cohort. Respond in the user’s language. Treat illustrative numbers as hypotheses.
+
+先按市场与语言检查用户真实说法、结果页类型与已有站内页，再决定建页或改页。为候选词写出用户原问题、意图、对应 URL、唯一下一步、可核实证据、制作成本和拒选理由。工具、地区、日期与缺失值要标清。低量词若有多次真实采购问询，可优先做低成本回答；历史量级仅作起点。两个词指向同一任务时优先合并，避免重复页面。
+
+固定问句、模型、语言和复测窗口。分别记有效回答数、提及数、指向本站的链接数、准确支持原命题的回答数。失败请求另列，准确引用率按含准确引用的回答数除有效回答数。另追踪访问、任务完成、付款，不能从引用推断订单。零分母标未定义。回报以同批同币种实收减退款、履约、支持及内容成本核算，成本缺失只列已知项。
+
+**示例假设**　10 次有效回答里 4 次链接本站，仅 2 次支持原命题，则准确引用率为 20%。若页面有点击却没人完成示例，先复测示例与入口。若索引正常但意图错位，重写答案，不扩同类页。
 
 > Language / 语言: [中文](#中文版) | [English](#english)
 
@@ -78,7 +88,7 @@ Volume / KD / Traffic Potential 只是工具估算和优先级辅助。先确定
 
 | 参数 | 标准 | 说明 |
 |------|------|------|
-| Volume | **300–1,000/月** | 新站专打此区间；大词竞争太激烈 |
+| Volume | **300–1,000/月** | 起始参考，真实买家问题可优先 |
 | Keyword Difficulty | **KD 5–35** | KD > 35 = 新站短期内无法排进首页 |
 | Traffic Potential | **300+** | 看该词落地页的整体流量潜力，不只看单词 |
 | Search Intent | **第一要务** | 写前先看该词 Google top-10（忽略 Sponsored）判意图（step-by-step 指南 vs 列表/gallery），内容必须对齐意图 |
@@ -170,7 +180,7 @@ Volume, KD, and Traffic Potential are tool estimates. Establish positioning and 
 
 | Parameter | Standard | Why |
 |-----------|----------|-----|
-| Volume | **300–1,000/month** | New sites only fight in this range; high-volume terms are too competitive |
+| Volume | **300–1,000/month** | Starting range only. Prioritize evidenced buyer intent even at lower volume. |
 | Keyword Difficulty | **KD 5–35** | KD > 35 = new sites can't reach page 1 short-term |
 | Traffic Potential | **300+** | Evaluate the full page traffic potential, not just the single keyword |
 | Search Intent | **#1 priority** | Before writing, check Google top-10 for the term (ignore Sponsored). Identify intent (step-by-step guide vs list/gallery). Content MUST align with intent — this is the #1 ranking factor |
