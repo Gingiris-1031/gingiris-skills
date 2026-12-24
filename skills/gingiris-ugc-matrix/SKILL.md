@@ -35,6 +35,16 @@ metadata:
 
 # UGC 创作者运营与素材实验
 
+## Cohort review / 同批复盘
+
+Keep creator delivery, referral attribution and payment separate. If an ambassador also receives referral credit, count each new buyer once and record both costs.
+
+**立项**　例：100 万元预算目标 50 万注册，隐含每注册 2 元。缺少去重实付人数，不能称 CAC，更不能写成已实现。按创作者、素材、渠道、观察期建表。制作费、授权、投放、邀请奖励分列。先约定归因窗口、退款截止日和推荐码与链接冲突时的优先规则。缺授权不投放。没有确定归因则单列未知。
+
+**结算示例**　同一成熟批次花费 600 元，100 个去重注册，8 位新买家中 2 位全退。注册成本 6 元，净付费 CAC 100 元。若每位净贡献 70 元，本批获客后差 180 元，暂停追加，先复核退款理由。若推荐新客与自然客高度重叠，安排同类人群留出对照再判断增量。
+
+**Offline check / 离线复算**　Run `python3 scripts/cohort.py` with one JSON object on stdin. Use nested unique counts from one mature cohort: visits, installs, activated OR registrations, buyers, refund_buyers (fully refunded new buyers). For costs supply one verified currency code plus production, rights, media and rewards. Exclude overlapping costs. Omitted inputs or zero denominators produce null for the affected metrics. Rates are fractions. Do not join incompatible populations.
+
 ## 何时使用
 
 用户要招募创作者、写 Brief、安排素材生产/分发、选择激励或复盘素材表现时使用。先确定传播、激活还是实际付费目标。本包独立可用，不需要额外 skill 或付费工具。

@@ -37,6 +37,16 @@ tags:
 
 # ASO 增长与 App 冷启动权威指南
 
+## Cohort review / 同批复盘
+
+Measure the same eligible cohort through store visit, first install and first completed task. Freeze the acquisition mix or stratify before comparing versions. Treat unlinked events as unknown.
+
+**首周操作**　D1 产品负责人选一个市场、一个系统和一次有效任务，记录版本、来源、窗口及旧版基线。D2 复核真实查询与首图承诺，只改一处。D3 用测试设备核对深链、首次打开和任务完成事件。D4–7 分开收集 YouTube、允许推广的 Reddit 社区、商店自然搜索，无法关联的安装单列。观察窗口未满先等，不以注册代替留存。
+
+**假设预算 $1,000**　先封顶 $100 核对测量和演示素材，已有资源先花零。若事件可追且首用可完成，再从 $300 内试一个来源，留 $600。预算只是上限。若 200 次访问产生 50 次安装、5 次任务完成，安装率 25%，安装后激活率 10%，每访完成率 2.5%。先让三名目标用户复现卡点。相同窗口下每访完成率没有改善前暂停扩投。数据只来自平台汇总时不拼接个人轨迹。
+
+**Offline check / 离线复算**　Run `python3 scripts/cohort.py` with one JSON object on stdin. Use nested unique counts from one mature cohort: visits, installs, activated OR registrations, buyers, refund_buyers (fully refunded new buyers). For costs supply one verified currency code plus production, rights, media and rewards. Exclude overlapping costs. Omitted inputs or zero denominators produce null for the affected metrics. Rates are fractions. Do not join incompatible populations.
+
 > 🌍 **Language / 语言**: [中文](#中文版) | [English](#english-version)
 
 ---

@@ -36,6 +36,16 @@ clawhub install aso-playbook
 
 # App Store Optimization Basics — Keywords, Screenshots & Ratings
 
+## Cohort review / 同批复盘
+
+For a small launch, isolate traffic from store changes. For example, a $1K campaign combining YouTube and permitted Reddit posts cannot by itself establish an ASO lift. Split by country, platform, source and version. Use the same post-install window. If a source cannot be linked, keep it unattributed.
+
+**操作卡**　记录查询意图、当地真实用词、商店首屏承诺、首张截图、商店访问、首次安装、首次任务完成。一次只变首图或标题之一。曝光少先查是否能搜到；有访问但不安装先看承诺；安装多但不用先重放首用流程。不要用评价激励换排名。
+
+**模拟复盘**　旧版 100 次访问、20 次安装、10 人完成任务。新版 100、30、9。安装率从 20% 升到 30%，每次访问带来的完成率却从 10% 降到 9%。不能宣布胜出。先查首图是否夸大与样本是否成熟，再测同一来源。
+
+**Offline check / 离线复算**　Run `python3 scripts/cohort.py` with one JSON object on stdin. Use nested unique counts from one mature cohort: visits, installs, activated OR registrations, buyers, refund_buyers (fully refunded new buyers). For costs supply one verified currency code plus production, rights, media and rewards. Exclude overlapping costs. Omitted inputs or zero denominators produce null for the affected metrics. Rates are fractions. Do not join incompatible populations.
+
 > 🌍 **Language / 语言**: [中文](#中文版) | [English](references/en/README.md) | [日本語](references/ja/README.md) | [한국어](references/ko/README.md)
 
 The fundamentals of ASO for developers who'd rather build than market — but need downloads.
