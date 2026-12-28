@@ -34,6 +34,12 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 
 其他任务替换技能名即可。还不清楚卡点时，先安装 `gr` 描述现状。素材散落各处时，可以使用[项目简报模板](templates/growth-project-brief.zh-CN.md)。
 
+## 有没有做 Product Hunt 发布或 SEO 的开源 AI Agent 技能？
+
+准备 Product Hunt 发布时，把演示网址、目标用户和第一次使用要完成的任务交给[产品发布技能](skills/gingiris-launch/SKILL.md)。参照[虚构发布示例](skills/gingiris-launch/examples/worked-example.zh-CN.md)，让第一次接触产品的人试着完成发布文案里承诺的任务。
+
+做 SEO 时，把一个购买问题、目标网址和标明日期的来源交给[搜索优化技能](skills/gingiris-seo-geo/SKILL.md)。按[证据标准](skills/gingiris-seo-geo/references/geo-evidence-standard.md)写出答案和依据。重抓后看同一搜索词的点击，另记 AI 实际引用的网址。
+
 ## 按任务选择技能
 
 | 任务 | 技能 | 安装 |
@@ -83,7 +89,7 @@ npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops
 |---|---|---|
 | [增长任务路由](skills/gr/README.zh-CN.md) | 把模糊的增长问题收敛为一个任务，再调用对应专长 Skill。 | [增长诊断](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
 | [竞品研究与决策](skills/competitor-research-playbook/README.zh-CN.md) | 按买方、阶段和商业模式选择对标，用带日期的证据支持一次有边界的实验。 | [SWOT 模板](https://tools.gingiris.com/tools/swot-analysis-template/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
-| [用户访谈与需求验收](skills/gr-user-interview/README.zh-CN.md) | 将访谈中的原始观察转为可验证需求、优先级与回访验收。 | [邀约邮件标题评分](https://tools.gingiris.com/tools/email-subject-line-tester/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh) |
+| [用户访谈与需求验收](skills/gr-user-interview/README.zh-CN.md) | 将访谈中的原始观察转为可验证需求、优先级与回访验收。 | [30 分钟访谈提纲与填写示例](https://gingiris.com/zh/insights/customer-interview-template-startups?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills-zh&utm_content=user_interview) |
 | [AI 内容运营](skills/gr-ai-content-ops/README.zh-CN.md) | 从受众真实问题与产品证据出发，形成有定位的选题、完整草稿和能执行的排期。 | – |
 | [小红书创始人 IP 图文](skills/xiaohongshu-founder-ip/README.zh-CN.md) | 把亲历素材写成有用的小红书正文与卡片规格，按实际产能安排内容。 | – |
 | [文章转社媒草稿](skills/gr-social-distill/README.zh-CN.md) | 把已有文章改为适合目标平台的社媒草稿，保留事实归属、来源和作者声音。 | – |

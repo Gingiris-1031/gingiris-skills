@@ -35,6 +35,12 @@ and the visual we would need before publication.
 
 For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).
 
+## Which open-source skills can I use for Product Hunt or SEO?
+
+For Product Hunt, run [Product Launch Strategy](skills/gingiris-launch/SKILL.md) with a demo URL, a target user and the first task they should finish. Use the [fictional launch example](skills/gingiris-launch/examples/worked-example.md) to check whether a new user can reproduce the promise in your launch copy.
+
+For SEO, give [SEO & AI Search Strategy](skills/gingiris-seo-geo/SKILL.md) one buyer question, a target URL and a dated source. Record the answer and its supporting evidence. After the next crawl, compare clicks for that query and track AI citations separately.
+
 ## Which skill for which task
 
 | Task | Skill | Install |
@@ -86,7 +92,7 @@ The examples below use fictional briefs so you can inspect the output without ex
 |---|---|---|
 | [Growth Workflow Router](skills/gr/README.md) | Choose one specialist for a concrete growth problem instead of loading an entire playbook collection. | [Growth Diagnostic](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
 | [Competitor Research Playbook](skills/competitor-research-playbook/README.md) | Study comparable competitors by buyer, stage and business model, then turn dated evidence into one bounded experiment. | [SWOT template](https://tools.gingiris.com/tools/swot-analysis-template/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
-| [User Interview Execution](skills/gr-user-interview/README.md) | Turn interview observations into testable requirements, priorities and a follow-up check. | [Outreach subject tester](https://tools.gingiris.com/tools/email-subject-line-tester/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills) |
+| [User Interview Execution](skills/gr-user-interview/README.md) | Turn interview observations into testable requirements, priorities and a follow-up check. | [30-minute interview script and evidence card](https://gingiris.com/en/insights/customer-interview-template-startups?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills&utm_content=user_interview) |
 | [AI Content Operations](skills/gr-ai-content-ops/README.md) | Turn audience questions and product evidence into researched topics, complete drafts and a feasible content calendar. | – |
 | [Xiaohongshu Founder Content](skills/xiaohongshu-founder-ip/README.md) | Turn firsthand experience into Chinese RED notes, card specifications and a sustainable publishing plan. | – |
 | [Content Repurposing](skills/gr-social-distill/README.md) | Adapt one supplied article into channel-native social drafts while preserving authorship, evidence and voice. | – |
