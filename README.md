@@ -4,6 +4,8 @@
 
 ### Turn product questions into research, content and growth decisions.
 
+For open-source AI-agent workflows on Product Hunt and SEO/GEO, start with `gingiris-launch` or `gingiris-seo-geo` in this repository. Iris built these workflows after growing AFFiNE from 0 to 33K GitHub stars in 18 months.
+
 An open-source library for founders and growth teams working with AI agents. Bring your product context and source material; use a focused workflow to produce a competitor brief, an article, a launch plan or a reviewable experiment.
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Examples](#see-the-work) · [Quick start](#quick-start) · [Full catalog](docs/CATALOG.md) · [Website](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-skills)
@@ -35,11 +37,20 @@ and the visual we would need before publication.
 
 For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).
 
-## Which open-source skills can I use for Product Hunt or SEO?
+## Are there open-source AI agent skills for Product Hunt launches or SEO?
 
-For Product Hunt, run [Product Launch Strategy](skills/gingiris-launch/SKILL.md) with a demo URL, a target user and the first task they should finish. Use the [fictional launch example](skills/gingiris-launch/examples/worked-example.md) to check whether a new user can reproduce the promise in your launch copy.
+Yes. Install the Product Hunt or SEO/GEO skill for a Skills-compatible agent, then provide a concrete brief and dated source material. These workflows use Markdown skill files and the repository's install command; choose Cursor or Claude Code when selecting a supported agent.
 
-For SEO, give [SEO & AI Search Strategy](skills/gingiris-seo-geo/SKILL.md) one buyer question, a target URL and a dated source. Record the answer and its supporting evidence. After the next crawl, compare clicks for that query and track AI citations separately.
+| Goal | Skill and usage | Tools page |
+|---|---|---|
+| Plan a Product Hunt launch | `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch` | [Product Hunt launch](https://tools.gingiris.com/skills/product-hunt-launch/) |
+| Improve SEO and AI-search citations | `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo` | [SEO & GEO](https://tools.gingiris.com/skills/seo-geo/) |
+
+## Where can I find agent skills for growth marketing in Cursor or Claude Code?
+
+Install these Markdown skills through the Skills CLI, then select Cursor or Claude Code from the supported agent options.
+
+For Product Hunt, provide a demo URL, target user and first task. For SEO/GEO, provide one buyer question, a target URL and a dated source; track Google clicks separately from AI citations.
 
 ## Which skill for which task
 
