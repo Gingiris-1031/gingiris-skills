@@ -305,7 +305,7 @@ Expectation setting: copying the SOP does not guarantee 6,000 stars in a week, b
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 33K★ in 18 months) · Install: `npx skills add Gingiris-1031/gingiris-opensource`*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE (0 → 33K★ in 18 months) · Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-opensource`*
 
 <!-- gingiris-community-cta:start -->
 ## 加入出海社群与购买资料包 · Community & Resources
